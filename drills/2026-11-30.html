@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 30 Nov 2026 (HSK 5 · Day 18 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">30 Nov 2026 · Day 18 of a new cycle · New HSK 5 chunk 18 (扩大–了不起) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"扩大","o":["to expand","source, origin; to originate from","labor, work; to work","boss"],"a":0,"say":"扩大","py":"kuòdà","sent":"今日，城东的一家粮食公司决定扩大业务。","sent_en":"Today, a grain company in the east of the city decided to expand its business.","ex":"扩大 kuòdà — to expand · 决定扩大业务。 / (They) decided to expand the business. (扩大 means to make something larger in size, scale or scope. 来源 is a source or origin; 劳动 means labor or to work; 老板 means a boss.)"},{"t":"mc","q":"来源","o":["to expand","optimistic","source, origin; to originate from","profit"],"a":2,"say":"来源","py":"láiyuán","sent":"老板告诉员工，公司的来源是老百姓多年的劳动。","sent_en":"The boss told the staff that the company’s origin was the many years of labor of ordinary people.","ex":"来源 láiyuán — source, origin; to originate from · 公司的来源是老百姓多年的劳动。 / The company’s origin was the many years of labor of ordinary people. (来源 is where something comes from. 扩大 means to expand; 乐观 means optimistic; 利润 means profit.)"},{"t":"mc","q":"劳动","o":["fun, delight","labor, work; to work","to resign, to leave a job","theory"],"a":1,"say":"劳动","py":"láodòng","sent":"老板告诉员工，公司的来源是老百姓多年的劳动。","sent_en":"The boss told the staff that the company’s origin was the many years of labor of ordinary people.","ex":"劳动 láodòng — labor, work; to work · 老百姓多年的劳动。 / the many years of labor of ordinary people. (劳动 is physical or productive work, or the act of working. 乐趣 means fun; 离职 means to resign; 理论 means theory.)"},{"t":"mc","q":"老百姓","o":["boss","husband","grandmother","common people, ordinary people"],"a":3,"say":"老百姓","py":"lǎobǎixìng","sent":"老板告诉员工，公司的来源是老百姓多年的劳动。","sent_en":"The boss told the staff that the company’s origin was the many years of labor of ordinary people.","ex":"老百姓 lǎobǎixìng — common people, ordinary people · 公司的来源是老百姓多年的劳动。 / The company’s origin was the many years of labor of ordinary people. (老百姓 means ordinary people, not officials or bosses. You also met this word in Lesson 5 济南的泉水. 老板 is a boss; 老公 is a husband; 姥姥 is a maternal grandmother.)"},{"t":"mc","q":"老板","o":["boss","wife","grandfather","common people, ordinary people"],"a":0,"say":"老板","py":"lǎobǎn","sent":"老板告诉员工，公司的来源是老百姓多年的劳动。","sent_en":"The boss told the staff that the company’s origin was the many years of labor of ordinary people.","ex":"老板 lǎobǎn — boss · 老板告诉员工…… / The boss told the staff… (老板 is the person in charge of a company or shop. 老婆 means wife; 姥爷 is a maternal grandfather; 老百姓 means ordinary people. 老 and 姥 look similar, so look carefully.)"},{"t":"mc","q":"乐观","o":["amazing, extraordinary","good, favorable","optimistic","hurriedly, quickly"],"a":2,"say":"乐观","py":"lèguān","sent":"姥姥很乐观，觉得种粮食、照顾梨树都很有乐趣。","sent_en":"Grandma is very optimistic and feels that growing grain and looking after the pear trees are both a lot of fun.","ex":"乐观 lèguān — optimistic · 姥姥很乐观。 / Grandma is very optimistic. (乐观 means looking on the bright side and expecting good things. 了不起 means amazing; 良好 means good or favorable; 连忙 means hurriedly.)"},{"t":"mc","q":"乐趣","o":["tears","fun, delight","reason, justification","profit"],"a":1,"say":"乐趣","py":"lèqù","sent":"姥姥很乐观，觉得种粮食、照顾梨树都很有乐趣。","sent_en":"Grandma is very optimistic and feels that growing grain and looking after the pear trees are both a lot of fun.","ex":"乐趣 lèqù — fun, delight · 都很有乐趣。 / (They) are both a lot of fun. (乐趣 is the pleasure you get from doing something. 泪水 means tears; 理由 means a reason; 利润 means profit. 乐 is 4th-tone lè here, the same as in 乐观.)"},{"t":"mc","q":"离婚","o":["to resign, to leave a job","to fall in love; love, romance","to expand","to divorce"],"a":3,"say":"离婚","py":"líhūn","sent":"有一对老公和老婆，恋爱多年以后结了婚，后来却离婚了。","sent_en":"There was a husband and wife who got married after being in love for many years, but later they divorced.","ex":"离婚 líhūn — to divorce · 后来却离婚了。 / but later they divorced. (离婚 means to end a marriage. In today’s passage this happens in a TV story, not in real life. 离职 means to leave a job; 恋爱 means to be in love; 扩大 means to expand. 离 is 2nd-tone lí.)"},{"t":"mc","q":"厘米","o":["centimeter","pear","type, category","quantity, amount"],"a":0,"say":"厘米","py":"límǐ","sent":"院子里头放着几箱梨，每只大约有十厘米。","sent_en":"Inside the yard there were several boxes of pears, each about ten centimeters (in size).","ex":"厘米 límǐ — centimeter · 每只大约有十厘米。 / Each was about ten centimeters. (厘米 is a metric unit of length, 1/100 of a meter. 梨 means a pear; 类型 means type; 量 means quantity. 厘 is 2nd-tone lí, the same as 梨.)"},{"t":"mc","q":"离职","o":["to divorce","to connect, to link","to resign, to leave a job","to unite, to combine"],"a":2,"say":"离职","py":"lízhí","sent":"男的因此离职，脸上出现了泪水，那几滴泪让人很难过。","sent_en":"Because of this, the man left his job; tears appeared on his face, and those few tears made people very sad.","ex":"离职 lízhí — to resign, to leave a job · 男的因此离职。 / Because of this, the man left his job. (离职 is to leave a post or company. 离婚 means to divorce — both start with 离 lí, but 婚 is about marriage and 职 is about a job. 连接 means to connect; 联合 means to unite.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"read the English and the sentence, tap the Chinese word · 🔊","items":[{"t":"mc","q":"husband (informal)","o":["老婆","老板","老公","姥爷"],"a":2,"say":"老公","py":"lǎogōng","sent":"有一对老公和老婆，恋爱多年以后结了婚，后来却离婚了。","sent_en":"There was a husband and wife who got married after being in love for many years, but later they divorced.","ex":"老公 lǎogōng — husband (informal) · 有一对老公和老婆。 / There was a husband and wife. (老公 is an informal word for husband. 老婆 is wife; 老板 is a boss; 姥爷 is a maternal grandfather. 老 and 姥 look alike, so check the character.)"},{"t":"mc","q":"maternal grandmother","o":["姥爷","姥姥","老婆","老百姓"],"a":1,"say":"姥姥","py":"lǎolao","sent":"Alexa的姥姥和姥爷住在乡下。","sent_en":"Alexa’s maternal grandma and grandpa live in the countryside.","ex":"姥姥 lǎolao — maternal grandmother · Alexa的姥姥和姥爷住在乡下。 / Alexa’s maternal grandma and grandpa live in the countryside. (姥姥 is your mother’s mother. The second 姥 is neutral-tone lao. 姥爷 is your mother’s father; 老婆 means wife; 老百姓 means ordinary people.)"},{"t":"mc","q":"wife (informal)","o":["老公","老板","姥姥","老婆"],"a":3,"say":"老婆","py":"lǎopo","sent":"有一对老公和老婆，恋爱多年以后结了婚，后来却离婚了。","sent_en":"There was a husband and wife who got married after being in love for many years, but later they divorced.","ex":"老婆 lǎopo — wife (informal) · 有一对老公和老婆。 / There was a husband and wife. (老婆 is an informal word for wife. 婆 is neutral-tone po, not 2nd-tone pó. 老公 is husband; 老板 is a boss; 姥姥 is a maternal grandmother.)"},{"t":"mc","q":"maternal grandfather","o":["姥爷","姥姥","老板","老公"],"a":0,"say":"姥爷","py":"lǎoye","sent":"Alexa的姥姥和姥爷住在乡下。","sent_en":"Alexa’s maternal grandma and grandpa live in the countryside.","ex":"姥爷 lǎoye — maternal grandfather · Alexa的姥姥和姥爷住在乡下。 / Alexa’s maternal grandma and grandpa live in the countryside. (姥爷 is your mother’s father. 爷 is neutral-tone ye. 姥姥 is your mother’s mother; 老板 is a boss; 老公 is a husband.)"},{"t":"mc","q":"pear","o":["泪","类","梨","力"],"a":2,"say":"梨","py":"lí","sent":"院子里头放着几箱梨，每只大约有十厘米。","sent_en":"Inside the yard there were several boxes of pears, each about ten centimeters (in size).","ex":"梨 lí — pear · 院子里头放着几箱梨。 / Inside the yard there were several boxes of pears. (梨 is the fruit. It is 2nd-tone lí, the same sound as 离 in 离婚 and 离职, but a different character. 泪 means a tear; 类 means a category; 力 means strength.)"},{"t":"mc","q":"tear (from the eyes)","o":["类","梨","力","泪"],"a":3,"say":"泪","py":"lèi","sent":"男的因此离职，脸上出现了泪水，那几滴泪让人很难过。","sent_en":"Because of this, the man left his job; tears appeared on his face, and those few tears made people very sad.","ex":"泪 lèi — tear · 那几滴泪让人很难过。 / Those few tears made people very sad. (泪 is a tear from the eyes. 泪 and 类 are both 4th-tone lèi, but 类 means a category or kind. 梨 is a pear; 力 means strength. 泪水 is the two-character word for tears.)"},{"t":"mc","q":"category, kind; measure word for categories","o":["类型","类似","类","泪"],"a":2,"say":"类","py":"lèi","sent":"粮食的类型要丰富，每一类都要有良好的来源。","sent_en":"There should be a rich variety of types of grain, and every kind should have a good source.","ex":"类 lèi — category, kind · 每一类都要有良好的来源。 / Every kind should have a good source. (类 can stand alone as ‘kind/category’, or appear in 类型 and 类似. 类型 means type; 类似 means similar; 泪 means a tear and has the same pinyin lèi.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the sentence · 🔊","items":[{"t":"mc","q":"男的因此离职，脸上出现了____，那几滴泪让人很难过。","o":["乐趣","泪水","厘米","粮食"],"a":1,"say":"泪水","py":"lèishuǐ","sent":"男的因此离职，脸上出现了泪水，那几滴泪让人很难过。","sent_en":"Because of this, the man left his job; tears appeared on his face, and those few tears made people very sad.","ex":"泪水 lèishuǐ — tears · 脸上出现了泪水。 / Tears appeared on his face. (泪水 is the water of tears; 泪 is the shorter word. 乐趣 means fun; 厘米 means centimeter; 粮食 means grain.)"},{"t":"mc","q":"晚上电视里正在播一部____的家庭故事。","o":["类型","理论","类似","连续"],"a":2,"say":"类似","py":"lèisì","sent":"晚上电视里正在播一部类似的家庭故事。","sent_en":"In the evening the television was showing a similar family story.","ex":"类似 lèisì — similar, alike · 一部类似的家庭故事。 / a similar family story. (类似 means A is like B. 似 is 4th-tone sì here, not shì. 类型 means type or category; 理论 means theory; 连续 means continuous.)"},{"t":"mc","q":"这部影片的____是家庭故事，和真实生活有类似的地方。","o":["类型","类似","理论","理由"],"a":0,"say":"类型","py":"lèixíng","sent":"这部影片的类型是家庭故事，和真实生活有类似的地方。","sent_en":"This film’s type is a family story, and it has places that are similar to real life.","ex":"类型 lèixíng — type, category · 这部影片的类型是家庭故事。 / This film’s type is a family story. (类型 is the group or kind something belongs to, such as a film type. 类似 means similar; 理论 means theory; 理由 means a reason. Do not mix 类型 and 类似.)"},{"t":"mc","q":"公司还发了一份____说明，理由很清楚。","o":["理由","里头","力量","理论"],"a":3,"say":"理论","py":"lǐlùn","sent":"公司还发了一份理论说明，理由很清楚：粮食的类型要丰富，每一类都要有良好的来源。","sent_en":"The company also issued a theoretical explanation, and the reason was very clear: there should be a rich variety of types of grain, and every kind should have a good source.","ex":"理论 lǐlùn — theory; to theorize · 公司还发了一份理论说明。 / The company also issued a theoretical explanation. (理论 is a system of ideas that explains something. 理由 is a reason for doing something — the two look close, but 理论 is ‘theory’ and 理由 is ‘reason’. 里头 means inside; 力量 means strength.)"},{"t":"mc","q":"院子____放着几箱梨，每只大约有十厘米。","o":["里头","理论","来源","连续"],"a":0,"say":"里头","py":"lǐtou","sent":"院子里头放着几箱梨，每只大约有十厘米。","sent_en":"Inside the yard there were several boxes of pears, each about ten centimeters (in size).","ex":"里头 lǐtou — inside · 院子里头放着几箱梨。 / Inside the yard there were several boxes of pears. (里头 means the inside of a place. 头 is neutral-tone tou, not 2nd-tone tóu. The passage also has 屋里头. 理论 means theory; 来源 means source; 连续 means continuous.)"},{"t":"mc","q":"公司还发了一份理论说明，____很清楚：粮食的类型要丰富，每一类都要有良好的来源。","o":["理论","来源","理由","利润"],"a":2,"say":"理由","py":"lǐyóu","sent":"公司还发了一份理论说明，理由很清楚：粮食的类型要丰富，每一类都要有良好的来源。","sent_en":"The company also issued a theoretical explanation, and the reason was very clear: there should be a rich variety of types of grain, and every kind should have a good source.","ex":"理由 lǐyóu — reason, justification · 理由很清楚。 / The reason was very clear. (理由 is why something is done or believed. 理论 means theory; 来源 means source; 利润 means profit. 理 is 3rd-tone lǐ in both 理论 and 理由.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"大家要把____联合起来，连接更多农场和商店。","o":["力","利润","力量","利益"],"a":2,"say":"力量","py":"lìliàng","sent":"大家要把力量联合起来，连接更多农场和商店。","sent_en":"Everyone should unite their strength, and connect more farms and shops.","ex":"力量 lìliàng — strength, power · 大家要把力量联合起来。 / Everyone should unite their strength. (力量 is strength as a noun, often a bigger or shared power. 力 is the shorter word, as in 用力 ‘to use force’. 利润 means profit; 利益 means benefit.)"},{"t":"mc","q":"姥爷用____搬粮食，连续劳动了几天，量也不小。","o":["力量","力","利用","立刻"],"a":1,"say":"力","py":"lì","sent":"姥爷用力搬粮食，连续劳动了几天，量也不小。","sent_en":"Grandpa used his strength to move the grain; he worked for several days in a row, and the amount was not small either.","ex":"力 lì — strength, power · 姥爷用力搬粮食。 / Grandpa used his strength to move the grain. (用力 is a set phrase: to put force into an action. 力量 would not replace 力 in 用力. 利用 means to make use of; 立刻 means immediately.)"},{"t":"mc","q":"利用新技术，在保护大家利益的同时，也得到合理的____。","o":["利益","利用","力量","利润"],"a":3,"say":"利润","py":"lìrùn","sent":"利用新技术，在保护大家利益的同时，也得到合理的利润。","sent_en":"By making use of new technology, (they) also obtained a reasonable profit while protecting everyone’s interests.","ex":"利润 lìrùn — profit · 也得到合理的利润。 / (They) also obtained a reasonable profit. (利润 is the money a business earns after costs. 利益 is a broader word for benefit or interests, not only money; 利用 means to make use of; 力量 means strength. All three 利润 / 利益 / 利用 start with 利, so look at the second character.)"},{"t":"mc","q":"利用新技术，在保护大家____的同时，也得到合理的利润。","o":["利润","利益","利用","理论"],"a":1,"say":"利益","py":"lìyì","sent":"利用新技术，在保护大家利益的同时，也得到合理的利润。","sent_en":"By making use of new technology, (they) also obtained a reasonable profit while protecting everyone’s interests.","ex":"利益 lìyì — benefit, interest · 在保护大家利益的同时。 / while protecting everyone’s interests. (利益 is a benefit or the things that are good for someone. 利润 is business profit; 利用 means to make use of; 理论 means theory.)"},{"t":"mc","q":"大家要把力量联合起来，连接更多农场和商店，____新技术。","o":["利润","利益","理由","利用"],"a":3,"say":"利用","py":"lìyòng","sent":"大家要把力量联合起来，连接更多农场和商店，利用新技术，在保护大家利益的同时，也得到合理的利润。","sent_en":"Everyone should unite their strength, connect more farms and shops, and make use of new technology, so as to obtain a reasonable profit while protecting everyone’s interests.","ex":"利用 lìyòng — to use, to make use of · 利用新技术。 / make use of new technology. (利用 means to use something so that it helps you. 利润 means profit; 利益 means benefit; 理由 means a reason. 用 is the ‘use’ part of the word.)"},{"t":"mc","q":"大家要把力量____起来，连接更多农场和商店。","o":["连接","连续","联合","连忙"],"a":2,"say":"联合","py":"liánhé","sent":"大家要把力量联合起来，连接更多农场和商店。","sent_en":"Everyone should unite their strength, and connect more farms and shops.","ex":"联合 liánhé — to unite, to combine; united · 把力量联合起来。 / unite their strength. (联合 means to join forces or combine. 连接 means to link or connect things; 连续 means to continue one after another; 连忙 means hurriedly. 联 and 连 look similar, so check the left side of the character.)"},{"t":"mc","q":"大家要把力量联合起来，____更多农场和商店。","o":["联合","连接","连续","连忙"],"a":1,"say":"连接","py":"liánjiē","sent":"大家要把力量联合起来，连接更多农场和商店。","sent_en":"Everyone should unite their strength, and connect more farms and shops.","ex":"连接 liánjiē — to connect, to link · 连接更多农场和商店。 / connect more farms and shops. (连接 is to join A to B, like a link. 联合 means to unite; 连续 means continuous; 连忙 means hurriedly. 连 and 联 are easy to mix up.)"}]},{"title":"五、默写 Dictation in context","hint":"🔊 listen, read the sentence, type the characters","items":[{"t":"text","q":"lìjí — immediately","a":["立即"],"say":"立即","py":null,"sent":"姥姥____切梨给Alexa吃，立刻又倒了一杯水。","sent_en":"Grandma immediately cut a pear for Alexa to eat, and at once poured a glass of water as well.","ex":"立即 lìjí — immediately · 姥姥立即切梨给Alexa吃。 / Grandma immediately cut a pear for Alexa to eat. (立即 and 立刻 both mean ‘immediately’. In this sentence the first one is 立即, with 即 jí, 2nd tone. Do not write 立刻 here.)"},{"t":"text","q":"lìkè — immediately","a":["立刻"],"say":"立刻","py":null,"sent":"姥姥立即切梨给Alexa吃，____又倒了一杯水。","sent_en":"Grandma immediately cut a pear for Alexa to eat, and at once poured a glass of water as well.","ex":"立刻 lìkè — immediately · 立刻又倒了一杯水。 / and at once poured a glass of water as well. (立刻 and 立即 are very close in meaning. Here the word is 立刻, with 刻 kè, 4th tone. Listen for lìkè, not lìjí.)"},{"t":"text","q":"liánmáng — hurriedly, quickly","a":["连忙"],"say":"连忙","py":null,"sent":"姥爷用力搬粮食，连续劳动了几天，量也不小，____把粮食搬到屋里头。","sent_en":"Grandpa used his strength to move the grain; he worked for several days in a row, and the amount was not small either, so he quickly moved the grain inside the house.","ex":"连忙 liánmáng — hurriedly, quickly · 连忙把粮食搬到屋里头。 / (He) quickly moved the grain inside the house. (连忙 describes doing the next action at once, without delay. Do not write 连续, which means ‘continuous’, or 连接 / 联合.)"},{"t":"text","q":"liánxù — continuous, successive; to continue","a":["连续"],"say":"连续","py":null,"sent":"姥爷用力搬粮食，____劳动了几天，量也不小。","sent_en":"Grandpa used his strength to move the grain; he worked for several days in a row, and the amount was not small either.","ex":"连续 liánxù — continuous, successive · 连续劳动了几天。 / (He) worked for several days in a row. (连续 means one after another, without a break. 连忙 means hurriedly; 连接 means to connect. Write 连续, not 连忙.)"},{"t":"text","q":"liǎnsè — complexion, face color","a":["脸色"],"say":"脸色","py":null,"sent":"他的____一直良好，真了不起。","sent_en":"His complexion had stayed good the whole time — really remarkable.","ex":"脸色 liǎnsè — complexion, face color · 他的脸色一直良好。 / His complexion had stayed good the whole time. (脸色 is the color and look of someone’s face, often a sign of health or mood. 脸 is 3rd-tone liǎn. Do not write 恋爱, which means love or romance.)"},{"t":"text","q":"liàn’ài — to fall in love; love, romance","a":["恋爱"],"say":"恋爱","py":null,"sent":"有一对老公和老婆，____多年以后结了婚，后来却离婚了。","sent_en":"There was a husband and wife who got married after being in love for many years, but later they divorced.","ex":"恋爱 liàn’ài — to fall in love; love, romance · 恋爱多年以后结了婚。 / (They) got married after being in love for many years. (恋爱 is a romantic relationship. 恋 is 4th-tone liàn, not 3rd-tone liǎn as in 脸. Do not write 脸色.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"良好","o":["liánghào","liǎnghǎo","liánghǎo","liángháo"],"a":2,"say":"良好","py":"liánghǎo","sent":"他的脸色一直良好，真了不起。","sent_en":"His complexion had stayed good the whole time — really remarkable.","ex":"良好 liánghǎo — 2nd tone + 3rd tone · 他的脸色一直良好。 / His complexion had stayed good the whole time. (良 is 2nd-tone liáng; 好 is 3rd-tone hǎo. Do not read 好 as 4th-tone hào, and do not read 良 as 3rd-tone liǎng.)"},{"t":"mc","q":"粮食","o":["liángshi","liángshí","liǎngshi","liàngshí"],"a":0,"say":"粮食","py":"liángshi","sent":"今日，城东的一家粮食公司决定扩大业务。","sent_en":"Today, a grain company in the east of the city decided to expand its business.","ex":"粮食 liángshi — 2nd tone + neutral tone · 一家粮食公司决定扩大业务。 / A grain company decided to expand its business. (粮 is 2nd-tone liáng, the same as 良 in 良好; 食 is neutral-tone shi here, not 2nd-tone shí. 粮食 means grain or staple food.)"},{"t":"mc","q":"量","o":["liáng","liǎng","liāng","liàng"],"a":3,"say":"量","py":"liàng","sent":"姥爷用力搬粮食，连续劳动了几天，量也不小。","sent_en":"Grandpa used his strength to move the grain; he worked for several days in a row, and the amount was not small either.","ex":"量 liàng — 4th tone · 量也不小。 / The amount was not small either. (Here 量 means quantity or amount, and it is 4th-tone liàng. The verb ‘to measure’ is 2nd-tone liáng, a different reading. In 力量 lìliàng, 量 is also 4th-tone liàng.)"},{"t":"mc","q":"了不起","o":["liàobuqǐ","liǎobuqǐ","liáobuqǐ","liǎobùqǐ"],"a":1,"say":"了不起","py":"liǎobuqǐ","sent":"他的脸色一直良好，真了不起。","sent_en":"His complexion had stayed good the whole time — really remarkable.","ex":"了不起 liǎobuqǐ — 3rd tone + neutral + 3rd tone · 真了不起。 / (That’s) really remarkable. (了 is 3rd-tone liǎo here, not the particle le. 不 is neutral-tone bu, not 4th-tone bù. 起 is 3rd-tone qǐ. Together they mean amazing or extraordinary.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"今日，城东的一家粮食公司决定扩大业务。老板告诉员工，公司的来源是老百姓多年的劳动。大家要把力量联合起来，连接更多农场和商店，利用新技术，在保护大家利益的同时，也得到合理的利润。公司还发了一份理论说明，理由很清楚：粮食的类型要丰富，每一类都要有良好的来源。Alexa的姥姥和姥爷住在乡下。姥姥很乐观，觉得种粮食、照顾梨树都很有乐趣。院子里头放着几箱梨，每只大约有十厘米。姥爷用力搬粮食，连续劳动了几天，量也不小，连忙把粮食搬到屋里头。他的脸色一直良好，真了不起。姥姥立即切梨给Alexa吃，立刻又倒了一杯水。晚上电视里正在播一部类似的家庭故事：有一对老公和老婆，恋爱多年以后结了婚，后来却离婚了。男的因此离职，脸上出现了泪水，那几滴泪让人很难过。这部影片的类型是家庭故事，和真实生活有类似的地方。姥姥连忙说，别难过，要向前看。","items":[{"t":"mc","q":"今日哪家公司决定扩大业务？老板怎样说明公司的来源？","o":["今日，城东的一家粮食公司决定扩大业务。老板告诉员工，公司的来源是老百姓多年的劳动。","今日，城东的一家水果公司决定扩大业务。老板告诉员工，公司的来源是利润，不是老百姓的劳动。","今日没有公司扩大业务，老板也没有提到老百姓的劳动。"],"a":0,"ex":"今日，城东的一家粮食公司决定扩大业务。老板告诉员工，公司的来源是老百姓多年的劳动。 / Today, a grain company in the east of the city decided to expand its business. The boss told the staff that the company’s origin was the many years of labor of ordinary people."},{"t":"mc","q":"大家要把什么联合起来？公司希望怎样利用新技术？","o":["大家要把利润联合起来，不用连接农场和商店，也不利用新技术。","大家要把力量联合起来，连接更多农场和商店，利用新技术，在保护大家利益的同时，也得到合理的利润。","大家不必联合，公司只想扩大利润，不保护大家的利益。"],"a":1,"ex":"大家要把力量联合起来，连接更多农场和商店，利用新技术，在保护大家利益的同时，也得到合理的利润。 / Everyone should unite their strength, connect more farms and shops, and make use of new technology, so as to obtain a reasonable profit while protecting everyone’s interests."},{"t":"mc","q":"理论说明的理由是什么？Alexa的姥姥和姥爷住在哪里？姥姥对劳动持什么态度？","o":["理由不清楚，粮食的类型不必丰富。Alexa的姥姥和姥爷住在城里，姥姥并不乐观。","理论说明只谈利润，不谈来源。姥姥和姥爷不住在乡下，姥姥觉得劳动没有乐趣。","理由很清楚：粮食的类型要丰富，每一类都要有良好的来源。Alexa的姥姥和姥爷住在乡下。姥姥很乐观，觉得种粮食、照顾梨树都很有乐趣。"],"a":2,"ex":"理由很清楚：粮食的类型要丰富，每一类都要有良好的来源。Alexa的姥姥和姥爷住在乡下。姥姥很乐观，觉得种粮食、照顾梨树都很有乐趣。 / The reason was very clear: there should be a rich variety of types of grain, and every kind should have a good source. Alexa’s maternal grandma and grandpa live in the countryside. Grandma is very optimistic and feels that growing grain and looking after the pear trees are both a lot of fun."},{"t":"mc","q":"院子里头放着什么？姥爷做了什么？姥姥给Alexa做了什么？","o":["院子里头放着几箱梨，每只大约有十厘米。姥爷用力搬粮食，连续劳动了几天，量也不小，连忙把粮食搬到屋里头。他的脸色一直良好，真了不起。姥姥立即切梨给Alexa吃，立刻又倒了一杯水。","院子里头没有梨。姥爷没有劳动，也没有把粮食搬到屋里头。姥姥没有切梨，也没有倒水。","院子里头放着粮食，没有梨。姥爷立即切梨，姥姥连续劳动了几天。"],"a":0,"ex":"院子里头放着几箱梨，每只大约有十厘米。姥爷用力搬粮食，连续劳动了几天，量也不小，连忙把粮食搬到屋里头。他的脸色一直良好，真了不起。姥姥立即切梨给Alexa吃，立刻又倒了一杯水。 / Inside the yard there were several boxes of pears, each about ten centimeters. Grandpa used his strength to move the grain; he worked for several days in a row, and the amount was not small either, so he quickly moved the grain inside the house. His complexion had stayed good the whole time — really remarkable. Grandma immediately cut a pear for Alexa to eat, and at once poured a glass of water as well."},{"t":"mc","q":"晚上电视里播了什么故事？影片里的人后来怎样了？","o":["晚上电视里没有故事。影片里的人没有恋爱，也没有离婚或离职。","晚上电视里正在播一部类似的家庭故事：有一对老公和老婆，恋爱多年以后结了婚，后来却离婚了。男的因此离职，脸上出现了泪水，那几滴泪让人很难过。这部影片的类型是家庭故事，和真实生活有类似的地方。姥姥连忙说，别难过，要向前看。","晚上电视里播的是新闻，不是家庭故事。影片里的人没有离职，也没有泪水。"],"a":1,"ex":"晚上电视里正在播一部类似的家庭故事：有一对老公和老婆，恋爱多年以后结了婚，后来却离婚了。男的因此离职，脸上出现了泪水，那几滴泪让人很难过。这部影片的类型是家庭故事，和真实生活有类似的地方。姥姥连忙说，别难过，要向前看。 / In the evening the television was showing a similar family story: there was a husband and wife who got married after being in love for many years, but later they divorced. Because of this, the man left his job; tears appeared on his face, and those few tears made people very sad. This film’s type is a family story, and it has places that are similar to real life. Grandma quickly said, don’t be sad — look forward."}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
