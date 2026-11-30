@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 1 Dec 2026 (HSK 5 · Day 19 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">1 Dec 2026 · Day 19 of a new cycle · New HSK 5 chunk 19 (列车–魅力) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"列车","o":["train","bell","temporarily; temporary","necktie"],"a":0,"say":"列车","py":"lièchē","sent":"今日，Alexa坐上开往城里的列车。","sent_en":"Today, Alexa got on a train heading into the city.","ex":"列车 lièchē — train · 坐上开往城里的列车。 / got on a train heading into the city. (列车 is a train, often a longer or official one. 铃 means a bell; 临时 means temporary; 领带 means a necktie.)"},{"t":"mc","q":"临时","o":["flexible, agile","to lead; leader","temporarily; temporary","field, domain, realm"],"a":2,"say":"临时","py":"línshí","sent":"列车临时停在站里，铃突然响了。","sent_en":"The train stopped temporarily in the station, and the bell suddenly rang.","ex":"临时 línshí — temporarily; temporary · 列车临时停在站里。 / The train stopped temporarily in the station. (临时 means for a short time, not permanently. 灵活 means flexible; 领导 means a leader; 领域 means a field or domain. 临 is 2nd-tone lín.)"},{"t":"mc","q":"铃","o":["train","bell","dragon","to leak"],"a":1,"say":"铃","py":"líng","sent":"列车临时停在站里，铃突然响了。","sent_en":"The train stopped temporarily in the station, and the bell suddenly rang.","ex":"铃 líng — bell · 铃突然响了。 / The bell suddenly rang. (铃 is a bell, often a small one that rings. 列车 means a train; 龙 means a dragon; 漏 means to leak. 铃 is 2nd-tone líng; 领 lǐng and 令 lìng look close but have different tones.)"},{"t":"mc","q":"灵活","o":["temporarily; temporary","to receive, to collect","to browse","flexible, agile"],"a":3,"say":"灵活","py":"línghuó","sent":"一位灵活的乘务员走过来。","sent_en":"A flexible, agile attendant walked over.","ex":"灵活 línghuó — flexible, agile · 一位灵活的乘务员走过来。 / A flexible, agile attendant walked over. (灵活 means quick to move or change, not stiff. 临时 means temporary; 领取 means to collect; 浏览 means to browse. 灵 is 2nd-tone líng, like 铃.)"},{"t":"mc","q":"领带","o":["necktie","to lead; leader","to order, to command","to lead, to be in the lead"],"a":0,"say":"领带","py":"lǐngdài","sent":"他的领上别着一枚小龙，还打着一条红领带。","sent_en":"On his collar was a little dragon pin, and he was also wearing a red necktie.","ex":"领带 lǐngdài — necktie · 打着一条红领带。 / (He) was wearing a red necktie. (领带 is a tie worn around the neck. 带 means a band or strap. 领导 means a leader; 令 means to command; 领先 means to be in the lead. All these start with 领 or 令, so look carefully.)"},{"t":"mc","q":"领导","o":["necktie","field, domain, realm","to lead; leader","to receive, to collect"],"a":2,"say":"领导","py":"lǐngdǎo","sent":"领导请乘客领取新的路线图。","sent_en":"The leader asked the passengers to collect a new route map.","ex":"领导 lǐngdǎo — to lead; leader · 领导请乘客领取新的路线图。 / The leader asked the passengers to collect a new route map. (领导 is a person in charge, or the act of leading. 领带 is a necktie — both start with 领 lǐng, but 带 is a ’band’ and 导 is ’to guide’. 领域 means a field; 领取 means to collect.)"},{"t":"mc","q":"领取","o":["to enroll, to admit","to receive, to collect","to record","to leave a message"],"a":1,"say":"领取","py":"lǐngqǔ","sent":"领导请乘客领取新的路线图。","sent_en":"The leader asked the passengers to collect a new route map.","ex":"领取 lǐngqǔ — to receive, to collect · 领取新的路线图。 / collect a new route map. (领取 is to go and get something that is given to you, such as a form or a ticket. 录取 means to admit or enroll someone, often into a school — both end in 取, but 领 is ’to collect’ and 录 is ’to record/admit’. 录音 means a recording; 留言 means to leave a message.)"},{"t":"mc","q":"领先","o":["to lead; leader","to order, to command","to spread, to circulate","to lead, to be in the lead"],"a":3,"say":"领先","py":"lǐngxiān","sent":"因为这趟列车在交通领域一直领先。","sent_en":"Because this train had always been in the lead in the field of transport.","ex":"领先 lǐngxiān — to lead, to be in the lead · 在交通领域一直领先。 / had always been in the lead in the field of transport. (领先 means to be ahead of others. 先 means first or ahead. 领导 means a leader or to lead people; 令 means to give an order; 流传 means to spread. 领先 is about being first, not about giving orders.)"},{"t":"mc","q":"领域","o":["field, domain, realm","flu, influenza","to browse","to spread, to circulate"],"a":0,"say":"领域","py":"lǐngyù","sent":"因为这趟列车在交通领域一直领先。","sent_en":"Because this train had always been in the lead in the field of transport.","ex":"领域 lǐngyù — field, domain, realm · 在交通领域一直领先。 / had always been in the lead in the field of transport. (领域 is an area of work, study or activity, such as the field of transport. 流感 means flu; 浏览 means to browse; 流传 means to spread. 领 is 3rd-tone lǐng here.)"},{"t":"mc","q":"令","o":["bell","collar; to lead","to order, to command; order, command","to leak"],"a":2,"say":"令","py":"lìng","sent":"乘务员还令大家注意安全。","sent_en":"The attendant also ordered everyone to pay attention to safety.","ex":"令 lìng — to order, to command; order, command · 令大家注意安全。 / ordered everyone to pay attention to safety. (令 means to give an order, or the order itself. 铃 líng is a bell — 2nd tone; 领 lǐng means collar or to lead — 3rd tone. The three characters look close, so check the tone and the character. 漏 means to leak.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"read the English and the sentence, tap the Chinese word · 🔊","items":[{"t":"mc","q":"dragon","o":["铃","漏","龙","录"],"a":2,"say":"龙","py":"lóng","sent":"他的领上别着一枚小龙。","sent_en":"On his collar was a little dragon pin.","ex":"龙 lóng — dragon · 领上别着一枚小龙。 / On his collar was a little dragon pin. (龙 is a dragon. You also met this word in Lesson 5 济南的泉水, in the name 东海龙王. 铃 means a bell; 漏 means to leak; 录 means to record. The passage also talks about 龙 in Chinese art.)"},{"t":"mc","q":"to leak","o":["录","漏","龙","铃"],"a":1,"say":"漏","py":"lòu","sent":"她发现车站的水管漏了，水滴到陆地上。","sent_en":"She found that the station’s water pipe had leaked, and the water dripped onto the land.","ex":"漏 lòu — to leak · 车站的水管漏了。 / The station’s water pipe had leaked. (漏 means liquid or information escaping through a hole. You also met this word in Lesson 3. 录 means to record; 龙 means a dragon; 铃 means a bell. 漏 is 4th-tone lòu, not lù as in 录.)"},{"t":"mc","q":"land","o":["录取","路线","路人","陆地"],"a":3,"say":"陆地","py":"lùdì","sent":"她发现车站的水管漏了，水滴到陆地上。","sent_en":"She found that the station’s water pipe had leaked, and the water dripped onto the land.","ex":"陆地 lùdì — land · 水滴到陆地上。 / The water dripped onto the land. (陆地 is land, not the sea. You also met this word in Lesson 3 人生有选择，一切可改变. 录取 means to enroll; 路线 means a route; 路人 means a passerby. All of these start with 陆 or 路, which sound the same: lù.)"},{"t":"mc","q":"flu, influenza","o":["流感","流传","浏览","留言"],"a":0,"say":"流感","py":"liúgǎn","sent":"最近有流感，不少旅行社只好临时调整路线。","sent_en":"Recently there has been flu, so quite a few travel agencies had to adjust their routes temporarily.","ex":"流感 liúgǎn — flu, influenza · 最近有流感。 / Recently there has been flu. (流感 is short for 流行性感冒, a flu. 感 is about feeling ill. 流传 means to spread; 浏览 means to browse; 留言 means to leave a message. All four start with 流 or 留, so look at the second character.)"},{"t":"mc","q":"to browse","o":["流传","留言","浏览","流感"],"a":2,"say":"浏览","py":"liúlǎn","sent":"Alexa在网上浏览信息，给旅行社留言，又录了一段录音。","sent_en":"Alexa browsed information online, left a message for the travel agency, and also made a recording.","ex":"浏览 liúlǎn — to browse · 在网上浏览信息。 / browsed information online. (浏览 means to look through quickly, like scrolling a webpage. 览 is 3rd-tone lǎn. 流传 means to spread; 留言 means to leave a message; 流感 means flu.)"},{"t":"mc","q":"to leave a message; message","o":["浏览","留言","流传","录音"],"a":1,"say":"留言","py":"liúyán","sent":"Alexa在网上浏览信息，给旅行社留言，又录了一段录音。","sent_en":"Alexa browsed information online, left a message for the travel agency, and also made a recording.","ex":"留言 liúyán — to leave a message; message · 给旅行社留言。 / left a message for the travel agency. (留言 is words you leave when you cannot talk to someone now. 浏览 means to browse; 流传 means to spread; 录音 means a recording. 留 and 流 look similar — 留 has 田, 流 has 氵.)"},{"t":"mc","q":"to spread, to circulate","o":["流感","浏览","留言","流传"],"a":3,"say":"流传","py":"liúchuán","sent":"这个消息在网上流传得很广。","sent_en":"This news spread widely online.","ex":"流传 liúchuán — to spread, to circulate · 在网上流传得很广。 / spread widely online. (流传 means news, a story or a tradition going from person to person. 传 is 2nd-tone chuán. 流感 means flu; 浏览 means to browse; 留言 means to leave a message.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the sentence · 🔊","items":[{"t":"mc","q":"后来Alexa被一所美术学校____了。","o":["领取","录取","录音","路线"],"a":1,"say":"录取","py":"lùqǔ","sent":"后来Alexa被一所美术学校录取了。","sent_en":"Later, Alexa was admitted to a fine-arts school.","ex":"录取 lùqǔ — to enroll, to admit · 被一所美术学校录取了。 / was admitted to a fine-arts school. (录取 is when a school or company accepts you. 被…录取了 is a common pattern. 领取 means to collect something; 录音 means a recording; 路线 means a route. 录取 and 领取 both end in 取, but 录 is ’admit’ and 领 is ’collect’.)"},{"t":"mc","q":"____陆续走过车站。","o":["领导","路人","旅行社","媒体"],"a":1,"say":"路人","py":"lùrén","sent":"路人陆续走过车站。","sent_en":"Passersby walked past the station one after another.","ex":"路人 lùrén — passerby · 路人陆续走过车站。 / Passersby walked past the station one after another. (路人 are people walking by on the road, not people you necessarily know. 领导 means a leader; 旅行社 means a travel agency; 媒体 means the media.)"},{"t":"mc","q":"领导请乘客领取新的____图。","o":["录音","论文","路线","陆地"],"a":2,"say":"路线","py":"lùxiàn","sent":"领导请乘客领取新的路线图。","sent_en":"The leader asked the passengers to collect a new route map.","ex":"路线 lùxiàn — route, path · 领取新的路线图。 / collect a new route map. (路线 is the path a train, bus or trip follows. 线 means a line. 录音 means a recording; 论文 means a thesis; 陆地 means land.)"},{"t":"mc","q":"路人____走过车站。","o":["临时","灵活","领先","陆续"],"a":3,"say":"陆续","py":"lùxù","sent":"路人陆续走过车站。","sent_en":"Passersby walked past the station one after another.","ex":"陆续 lùxù — one after another, successively · 路人陆续走过车站。 / Passersby walked past the station one after another. (陆续 means people or things coming in a stream, not all at once. 续 is 4th-tone xù. 临时 means temporary; 灵活 means flexible; 领先 means to be in the lead.)"},{"t":"mc","q":"Alexa在网上浏览信息，给旅行社留言，又录了一段____。","o":["录音","录取","留言","论文"],"a":0,"say":"录音","py":"lùyīn","sent":"又录了一段录音。","sent_en":"And she also made a recording.","ex":"录音 lùyīn — to record; recording · 又录了一段录音。 / and also made a recording. (录音 is a sound recording, or the act of recording sound. 音 means sound. 录 alone also means to record, but here the two-character word is 录音. 录取 means to enroll; 留言 means a message; 论文 means a thesis.)"},{"t":"mc","q":"最近有流感，不少____只好临时调整路线。","o":["媒体","路人","旅行社","领导"],"a":2,"say":"旅行社","py":"lǚxíngshè","sent":"不少旅行社只好临时调整路线。","sent_en":"Quite a few travel agencies had to adjust their routes temporarily.","ex":"旅行社 lǚxíngshè — travel agency · 不少旅行社只好临时调整路线。 / Quite a few travel agencies had to adjust their routes temporarily. (旅行社 is a company that organizes trips. 旅 is 3rd-tone lǚ, not 4th-tone lù as in 路 or 录. 媒体 means the media; 路人 means a passerby; 领导 means a leader.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"她的____写的是龙在中国美术里的魅力。","o":["逻辑","录音","论文","留言"],"a":2,"say":"论文","py":"lùnwén","sent":"她的论文写的是龙在中国美术里的魅力，逻辑很清楚。","sent_en":"Her thesis was about the charm of the dragon in Chinese art, and the logic was very clear.","ex":"论文 lùnwén — thesis, paper · 她的论文写的是龙在中国美术里的魅力。 / Her thesis was about the charm of the dragon in Chinese art. (论文 is a formal written paper, often for school. 论 is 4th-tone lùn (lùnwén). 逻辑 means logic; 录音 means a recording; 留言 means a message.)"},{"t":"mc","q":"她的论文写的是龙在中国美术里的魅力，____很清楚。","o":["论文","逻辑","毛病","矛盾"],"a":1,"say":"逻辑","py":"luójí","sent":"她的论文写的是龙在中国美术里的魅力，逻辑很清楚。","sent_en":"Her thesis was about the charm of the dragon in Chinese art, and the logic was very clear.","ex":"逻辑 luójí — logic · 逻辑很清楚。 / The logic was very clear. (逻辑 is the clear reasoning in an argument or paper. 论 and 逻 look a little close, but 逻辑 is ’logic’ and 论文 is the paper itself. 毛病 means a fault; 矛盾 means a contradiction.)"},{"t":"mc","q":"没法儿马上____所有人的要求。","o":["忙碌","买卖","毛病","满足"],"a":3,"say":"满足","py":"mǎnzú","sent":"面对矛盾时又没法儿马上满足所有人的要求。","sent_en":"When facing a contradiction, there was no way to satisfy everyone’s requests at once.","ex":"满足 mǎnzú — to satisfy · 没法儿马上满足所有人的要求。 / there was no way to satisfy everyone’s requests at once. (满足 means to make someone feel that they have enough, or to meet a need. You also met this word in Lesson 4 子路背米. 忙碌 means busy; 买卖 means business; 毛病 means a fault. 满 is 3rd-tone mǎn.)"},{"t":"mc","q":"领导近来很____，有时会骂人。","o":["满足","忙碌","美味","灵活"],"a":1,"say":"忙碌","py":"mánglù","sent":"领导近来很忙碌，有时会骂人。","sent_en":"The leader has been very busy recently, and sometimes scolds people.","ex":"忙碌 mánglù — busy · 领导近来很忙碌。 / The leader has been very busy recently. (忙碌 means having a lot to do. 忙 is the ’busy’ part; 碌 is 4th-tone lù. 满足 means to satisfy; 美味 means delicious food; 灵活 means flexible. Do not mix 忙碌 and 满足 — they both start with 忙/满, which look a little similar.)"},{"t":"mc","q":"Alexa用____写下留言。","o":["毛笔","毛病","玫瑰","领带"],"a":0,"say":"毛笔","py":"máobǐ","sent":"Alexa用毛笔写下留言，心里却很满足。","sent_en":"Alexa wrote a message with a writing brush, but in her heart she felt very satisfied.","ex":"毛笔 máobǐ — writing brush · 用毛笔写下留言。 / wrote a message with a writing brush. (毛笔 is a traditional Chinese brush for writing or painting. 毛 means hair or fur; 笔 means a pen or brush. 毛病 means a fault — both start with 毛, so look at the second character. 玫瑰 means a rose; 领带 means a necktie.)"},{"t":"mc","q":"买卖中出现了一些____。","o":["矛盾","买卖","毛病","魅力"],"a":2,"say":"毛病","py":"máobìng","sent":"买卖中出现了一些毛病。","sent_en":"Some problems appeared in the buying and selling.","ex":"毛病 máobìng — fault, trouble, illness · 买卖中出现了一些毛病。 / Some problems appeared in the buying and selling. (毛病 can mean a fault, a bug, or a small illness. Here it means something is wrong. 毛笔 is a writing brush — same first character 毛. 矛盾 means a contradiction; 魅力 means charm.)"},{"t":"mc","q":"面对____时又没法儿马上满足所有人的要求。","o":["魅力","媒体","没法儿","矛盾"],"a":3,"say":"矛盾","py":"máodùn","sent":"面对矛盾时又没法儿马上满足所有人的要求。","sent_en":"When facing a contradiction, there was no way to satisfy everyone’s requests at once.","ex":"矛盾 máodùn — contradiction; to conflict; contradictory · 面对矛盾时…… / when facing a contradiction… (矛盾 is a conflict or two sides that do not agree. 矛 is a spear and 盾 is a shield — a famous image for contradiction. 魅力 means charm; 媒体 means the media; 没法儿 means there is no way.)"}]},{"title":"五、默写 Dictation in context","hint":"🔊 listen, read the sentence, type the characters","items":[{"t":"text","q":"méifǎr — there is no way","a":["没法儿"],"say":"没法儿","py":null,"sent":"面对矛盾时又____马上满足所有人的要求。","sent_en":"When facing a contradiction, there was no way to satisfy everyone’s requests at once.","ex":"没法儿 méifǎr — there is no way · 没法儿马上满足所有人的要求。 / there was no way to satisfy everyone’s requests at once. (没法儿 means you cannot do it, or there is no method. Write 没法儿 with 儿. 没 is 2nd-tone méi; 法 is 3rd-tone fǎ; 儿 is the érhua ending r.)"},{"t":"text","q":"méigui — rose","a":["玫瑰"],"say":"玫瑰","py":null,"sent":"车站旁边有人在买卖____。","sent_en":"Beside the station, people were buying and selling roses.","ex":"玫瑰 méigui — rose · 有人在买卖玫瑰。 / People were buying and selling roses. (玫瑰 is the rose flower. 瑰 is neutral-tone gui here, not 1st-tone guī. Do not write 媒体, which means the media and has a similar opening sound méi.)"},{"t":"text","q":"méitǐ — media","a":["媒体"],"say":"媒体","py":null,"sent":"____也在报道附近的美味。","sent_en":"The media were also reporting on the delicious food nearby.","ex":"媒体 méitǐ — media · 媒体也在报道附近的美味。 / The media were also reporting on the delicious food nearby. (媒体 is newspapers, TV, websites and so on. 媒 is 2nd-tone méi; 体 is 3rd-tone tǐ. Do not write 玫瑰, which is a rose.)"},{"t":"text","q":"měishù — art, fine arts","a":["美术"],"say":"美术","py":null,"sent":"后来Alexa被一所____学校录取了。","sent_en":"Later, Alexa was admitted to a fine-arts school.","ex":"美术 měishù — art, fine arts · 被一所美术学校录取了。 / was admitted to a fine-arts school. (美术 is fine art, such as painting and drawing. 美 is 3rd-tone měi, not 2nd-tone méi as in 玫瑰 / 媒体. 术 is 4th-tone shù. Do not write 美味 or 魅力.)"},{"t":"text","q":"měiwèi — delicious food, delicacy","a":["美味"],"say":"美味","py":null,"sent":"媒体也在报道附近的____。","sent_en":"The media were also reporting on the delicious food nearby.","ex":"美味 měiwèi — delicious food, delicacy · 报道附近的美味。 / reporting on the delicious food nearby. (美味 is food that tastes very good. 美 is 3rd-tone měi, the same as in 美术; 味 means flavour, 4th-tone wèi. Do not write 美术 or 魅力.)"},{"t":"text","q":"mèilì — charm, appeal","a":["魅力"],"say":"魅力","py":null,"sent":"她的论文写的是龙在中国美术里的____。","sent_en":"Her thesis was about the charm of the dragon in Chinese art.","ex":"魅力 mèilì — charm, appeal · 龙在中国美术里的魅力。 / the charm of the dragon in Chinese art. (魅力 is the power to attract people. 魅 is 4th-tone mèi, not 3rd-tone měi as in 美术 / 美味. 力 is 4th-tone lì. Do not write 美味 or 美术.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"领","o":["líng","lǐng","lìng","līng"],"a":1,"say":"领","py":"lǐng","sent":"他的领上别着一枚小龙。","sent_en":"On his collar was a little dragon pin.","ex":"领 lǐng — 3rd tone · 他的领上别着一枚小龙。 / On his collar was a little dragon pin. (Here 领 means a collar, and it is 3rd-tone lǐng, the same as in 领带 and 领导. 铃 the bell is 2nd-tone líng; 令 ’to order’ is 4th-tone lìng. Do not read 领 as líng or lìng.)"},{"t":"mc","q":"录","o":["lǔ","lú","lū","lù"],"a":3,"say":"录","py":"lù","sent":"又录了一段录音。","sent_en":"And she also made a recording.","ex":"录 lù — 4th tone · 又录了一段录音。 / and also made a recording. (录 is 4th-tone lù, the same as in 录音 and 录取. 陆地 lùdì also starts with 4th-tone lù, but 漏 ’to leak’ is 4th-tone lòu — a different vowel. Do not read 录 as 3rd-tone lǔ.)"},{"t":"mc","q":"骂","o":["má","mà","mǎ","mā"],"a":1,"say":"骂","py":"mà","sent":"领导近来很忙碌，有时会骂人。","sent_en":"The leader has been very busy recently, and sometimes scolds people.","ex":"骂 mà — 4th tone · 有时会骂人。 / sometimes scolds people. (骂 means to scold or to swear at someone, and it is 4th-tone mà. 马 ’horse’ is 3rd-tone mǎ; do not use that tone here. 买卖 starts with 3rd-tone mǎi, a different word.)"},{"t":"mc","q":"买卖","o":["maimai","mǎimài","mǎimai","máimai"],"a":2,"say":"买卖","py":"mǎimai","sent":"车站旁边有人在买卖玫瑰。","sent_en":"Beside the station, people were buying and selling roses.","ex":"买卖 mǎimai — 3rd tone + neutral tone · 有人在买卖玫瑰。 / People were buying and selling roses. (买 is 3rd-tone mǎi; 卖 is neutral-tone mai here, not 4th-tone mài. 买卖 as a noun means business, or buying and selling. If you read the second syllable as 4th-tone mài, that is the verb ’to sell’ standing alone, not this word.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"今日，Alexa坐上开往城里的列车。列车临时停在站里，铃突然响了。一位灵活的乘务员走过来，他的领上别着一枚小龙，还打着一条红领带。领导请乘客领取新的路线图，因为这趟列车在交通领域一直领先。乘务员还令大家注意安全。这个消息在网上流传得很广。最近有流感，不少旅行社只好临时调整路线。Alexa在网上浏览信息，给旅行社留言，又录了一段录音。她发现车站的水管漏了，水滴到陆地上。路人陆续走过车站。后来Alexa被一所美术学校录取了。她的论文写的是龙在中国美术里的魅力，逻辑很清楚。车站旁边有人在买卖玫瑰，媒体也在报道附近的美味。领导近来很忙碌，有时会骂人，面对矛盾时又没法儿马上满足所有人的要求。买卖中出现了一些毛病。Alexa用毛笔写下留言，心里却很满足。","items":[{"t":"mc","q":"今日Alexa坐上什么车？列车在站里怎样了？","o":["今日，Alexa坐上开往城里的列车。列车临时停在站里，铃突然响了。","今日，Alexa坐上开往乡下的列车。列车没有停，铃也没有响。","今日没有列车，Alexa是走路去城里的。"],"a":0,"ex":"今日，Alexa坐上开往城里的列车。列车临时停在站里，铃突然响了。 / Today, Alexa got on a train heading into the city. The train stopped temporarily in the station, and the bell suddenly rang."},{"t":"mc","q":"乘务员是怎样的？领导请乘客做什么？为什么？","o":["一位忙碌的乘务员走过来，他的领上别着一枚玫瑰，还打着一条黑领带。领导请乘客领取新的论文，因为这趟列车在美术领域一直领先。","一位灵活的乘务员走过来，他的领上别着一枚小龙，还打着一条红领带。领导请乘客领取新的路线图，因为这趟列车在交通领域一直领先。乘务员还令大家注意安全。","乘务员没有走过来，领导也没有请乘客领取路线图。"],"a":1,"ex":"一位灵活的乘务员走过来，他的领上别着一枚小龙，还打着一条红领带。领导请乘客领取新的路线图，因为这趟列车在交通领域一直领先。乘务员还令大家注意安全。 / A flexible, agile attendant walked over. On his collar was a little dragon pin, and he was also wearing a red necktie. The leader asked the passengers to collect a new route map, because this train had always been in the lead in the field of transport. The attendant also ordered everyone to pay attention to safety."},{"t":"mc","q":"网上流传了什么？因为流感，旅行社做了什么？Alexa发现了什么？","o":["这个消息没有流传。最近没有流感，旅行社扩大了路线。Alexa没有浏览信息，也没有留言。","这个消息在网上流传得很广。最近有流感，不少媒体只好临时调整路线。Alexa在网上买卖玫瑰，给领导留言，又录了一段论文。","这个消息在网上流传得很广。最近有流感，不少旅行社只好临时调整路线。Alexa在网上浏览信息，给旅行社留言，又录了一段录音。她发现车站的水管漏了，水滴到陆地上。路人陆续走过车站。"],"a":2,"ex":"这个消息在网上流传得很广。最近有流感，不少旅行社只好临时调整路线。Alexa在网上浏览信息，给旅行社留言，又录了一段录音。她发现车站的水管漏了，水滴到陆地上。路人陆续走过车站。 / This news spread widely online. Recently there has been flu, so quite a few travel agencies had to adjust their routes temporarily. Alexa browsed information online, left a message for the travel agency, and also made a recording. She found that the station’s water pipe had leaked, and the water dripped onto the land. Passersby walked past the station one after another."},{"t":"mc","q":"Alexa被什么学校录取了？她的论文写什么？车站旁边有什么？","o":["后来Alexa被一所美术学校录取了。她的论文写的是龙在中国美术里的魅力，逻辑很清楚。车站旁边有人在买卖玫瑰，媒体也在报道附近的美味。","后来Alexa被一所旅行社录取了。她的论文写的是列车在交通领域的领先，逻辑不清楚。车站旁边有人在买卖毛笔，媒体没有报道美味。","后来没有学校录取Alexa。她没有写论文，车站旁边也没有人买卖玫瑰。"],"a":0,"ex":"后来Alexa被一所美术学校录取了。她的论文写的是龙在中国美术里的魅力，逻辑很清楚。车站旁边有人在买卖玫瑰，媒体也在报道附近的美味。 / Later, Alexa was admitted to a fine-arts school. Her thesis was about the charm of the dragon in Chinese art, and the logic was very clear. Beside the station, people were buying and selling roses, and the media were also reporting on the delicious food nearby."},{"t":"mc","q":"领导近来怎么样？买卖中出现了什么？Alexa最后做了什么？","o":["领导近来很灵活，从不会骂人，面对矛盾时马上满足了所有人的要求。买卖中没有毛病。Alexa用领带写下留言，心里却不满足。","领导近来很忙碌，有时会骂人，面对矛盾时又没法儿马上满足所有人的要求。买卖中出现了一些毛病。Alexa用毛笔写下留言，心里却很满足。","领导近来不忙碌，也没有骂人。买卖很顺利。Alexa没有写下留言。"],"a":1,"ex":"领导近来很忙碌，有时会骂人，面对矛盾时又没法儿马上满足所有人的要求。买卖中出现了一些毛病。Alexa用毛笔写下留言，心里却很满足。 / The leader has been very busy recently, and sometimes scolds people; when facing a contradiction, there was no way to satisfy everyone’s requests at once. Some problems appeared in the buying and selling. Alexa wrote a message with a writing brush, but in her heart she felt very satisfied."}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
