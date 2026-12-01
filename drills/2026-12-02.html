@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 2 Dec 2026 (HSK 5 · Day 20 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">2 Dec 2026 · Day 20 of a new cycle · New HSK 5 chunk 20 (门诊–年夜饭) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"门诊","o":["outpatient clinic","secretary","business card","alarm clock"],"a":0,"say":"门诊","py":"ménzhěn","sent":"今日是年初，Alexa去医院门诊。","sent_en":"Today, at the beginning of the year, Alexa went to the hospital outpatient clinic.","ex":"门诊 ménzhěn — outpatient clinic · 去医院门诊。 / went to the hospital outpatient clinic. (门诊 is the part of a hospital where you see a doctor without staying overnight. 门 means the door or entrance; 诊 is about seeing a doctor. 秘书 means a secretary; 名片 means a business card; 闹钟 means an alarm clock.)"},{"t":"mc","q":"迷","o":["to lose one's way","secret","to be fascinated, to be infatuated","sensitive"],"a":2,"say":"迷","py":"mí","sent":"Alexa却被这个故事迷住了。","sent_en":"But Alexa was fascinated by this story.","ex":"迷 mí — to be fascinated, to be infatuated · 被这个故事迷住了。 / was fascinated by this story. (迷 means to be so interested that you cannot look away. 迷住了 is a common result form. 迷路 means to lose one's way — it starts with the same 迷, but 路 means road. 秘密 means a secret; 敏感 means sensitive. 迷 is 2nd-tone mí.)"},{"t":"mc","q":"迷路","o":["to be fascinated","to lose one's way","to face (a situation)","to describe"],"a":1,"say":"迷路","py":"mílù","sent":"墙上的名称有些模糊，她一时迷路了。","sent_en":"The names on the wall were a little blurred, and for a moment she lost her way.","ex":"迷路 mílù — to lose one's way · 她一时迷路了。 / for a moment she lost her way. (迷路 means you do not know which way to go. 迷 alone means to be fascinated; 面临 means to face a situation; 描述 means to describe. 迷 is 2nd-tone mí; 路 is 4th-tone lù.)"},{"t":"mc","q":"秘密","o":["secretary","close, intimate","famous brand","secret"],"a":3,"say":"秘密","py":"mìmì","sent":"她把一个秘密告诉了秘书。","sent_en":"She told a secret to the secretary.","ex":"秘密 mìmì — secret · 把一个秘密告诉了秘书。 / told a secret to the secretary. (秘密 is something you do not want others to know, or the adjective secret. Both syllables are 4th-tone mì. 秘书 means a secretary — 秘 is the same, but 书 means book or documents. 密切 means close or intimate. 名牌 means a famous brand.)"},{"t":"mc","q":"密切","o":["close, intimate; to become close","secret","secretary","clear, explicit"],"a":0,"say":"密切","py":"mìqiè","sent":"和医院保持密切的联系。","sent_en":"And she kept close contact with the hospital.","ex":"密切 mìqiè — close, intimate; to become close · 保持密切的联系。 / kept close contact. (密切 describes a relationship that is tight and frequent. 切 is 4th-tone qiè. 秘密 means a secret; 秘书 means a secretary; 明确 means clear or explicit. Do not mix 密切 and 秘密 — they share 密, but the second character changes the meaning.)"},{"t":"mc","q":"秘书","o":["star","famous brand","secretary","business card"],"a":2,"say":"秘书","py":"mìshū","sent":"一位能干的秘书走过来，递给她一张名片。","sent_en":"A capable secretary walked over and handed her a business card.","ex":"秘书 mìshū — secretary · 一位能干的秘书走过来。 / A capable secretary walked over. (秘书 is a person who helps with letters, plans and appointments. 秘 is 4th-tone mì; 书 is 1st-tone shū. 明星 means a star; 名牌 means a famous brand; 名片 means a business card. 秘书 and 秘密 both start with 秘.)"},{"t":"mc","q":"面","o":["area","side, aspect, surface","to face (a situation)","to face, to be oriented toward"],"a":1,"say":"面","py":"miàn","sent":"门诊的某一面墙上贴着名牌广告。","sent_en":"On one side of a wall in the clinic, a famous-brand advertisement was posted.","ex":"面 miàn — side, aspect, surface · 某一面墙上。 / on one side of a wall. (Here 面 means a side or a surface, not noodles. 面积 means area — 积 is about how much surface there is. 面临 means to face a problem; 面向 means to be turned toward someone or something. All four start with 面, so look at what follows it.)"},{"t":"mc","q":"面积","o":["business card","gaze, look","pattern, mode","area"],"a":3,"say":"面积","py":"miànjī","sent":"医院内部的面积很大。","sent_en":"The area inside the hospital was very large.","ex":"面积 miànjī — area · 医院内部的面积很大。 / The area inside the hospital was very large. (面积 is how big a surface is, such as a floor or a room. 积 is 1st-tone jī. 名片 means a business card; 目光 means a gaze; 模式 means a pattern or mode. Do not mix 面积 and 面 — 面积 is the size, 面 is the side or surface itself.)"},{"t":"mc","q":"面临","o":["to face (a situation)","to face, to be oriented toward","to describe","to touch"],"a":0,"say":"面临","py":"miànlín","sent":"却已经面临命运的考验。","sent_en":"But she was already facing a test of destiny.","ex":"面临 miànlín — to face · 面临命运的考验。 / was already facing a test of destiny. (面临 means a difficulty or a situation is in front of you, and you must deal with it. 临 is 2nd-tone lín. 面向 means to turn toward a person or a direction, not a problem. 描述 means to describe; 摸 means to touch. 面临 and 面向 look alike — 临 is to arrive or to face a situation; 向 is toward.)"},{"t":"mc","q":"面向","o":["to face (a situation)","close, intimate","to face, to be oriented toward","obvious, evident"],"a":2,"say":"面向","py":"miànxiàng","sent":"她也要面向病人，和医院保持密切的联系。","sent_en":"She still had to face the patients and keep close contact with the hospital.","ex":"面向 miànxiàng — to face, to be oriented toward · 面向病人。 / face the patients. (面向 means to turn toward someone, or to work for a certain group of people. 向 is 4th-tone xiàng. 面临 is to be confronted with a problem; 密切 means close; 明显 means obvious. If the object is a difficulty, use 面临; if it is a person or a direction, use 面向.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"read the English and the sentence, tap the Chinese word · 🔊","items":[{"t":"mc","q":"to describe","o":["描写","描述","摸","明确"],"a":1,"say":"描述","py":"miáoshù","sent":"又明确地描述了该怎么走。","sent_en":"And clearly described how to go.","ex":"描述 miáoshù — to describe · 明确地描述了该怎么走。 / clearly described how to go. (描述 means to say what something is like, or to explain a process. 描 is 2nd-tone miáo; 述 is 4th-tone shù. You also met 描写 in Lesson 5 济南的泉水. 描写 and 描述 are close: 描述 is to describe facts or a route; 描写 is more literary, to depict a scene. 摸 means to touch; 明确 means clear.)"},{"t":"mc","q":"sensitive","o":["明显","秘密","陌生","敏感"],"a":3,"say":"敏感","py":"mǐngǎn","sent":"她对声音很敏感，最怕闹钟闹。","sent_en":"She was very sensitive to sound, and was most afraid of the alarm clock making a noise.","ex":"敏感 mǐngǎn — sensitive · 对声音很敏感。 / very sensitive to sound. (敏感 means you react quickly, sometimes too quickly, to a sound, a feeling or a topic. 敏 is 3rd-tone mǐn, not 2nd-tone míng as in 明显. 明显 means obvious; 秘密 means a secret; 陌生 means unfamiliar.)"},{"t":"mc","q":"name, designation","o":["名称","名牌","名片","明星"],"a":0,"say":"名称","py":"míngchēng","sent":"墙上的名称有些模糊。","sent_en":"The names on the wall were a little blurred.","ex":"名称 míngchēng — name, designation · 墙上的名称有些模糊。 / The names on the wall were a little blurred. (名称 is what something is called, such as the name of a department or a place. 称 is 1st-tone chēng. 名牌 means a famous brand; 名片 means a business card; 明星 means a star. All four start with 名, so look at the second character.)"},{"t":"mc","q":"famous brand","o":["名片","名称","名牌","明星"],"a":2,"say":"名牌","py":"míngpái","sent":"门诊的某一面墙上贴着名牌广告。","sent_en":"On one side of a wall in the clinic, a famous-brand advertisement was posted.","ex":"名牌 míngpái — famous brand · 贴着名牌广告。 / a famous-brand advertisement was posted. (名牌 is a well-known brand, such as a famous make of clothes or watches. 牌 is 2nd-tone pái, like a sign or a label. 名片 is a business card — 片 is 4th-tone piàn. 名称 means a name; 明星 means a star.)"},{"t":"mc","q":"business card","o":["名牌","名片","名称","秘密"],"a":1,"say":"名片","py":"míngpiàn","sent":"递给她一张名片。","sent_en":"The secretary handed her a business card.","ex":"名片 míngpiàn — business card · 递给她一张名片。 / handed her a business card. (名片 is a small card with a person's name and contact details. 片 is 4th-tone piàn. 名牌 means a famous brand; 名称 means a name; 秘密 means a secret. 名片 and 名牌 look close — 片 vs 牌.)"},{"t":"mc","q":"clear, explicit; to clarify","o":["明显","敏感","模糊","明确"],"a":3,"say":"明确","py":"míngquè","sent":"又明确地描述了该怎么走。","sent_en":"And clearly described how to go.","ex":"明确 míngquè — clear, explicit; to clarify · 明确地描述了该怎么走。 / clearly described how to go. (明确 means a meaning or an instruction is clear and definite, or to make it clear. 确 is 4th-tone què. 明显 means obvious to the eye; 敏感 means sensitive; 模糊 means blurred. 明确 is about being precise; 明显 is about being easy to notice.)"},{"t":"mc","q":"obvious, evident","o":["明显","明确","秘密","密切"],"a":0,"say":"明显","py":"míngxiǎn","sent":"情况很明显——在这个年代，明星的生活也难以轻松。","sent_en":"The situation was obvious — in this era, a star's life is also hard to take easily.","ex":"明显 míngxiǎn — obvious, evident · 情况很明显。 / The situation was obvious. (明显 means anyone can see or understand it easily. 显 is 3rd-tone xiǎn. 明确 means explicit or definite; 秘密 means a secret; 密切 means close. 明 is 2nd-tone míng, the same in 明确, 明显, 明星 and 名称.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the sentence · 🔊","items":[{"t":"mc","q":"这位____年纪不大，却已经面临命运的考验。","o":["秘书","男子","明星","病人"],"a":2,"say":"明星","py":"míngxīng","sent":"这位明星年纪不大，却已经面临命运的考验。","sent_en":"This star was not very old, but she was already facing a test of destiny.","ex":"明星 míngxīng — star · 这位明星年纪不大。 / This star was not very old. (明星 is a famous person in film, music or sport. 星 is 1st-tone xīng. 秘书 means a secretary; 男子 means a man; 病人 means a patient. 明星 starts with the same 明 as 明显 and 明确.)"},{"t":"mc","q":"一位男子走过来，说每个人都有自己的____。","o":["面积","命","秘密","模式"],"a":1,"say":"命","py":"mìng","sent":"说每个人都有自己的命。","sent_en":"He said that everyone has their own fate.","ex":"命 mìng — life, fate · 每个人都有自己的命。 / everyone has their own fate. (命 can mean a life, or the fate a person is born with. It is 4th-tone mìng, not 2nd-tone míng as in 明星 or 明显. 命运 also means destiny, but it is a two-character word and sounds more formal and complete. 秘密 means a secret; 模式 means a pattern; 面积 means area.)"},{"t":"mc","q":"却已经面临____的考验。","o":["命运","命","面积","名称"],"a":0,"say":"命运","py":"mìngyùn","sent":"却已经面临命运的考验。","sent_en":"But she was already facing a test of destiny.","ex":"命运 mìngyùn — destiny, fate · 面临命运的考验。 / facing a test of destiny. (命运 is a person's destiny, often the larger path of a life. 运 is 4th-tone yùn. 命 alone also means fate, but 面临命运的考验 is the set phrase here. 面积 means area; 名称 means a name.)"},{"t":"mc","q":"Alexa用手____木头椅子。","o":["描述了","面临了","摸了摸","明确了"],"a":2,"say":"摸","py":"mō","sent":"Alexa用手摸了摸木头椅子。","sent_en":"Alexa touched the wooden chair with her hand.","ex":"摸 mō — to touch · 用手摸了摸木头椅子。 / touched the wooden chair with her hand. (摸 means to feel something with your hand. 摸了摸 is the reduplicated form, a short, light touch. 摸 is 1st-tone mō. 描述 means to describe; 面临 means to face a situation; 明确 means to make clear. Do not mix 摸 and 模糊 — 模糊 means blurred.)"},{"t":"mc","q":"墙上的名称有些____，她一时迷路了。","o":["明确","明显","模糊","密切"],"a":2,"say":"模糊","py":"móhu","sent":"墙上的名称有些模糊，她一时迷路了。","sent_en":"The names on the wall were a little blurred, and for a moment she lost her way.","ex":"模糊 móhu — vague, blurred; to blur · 名称有些模糊。 / The names were a little blurred. (模糊 means not clear to the eye or in meaning. 模 is 2nd-tone mó; 糊 is neutral-tone hu here, not 2nd-tone hú. 明确 means explicit; 明显 means obvious — both are the opposite of 模糊. 密切 means close.)"},{"t":"mc","q":"今年的年夜饭，她想换一种新的____。","o":["面积","名称","命运","模式"],"a":3,"say":"模式","py":"móshì","sent":"今年的年夜饭，她想换一种新的模式。","sent_en":"For this year's New Year's Eve dinner, she wanted to change to a new mode.","ex":"模式 móshì — pattern, mode · 换一种新的模式。 / change to a new mode. (模式 is a way of doing something, or a model that can be repeated. 模 is 2nd-tone mó, the same as in 模糊; 式 is 4th-tone shì. 面积 means area; 名称 means a name; 命运 means destiny. 模糊 and 模式 share 模, but 糊 is blurred and 式 is style or mode.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"哪怕周围再____，她也要面向病人。","o":["敏感","陌生","明显","密切"],"a":1,"say":"陌生","py":"mòshēng","sent":"哪怕周围再陌生，她也要面向病人。","sent_en":"Even if the surroundings were still unfamiliar, she still had to face the patients.","ex":"陌生 mòshēng — strange, unfamiliar · 哪怕周围再陌生。 / even if the surroundings were still unfamiliar. (陌生 means you have not seen a person or a place before. 陌 is 4th-tone mò, not 2nd-tone mó as in 模糊 or 模式. 敏感 means sensitive; 明显 means obvious; 密切 means close. 生 here means unfamiliar, the same idea as in 生词.)"},{"t":"mc","q":"是____位明星的照片。","o":["某","每","这","那"],"a":0,"say":"某","py":"mǒu","sent":"是某位明星的照片。","sent_en":"It was a photo of a certain star.","ex":"某 mǒu — certain, some · 某位明星的照片。 / a photo of a certain star. (某 is used when you do not name the person or thing, or do not want to. It is 3rd-tone mǒu. 每 means every; 这 means this; 那 means that. 某位 is a polite way to say a certain person. Do not mix 某 with 摸 mō, which means to touch.)"},{"t":"mc","q":"递给她一张名片，____很亲切。","o":["木头","面积","目光","名称"],"a":2,"say":"目光","py":"mùguāng","sent":"递给她一张名片，目光很亲切。","sent_en":"She handed her a business card, and her gaze was very kind.","ex":"目光 mùguāng — gaze, look · 目光很亲切。 / (her) gaze was very kind. (目光 is the look in someone's eyes. 目 means eye; 光 is 1st-tone guāng. 木头 means wood; 面积 means area; 名称 means a name. 目 and 木 look close — 目 has a line in the middle, 木 is tree.)"},{"t":"mc","q":"Alexa用手摸了摸____椅子。","o":["模糊","模式","秘密","木头"],"a":3,"say":"木头","py":"mùtou","sent":"Alexa用手摸了摸木头椅子。","sent_en":"Alexa touched the wooden chair with her hand.","ex":"木头 mùtou — wood · 摸了摸木头椅子。 / touched the wooden chair. (木头 is wood, or a thing made of wood. 头 is neutral-tone tou here, not 2nd-tone tóu. 模糊 means blurred; 模式 means a pattern; 秘密 means a secret. 木 is 4th-tone mù, the same as 目 in 目光 — but 木 means wood, 目 means eye.)"},{"t":"mc","q":"____周围再陌生，她也要面向病人。","o":["难得","哪怕","难以","难度"],"a":1,"say":"哪怕","py":"nǎpà","sent":"哪怕周围再陌生，她也要面向病人。","sent_en":"Even if the surroundings were still unfamiliar, she still had to face the patients.","ex":"哪怕 nǎpà — even if, no matter · 哪怕周围再陌生。 / even if the surroundings were still unfamiliar. (哪怕 introduces a situation that does not change the result: even if… still…. 哪 is 3rd-tone nǎ; 怕 is 4th-tone pà. 难得 means rare; 难以 means hard to; 难度 means the degree of difficulty. All four start with 哪 or 难, so look carefully.)"},{"t":"mc","q":"____有这样一天，难度不小。","o":["难得","哪怕","难以","闹钟"],"a":0,"say":"难得","py":"nándé","sent":"难得有这样一天，难度不小。","sent_en":"A day like this was hard to come by, and the degree of difficulty was not small.","ex":"难得 nándé — rare, hard to come by · 难得有这样一天。 / a day like this is hard to come by. (难得 means something does not happen often, so it is valuable. 难 is 2nd-tone nán; 得 is 2nd-tone dé. 哪怕 means even if; 难以 means difficult to do something; 闹钟 means an alarm clock. 难得 is about rarity; 难以 and 难度 are about difficulty.)"},{"t":"mc","q":"难得有这样一天，____不小。","o":["难得","哪怕","难度","难以"],"a":2,"say":"难度","py":"nándù","sent":"难得有这样一天，难度不小。","sent_en":"A day like this was hard to come by, and the degree of difficulty was not small.","ex":"难度 nándù — degree of difficulty · 难度不小。 / the degree of difficulty was not small. (难度 is how hard a task is. 度 is 4th-tone dù, like a measure or degree. 难得 means rare; 哪怕 means even if; 难以 means hard to and is followed by a verb, such as 难以轻松. After 难度 you often use 大, 小 or 高, not a verb.)"}]},{"title":"五、默写 Dictation in context","hint":"🔊 listen, read the sentence, type the characters","items":[{"t":"text","q":"nányǐ — difficult to, hard to","a":["难以"],"say":"难以","py":null,"sent":"在这个年代，明星的生活也____轻松。","sent_en":"In this era, a star's life is also hard to take easily.","ex":"难以 nányǐ — difficult to, hard to · 生活也难以轻松。 / life is also hard to take easily. (难以 is followed by a verb or an adjective used as a verb: 难以忘记, 难以轻松. 难 is 2nd-tone nán; 以 is 3rd-tone yǐ. Do not write 难度, which is a noun meaning degree of difficulty, or 难得, which means rare.)"},{"t":"text","q":"nánzǐ — man, male","a":["男子"],"say":"男子","py":null,"sent":"一位____走过来，说每个人都有自己的命。","sent_en":"A man walked over and said that everyone has their own fate.","ex":"男子 nánzǐ — man, male · 一位男子走过来。 / A man walked over. (男子 is a male person, a little more formal than 男人. 子 is 3rd-tone zǐ. Do not write 难度 or 难以 — they sound close at the start (nán) but are not this word.)"},{"t":"text","q":"nào — noisy, lively; to make a noise","a":["闹"],"say":"闹","py":null,"sent":"她对声音很敏感，最怕闹钟____。","sent_en":"She was very sensitive to sound, and was most afraid of the alarm clock making a noise.","ex":"闹 nào — noisy, lively; to make a noise · 最怕闹钟闹。 / was most afraid of the alarm clock making a noise. (Here 闹 is a verb: to make a noise, to disturb. It is 4th-tone nào. Do not write 闹钟, which is the alarm clock itself. The sentence already has 闹钟 before the blank.)"},{"t":"text","q":"nàozhōng — alarm clock","a":["闹钟"],"say":"闹钟","py":null,"sent":"她对声音很敏感，最怕____闹。","sent_en":"She was very sensitive to sound, and was most afraid of the alarm clock making a noise.","ex":"闹钟 nàozhōng — alarm clock · 最怕闹钟闹。 / was most afraid of the alarm clock making a noise. (闹钟 is a clock that rings to wake you. 闹 is 4th-tone nào; 钟 is 1st-tone zhōng. Write both characters. Do not write only 闹, which is the verb to make a noise.)"},{"t":"text","q":"nèibù — inside, interior","a":["内部"],"say":"内部","py":null,"sent":"医院____的面积很大。","sent_en":"The area inside the hospital was very large.","ex":"内部 nèibù — inside, interior · 医院内部的面积很大。 / The area inside the hospital was very large. (内部 is the inside of a place, a group or an organisation. 内 is 4th-tone nèi; 部 is 4th-tone bù. Do not write 能干, which means capable.)"},{"t":"text","q":"nénggàn — capable, competent","a":["能干"],"say":"能干","py":null,"sent":"一位____的秘书走过来。","sent_en":"A capable secretary walked over.","ex":"能干 nénggàn — capable, competent · 一位能干的秘书走过来。 / A capable secretary walked over. (能干 means someone does a job well and can handle things. 能 is 2nd-tone néng; 干 is 4th-tone gàn. Do not write 内部. 干 here is the 'to do' 干, 4th tone, not 1st-tone gān meaning dry.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"年初","o":["niánchù","niǎnchū","niánchū","niánchú"],"a":2,"say":"年初","py":"niánchū","sent":"今日是年初，Alexa去医院门诊。","sent_en":"Today, at the beginning of the year, Alexa went to the hospital outpatient clinic.","ex":"年初 niánchū — 2nd tone + 1st tone · 今日是年初。 / Today is the beginning of the year. (年 is 2nd-tone nián; 初 is 1st-tone chū, meaning the beginning. Do not read 初 as 4th-tone chù or 2nd-tone chú. 年初 is the start of the year, often January or the first weeks.)"},{"t":"mc","q":"年代","o":["niándài","niándai","niǎndài","niándǎi"],"a":0,"say":"年代","py":"niándài","sent":"在这个年代，明星的生活也难以轻松。","sent_en":"In this era, a star's life is also hard to take easily.","ex":"年代 niándài — 2nd tone + 4th tone · 在这个年代。 / in this era. (年 is 2nd-tone nián; 代 is 4th-tone dài, not neutral dai and not 3rd-tone dǎi. 年代 means an era or a decade, such as the 1990s. Do not mix it with 年初 or 年纪.)"},{"t":"mc","q":"年纪","o":["niánjí","niánjì","niǎnjì","niánjī"],"a":1,"say":"年纪","py":"niánjì","sent":"这位明星年纪不大，却已经面临命运的考验。","sent_en":"This star was not very old, but she was already facing a test of destiny.","ex":"年纪 niánjì — 2nd tone + 4th tone · 年纪不大。 / was not very old. (年纪 is a person's age. 纪 is 4th-tone jì, not 2nd-tone jí and not 1st-tone jī. 年纪 and 年代 both start with nián, but 纪 is about a person's years; 代 is about a period in history.)"},{"t":"mc","q":"年夜饭","o":["niányéfàn","niányěfàn","niányèfán","niányèfàn"],"a":3,"say":"年夜饭","py":"niányèfàn","sent":"今年的年夜饭，她想换一种新的模式。","sent_en":"For this year's New Year's Eve dinner, she wanted to change to a new mode.","ex":"年夜饭 niányèfàn — 2nd + 4th + 4th tone · 今年的年夜饭。 / this year's New Year's Eve dinner. (年 is 2nd-tone nián; 夜 is 4th-tone yè, not 2nd-tone yé and not 3rd-tone yě; 饭 is 4th-tone fàn, not 2nd-tone fán. 年夜饭 is the family dinner on Chinese New Year's Eve.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"今日是年初，Alexa去医院门诊。医院内部的面积很大，墙上的名称有些模糊，她一时迷路了。一位能干的秘书走过来，递给她一张名片，目光很亲切，又明确地描述了该怎么走。门诊的某一面墙上贴着名牌广告，是某位明星的照片。这位明星年纪不大，却已经面临命运的考验：她对声音很敏感，最怕闹钟闹。哪怕周围再陌生，她也要面向病人，和医院保持密切的联系。她把一个秘密告诉了秘书：今年的年夜饭，她想换一种新的模式。Alexa用手摸了摸木头椅子。一位男子走过来，说每个人都有自己的命。情况很明显——在这个年代，明星的生活也难以轻松。难得有这样一天，难度不小，Alexa却被这个故事迷住了。","items":[{"t":"mc","q":"今日是什么时候？Alexa去了哪里？她怎么了？","o":["今日是年末，Alexa去学校门诊。医院外部的面积很小，墙上的名称很明确，她没有迷路。","今日没有门诊，Alexa在家里吃年夜饭，也没有迷路。","今日是年初，Alexa去医院门诊。医院内部的面积很大，墙上的名称有些模糊，她一时迷路了。"],"a":2,"ex":"今日是年初，Alexa去医院门诊。医院内部的面积很大，墙上的名称有些模糊，她一时迷路了。 / Today, at the beginning of the year, Alexa went to the hospital outpatient clinic. The area inside the hospital was very large, the names on the wall were a little blurred, and for a moment she lost her way."},{"t":"mc","q":"秘书做了什么？墙上贴着什么？","o":["一位能干的秘书走过来，递给她一张名片，目光很亲切，又明确地描述了该怎么走。门诊的某一面墙上贴着名牌广告，是某位明星的照片。","一位陌生的男子走过来，递给她一张名牌，目光很模糊，又秘密地描述了该怎么走。墙上贴着闹钟广告。","秘书没有走过来，也没有名片。墙上贴着木头椅子的照片。"],"a":0,"ex":"一位能干的秘书走过来，递给她一张名片，目光很亲切，又明确地描述了该怎么走。门诊的某一面墙上贴着名牌广告，是某位明星的照片。 / A capable secretary walked over, handed her a business card, her gaze was very kind, and she clearly described how to go. On one side of a wall in the clinic, a famous-brand advertisement was posted; it was a photo of a certain star."},{"t":"mc","q":"这位明星面临什么？她对什么敏感？她要怎么做？","o":["这位明星年纪很大，没有面临考验。她对光线很敏感，最怕木头闹。她不想面向病人。","这位明星年纪不大，却已经面临命运的考验：她对声音很敏感，最怕闹钟闹。哪怕周围再陌生，她也要面向病人，和医院保持密切的联系。","这位明星面临面积的考验：她对名称很敏感，最怕秘书闹。哪怕周围再密切，她也不面向病人。"],"a":1,"ex":"这位明星年纪不大，却已经面临命运的考验：她对声音很敏感，最怕闹钟闹。哪怕周围再陌生，她也要面向病人，和医院保持密切的联系。 / This star was not very old, but she was already facing a test of destiny: she was very sensitive to sound, and was most afraid of the alarm clock making a noise. Even if the surroundings were still unfamiliar, she still had to face the patients and keep close contact with the hospital."},{"t":"mc","q":"明星告诉秘书什么秘密？Alexa摸了什么？男子说了什么？","o":["她把一个秘密告诉了秘书：今年的年夜饭，她想换一种新的模式。Alexa用手摸了摸木头椅子。一位男子走过来，说每个人都有自己的命。","她把一个秘密告诉了男子：今年的门诊，她想换一种新的面积。Alexa用手摸了摸名牌广告。一位秘书走过来，说每个人都有自己的命运。","她没有告诉秘书任何秘密。Alexa没有摸椅子。也没有男子走过来。"],"a":0,"ex":"她把一个秘密告诉了秘书：今年的年夜饭，她想换一种新的模式。Alexa用手摸了摸木头椅子。一位男子走过来，说每个人都有自己的命。 / She told a secret to the secretary: for this year's New Year's Eve dinner, she wanted to change to a new mode. Alexa touched the wooden chair with her hand. A man walked over and said that everyone has their own fate."},{"t":"mc","q":"这个年代明星的生活怎样？Alexa觉得这一天如何？","o":["情况不明显——在这个年代，明星的生活十分轻松。这样的一天并不难得，难度很小，Alexa对这个故事并不迷。","情况很模糊——在这个年初，明星的生活也难以忙碌。难得有这样一年，难度不大，Alexa却迷路了。","情况很明显——在这个年代，明星的生活也难以轻松。难得有这样一天，难度不小，Alexa却被这个故事迷住了。"],"a":2,"ex":"情况很明显——在这个年代，明星的生活也难以轻松。难得有这样一天，难度不小，Alexa却被这个故事迷住了。 / The situation was obvious — in this era, a star's life is also hard to take easily. A day like this was hard to come by, and the degree of difficulty was not small, but Alexa was fascinated by this story."}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
