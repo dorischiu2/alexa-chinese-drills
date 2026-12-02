@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 3 Dec 2026 (HSK 5 · Day 21 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">3 Dec 2026 · Day 21 of a new cycle · New HSK 5 chunk 21 (念–平均) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"念","o":["to read aloud, to miss","to spell, pinyin","to hire","to arrange"],"a":0,"say":"念","py":"niàn","sent":"Alexa跟着念了一段拼音。","sent_en":"Alexa followed along and read a passage of pinyin aloud.","ex":"念 niàn — to read aloud, to miss · 跟着念了一段拼音。 / followed along and read a passage of pinyin aloud. (Here 念 means to read aloud. It can also mean to miss someone, as in 想念. 念 is 4th-tone niàn. 拼音 means pinyin, the Roman letters for Mandarin sounds; 念 is the action of reading them out. 聘请 means to hire; 排列 means to arrange.)"},{"t":"mc","q":"牛仔裤","o":["brand","variety, breed","jeans","basin"],"a":2,"say":"牛仔裤","py":"niúzǎikù","sent":"她在一条平平的跑道旁，碰见一位穿牛仔裤的女子。","sent_en":"Beside a flat track, she ran into a woman wearing jeans.","ex":"牛仔裤 niúzǎikù — jeans · 穿牛仔裤的女子。 / a woman wearing jeans. (牛仔裤 are denim trousers. 牛 is 2nd-tone niú; 仔 is 3rd-tone zǎi; 裤 is 4th-tone kù. 品牌 means a brand; 品种 means a variety or breed; 盆 means a basin. 牛仔裤 is the name of the trousers, not the brand.)"},{"t":"mc","q":"浓","o":["flat, level","dense, thick, strong","calm, quiet","average"],"a":1,"say":"浓","py":"nóng","sent":"那位女子正在用一只盆洗菜，茶很浓，神情却很平静。","sent_en":"That woman was washing vegetables in a basin; the tea was strong, but her expression was calm.","ex":"浓 nóng — dense, thick, strong · 茶很浓。 / the tea was strong. (浓 describes tea, coffee, smoke, colour or fog that is strong or thick. 浓 is 2nd-tone nóng. 平 means flat; 平静 means calm; 平均 means average. Do not mix 浓 and 平静 — the tea is strong, but her face is calm.)"},{"t":"mc","q":"农民","o":["agriculture","brand","police substation","farmer"],"a":3,"say":"农民","py":"nóngmín","sent":"“哦，原来你是农民！”Alexa说。","sent_en":"“Oh, so you are a farmer!” Alexa said.","ex":"农民 nóngmín — farmer · 原来你是农民！ / so you are a farmer! (农民 is a person who works on the land. You also met 农民 in textbook Lesson 4. 农 is 2nd-tone nóng; 民 is 2nd-tone mín. 农业 means agriculture, the work or industry; 农民 is the person. 品牌 means a brand; 派出所 means a police substation.)"},{"t":"mc","q":"农业","o":["agriculture","farmer","jeans","runway, track"],"a":0,"say":"农业","py":"nóngyè","sent":"偶然，Alexa去欧洲拍摄一部关于农业的纪录片。","sent_en":"By chance, Alexa went to Europe to shoot a documentary about agriculture.","ex":"农业 nóngyè — agriculture · 一部关于农业的纪录片。 / a documentary about agriculture. (农业 is farming as a field of work, or the agricultural industry. 业 is 4th-tone yè. 农民 is the farmer; 农业 is the work. 牛仔裤 means jeans; 跑道 means a runway or a sports track.)"},{"t":"mc","q":"女子","o":["farmer","man, male","woman, female","secretary"],"a":2,"say":"女子","py":"nǚzǐ","sent":"她在一条平平的跑道旁，碰见一位穿牛仔裤的女子。","sent_en":"Beside a flat track, she ran into a woman wearing jeans.","ex":"女子 nǚzǐ — woman, female · 一位穿牛仔裤的女子。 / a woman wearing jeans. (女子 is a female person, a little more formal than 女人. Both syllables are 3rd-tone in the official spelling nǚzǐ. You met 男子 yesterday — 男子 is male; 女子 is female. 农民 means a farmer; 秘书 means a secretary.)"},{"t":"mc","q":"哦","o":["hey (calling someone)","oh (I see / I understand)","yes (agreement)","wow (surprise only)"],"a":1,"say":"哦","py":"ò","sent":"“哦，原来你是农民！”Alexa说。","sent_en":"“Oh, so you are a farmer!” Alexa said.","ex":"哦 ò — oh (I see / I understand) · “哦，原来你是农民！” / “Oh, so you are a farmer!” (哦 ò is a 4th-tone sound we use when we suddenly understand something. It is not 哎 āi, which is used to call someone, and it is not a word for “yes”. The bank tone is ò, not 2nd-tone ó, which can sound more like a question.)"},{"t":"mc","q":"欧洲","o":["Asia","Africa","the countryside","Europe"],"a":3,"say":"欧洲","py":"Ōuzhōu","sent":"偶然，Alexa去欧洲拍摄一部关于农业的纪录片。","sent_en":"By chance, Alexa went to Europe to shoot a documentary about agriculture.","ex":"欧洲 Ōuzhōu — Europe · 去欧洲拍摄。 / went to Europe to shoot (a film). (欧洲 is the continent of Europe. Both syllables are 1st tone: Ōu zhōu. The Ō is written with a capital letter because it is a place name. It is not Asia, Africa, or “the countryside”.)"},{"t":"mc","q":"偶然","o":["accidental, by chance","safe, peaceful","to approve","to accompany"],"a":0,"say":"偶然","py":"ǒurán","sent":"偶然，Alexa去欧洲拍摄一部关于农业的纪录片。","sent_en":"By chance, Alexa went to Europe to shoot a documentary about agriculture.","ex":"偶然 ǒurán — accidental, by chance · 偶然，Alexa去欧洲拍摄。 / By chance, Alexa went to Europe to shoot (a film). (偶然 means something was not planned; it just happened. 偶 is 3rd-tone ǒu; 然 is 2nd-tone rán. 平安 means safe; 批准 means to approve; 陪伴 means to accompany.)"},{"t":"mc","q":"拍摄","o":["to arrange","to deliver","to shoot (photo or film)","to hire"],"a":2,"say":"拍摄","py":"pāishè","sent":"偶然，Alexa去欧洲拍摄一部关于农业的纪录片。","sent_en":"By chance, Alexa went to Europe to shoot a documentary about agriculture.","ex":"拍摄 pāishè — to shoot (photo or film) · 去欧洲拍摄一部纪录片。 / went to Europe to shoot a documentary. (拍摄 means to take photos or to film. 拍 is 1st-tone pāi; 摄 is 4th-tone shè. 排列 means to arrange; 配送 means to deliver; 聘请 means to hire. 拍摄 is about a camera, not about lining things up.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"read the English and the sentence, tap the Chinese word · 🔊","items":[{"t":"mc","q":"to arrange","o":["批准","排列","培训","拍摄"],"a":1,"say":"排列","py":"páiliè","sent":"把新品种排列好后配送出去。","sent_en":"After arranging the new varieties neatly, they delivered them out.","ex":"排列 páiliè — to arrange · 把新品种排列好。 / arranging the new varieties neatly. (排列 means to put things in a line or in order. 排 is 2nd-tone pái; 列 is 4th-tone liè. 批准 means to approve; 培训 means to train; 拍摄 means to film. 排列 is about position and order.)"},{"t":"mc","q":"to send, to dispatch","o":["赔","配","盆","派"],"a":3,"say":"派","py":"pài","sent":"派出所派了一位工作人员和她们配合。","sent_en":"The police substation sent a staff member to coordinate with them.","ex":"派 pài — to send, to dispatch · 派出所派了一位工作人员。 / The police substation sent a staff member. (Here 派 is a verb: to send someone to do a job. 派 is 4th-tone pài. 赔 péi means to compensate; 配 pèi means to match; 盆 pén means a basin. These four look or sound close — check the tone and the meaning. 派 can also mean a group or a faction, or be a measure word for groups.)"},{"t":"mc","q":"police substation","o":["派出所","跑道","培训","品牌"],"a":0,"say":"派出所","py":"pàichūsuǒ","sent":"她请Alexa陪伴她去派出所。","sent_en":"She asked Alexa to accompany her to the police substation.","ex":"派出所 pàichūsuǒ — police substation · 陪伴她去派出所。 / accompany her to the police substation. (派出所 is a local police office. 派 is 4th-tone pài; 出 is 1st-tone chū; 所 is 3rd-tone suǒ. 跑道 means a track or runway; 培训 means training; 品牌 means a brand. 派出所 starts with 派, but here 派出所 is the place, not the verb “to send”.)"},{"t":"mc","q":"runway, track","o":["派出所","盆","跑道","品牌"],"a":2,"say":"跑道","py":"pǎodào","sent":"她在一条平平的跑道旁，碰见一位穿牛仔裤的女子。","sent_en":"Beside a flat track, she ran into a woman wearing jeans.","ex":"跑道 pǎodào — runway, track · 在一条平平的跑道旁。 / beside a flat track. (跑道 can be a running track, or an airport runway. 跑 is 3rd-tone pǎo; 道 is 4th-tone dào. Here it is a flat track beside which Alexa met the woman. 派出所 means a police substation; 盆 means a basin; 品牌 means a brand.)"},{"t":"mc","q":"to compensate","o":["派","赔","配","陪"],"a":1,"say":"赔","py":"péi","sent":"要是不小心碰坏东西，就得赔。","sent_en":"If you bump into something and break it, you have to compensate for it.","ex":"赔 péi — to compensate · 碰坏东西，就得赔。 / if you break something, you have to compensate. (赔 means to pay for damage, or to lose money in business. 赔 is 2nd-tone péi. 派 pài means to send; 配 pèi means to match; 陪 péi (as in 陪伴) means to accompany — same tone as 赔, but a different character. If you break something, you 赔; if you go with someone, you 陪伴.)"},{"t":"mc","q":"to accompany","o":["赔","培养","陪伴","配送"],"a":2,"say":"陪伴","py":"péibàn","sent":"她请Alexa陪伴她去派出所。","sent_en":"She asked Alexa to accompany her to the police substation.","ex":"陪伴 péibàn — to accompany · 请Alexa陪伴她去派出所。 / asked Alexa to accompany her to the police substation. (陪伴 means to stay with someone and go along with them. 陪 is 2nd-tone péi; 伴 is 4th-tone bàn. 赔 means to compensate — same péi sound, different character. 培养 means to cultivate; 配送 means to deliver.)"},{"t":"mc","q":"to train","o":["培训","培养","配送","拍摄"],"a":0,"say":"培训","py":"péixùn","sent":"他们先培训，再培养配送人员。","sent_en":"They first ran training, then cultivated delivery staff.","ex":"培训 péixùn — to train · 他们先培训。 / They first ran training. (培训 is training, often a course or a class that teaches skills. 培 is 2nd-tone péi; 训 is 4th-tone xùn. 培养 means to cultivate or to foster someone over a longer time. 培训 is the course; 培养 is the longer process of helping someone grow. 配送 means to deliver; 拍摄 means to film.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the sentence · 🔊","items":[{"t":"mc","q":"他们先培训，再____配送人员。","o":["排列","陪伴","培养","拍摄"],"a":2,"say":"培养","py":"péiyǎng","sent":"他们先培训，再培养配送人员。","sent_en":"They first ran training, then cultivated delivery staff.","ex":"培养 péiyǎng — to cultivate, to foster · 再培养配送人员。 / then cultivated delivery staff. (培养 means to help a person, a habit or a skill grow over time. 养 is 3rd-tone yǎng. 培训 is a training course; 培养 is longer-term fostering. 排列 means to arrange; 陪伴 means to accompany; 拍摄 means to film.)"},{"t":"mc","q":"这件衣服很____她的牛仔裤。","o":["派","配","赔","盆"],"a":1,"say":"配","py":"pèi","sent":"这件衣服很配她的牛仔裤。","sent_en":"This piece of clothing went very well with her jeans.","ex":"配 pèi — to match; suitable, well-matched · 很配她的牛仔裤。 / went very well with her jeans. (配 means two things go well together, or to match A with B. 配 is 4th-tone pèi. 派 pài means to send; 赔 péi means to compensate; 盆 pén means a basin. 配合 and 配送 also start with 配, but here 配 stands alone: “to go well with”.)"},{"t":"mc","q":"派出所派了一位工作人员和她们____。","o":["配合","配送","赔","骗"],"a":0,"say":"配合","py":"pèihé","sent":"派出所派了一位工作人员和她们配合。","sent_en":"The police substation sent a staff member to coordinate with them.","ex":"配合 pèihé — to coordinate, to cooperate · 和她们配合。 / coordinate with them. (配合 means to work together and fit in with other people’s actions. 合 is 2nd-tone hé. 配送 means to deliver goods; 赔 means to compensate; 骗 means to cheat. 配合 is about people working together, not about sending packages.)"},{"t":"mc","q":"把新品种排列好后____出去。","o":["培训","培养","批准","配送"],"a":3,"say":"配送","py":"pèisòng","sent":"把新品种排列好后配送出去。","sent_en":"After arranging the new varieties neatly, they delivered them out.","ex":"配送 pèisòng — to deliver · 配送出去。 / delivered them out. (配送 means to send goods to the customer, often from a store or a warehouse. 送 is 4th-tone sòng. 培训 means to train; 培养 means to cultivate; 批准 means to approve. 配合 is to cooperate; 配送 is to deliver.)"},{"t":"mc","q":"那位女子正在用一只____洗菜。","o":["匹","批","盆","平"],"a":2,"say":"盆","py":"pén","sent":"那位女子正在用一只盆洗菜。","sent_en":"That woman was washing vegetables in a basin.","ex":"盆 pén — basin · 用一只盆洗菜。 / washing vegetables in a basin. (盆 is a bowl-like container for water, plants or washing. 盆 is 2nd-tone pén, and the measure word is 只. 匹 is the measure word for horses; 批 is the measure word for batches; 平 means flat. Do not mix the container 盆 with the measure words 批 and 匹.)"},{"t":"mc","q":"要是不小心____坏东西，就得赔。","o":["骗","拼","批","碰"],"a":3,"say":"碰","py":"pèng","sent":"要是不小心碰坏东西，就得赔。","sent_en":"If you bump into something and break it, you have to compensate for it.","ex":"碰 pèng — to bump, to touch · 碰坏东西，就得赔。 / if you bump into something and break it, you have to compensate. (碰 means to knock against something, or to touch it. You also met 碰 in textbook Lesson 5 济南的泉水. 碰 is 4th-tone pèng. 碰见 means to run into a person; 碰坏 means to break something by bumping it. 骗 means to cheat; 拼 means to work hard; 批 is a measure word for batches.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"她在一条平平的跑道旁，____一位穿牛仔裤的女子。","o":["碰","碰见","陪伴","赔偿"],"a":1,"say":"碰见","py":"pèngjiàn","sent":"她在一条平平的跑道旁，碰见一位穿牛仔裤的女子。","sent_en":"Beside a flat track, she ran into a woman wearing jeans.","ex":"碰见 pèngjiàn — to run into, to meet · 碰见一位穿牛仔裤的女子。 / ran into a woman wearing jeans. (碰见 means you meet someone, often by chance. 见 is 4th-tone jiàn. 碰 alone means to bump or to touch a thing; 碰见 is to meet a person. 陪伴 means to accompany someone on purpose; 赔偿 is a word for compensation, related to 赔.)"},{"t":"mc","q":"并批准了这一____产品。","o":["批","匹","盆","平"],"a":0,"say":"批","py":"pī","sent":"并批准了这一批产品。","sent_en":"And they approved this batch of products.","ex":"批 pī — measure word for batches · 这一批产品。 / this batch of products. (Here 批 is a measure word: 一批, 这一批, a group of goods made or sent together. 批 is 1st-tone pī. 批 can also be a verb meaning to criticise or to approve, as in 批准. 匹 is the measure word for horses; 盆 is a basin; 平 means flat. For products in a group, use 批; for horses, use 匹.)"},{"t":"mc","q":"并____了这一批产品。","o":["批评","排列","批准","评"],"a":2,"say":"批准","py":"pīzhǔn","sent":"并批准了这一批产品。","sent_en":"And they approved this batch of products.","ex":"批准 pīzhǔn — to approve · 批准了这一批产品。 / approved this batch of products. (批准 means an official person or office says yes to a plan, a product or a document. 准 is 3rd-tone zhǔn. 批评 means to criticise — it also starts with 批, but the meaning is the opposite of a friendly “yes”. 排列 means to arrange; 评 means to judge or to comment.)"},{"t":"mc","q":"她们又碰见一____马。","o":["批","盆","品","匹"],"a":3,"say":"匹","py":"pǐ","sent":"她们又碰见一匹马。","sent_en":"They also ran into a horse.","ex":"匹 pǐ — measure word for horses, cloth · 一匹马。 / a horse. (匹 is used to count horses, and also bolts of cloth. 匹 is 3rd-tone pǐ, not 1st-tone pī. 批 is the measure word for batches of products; 盆 is a basin; 品 relates to quality or products. One horse is 一匹马; one batch of goods is 一批产品.)"},{"t":"mc","q":"不要被人____，也要拼。","o":["赔","骗","派","配"],"a":1,"say":"骗","py":"piàn","sent":"不要被人骗，也要拼。","sent_en":"Do not let people cheat you, and you must also work hard.","ex":"骗 piàn — to cheat, to deceive · 不要被人骗。 / do not let people cheat you. (骗 means to trick someone or to lie in order to get something. 骗 is 4th-tone piàn. 赔 péi means to compensate — a different tone and a different character. 派 pài means to send; 配 pèi means to match. If you break something, you 赔; if someone lies to you, they 骗 you.)"},{"t":"mc","q":"不要被人骗，也要____。","o":["拼","拼音","品","聘"],"a":0,"say":"拼","py":"pīn","sent":"不要被人骗，也要拼。","sent_en":"Do not let people cheat you, and you must also work hard.","ex":"拼 pīn — to piece together, to work hard · 也要拼。 / you must also work hard. (拼 can mean to put pieces together, or to give all your effort. Here it means to work hard. 拼 is 1st-tone pīn. 拼音 is the Roman-letter spelling of Chinese; it starts with 拼, but it is not the verb “to work hard”. 品 relates to quality; 聘 is the first character of 聘请, to hire.)"},{"t":"mc","q":"Alexa跟着念了一段____。","o":["拼","品","拼音","品牌"],"a":2,"say":"拼音","py":"pīnyīn","sent":"Alexa跟着念了一段拼音。","sent_en":"Alexa followed along and read a passage of pinyin aloud.","ex":"拼音 pīnyīn — to spell, pinyin · 念了一段拼音。 / read a passage of pinyin aloud. (拼音 is the official way of writing Mandarin sounds in Roman letters, and also the verb “to spell in pinyin”. Both syllables are 1st tone: pīn yīn. 拼 alone means to piece together or to work hard; 品 relates to quality; 品牌 means a brand. 念拼音 is to read the pinyin aloud.)"}]},{"title":"五、默写 Dictation in context","hint":"🔊 listen, read the sentence, type the characters","items":[{"t":"text","q":"pǐn — character, quality; (product)","a":["品"],"say":"品","py":null,"sent":"聘请工人要看人____。","sent_en":"When hiring workers, you should look at their character.","ex":"品 pǐn — character, quality; (product) · 要看人品。 / you should look at their character. (品 can be a suffix about quality or character, and it also appears in words for products. 品 is 3rd-tone pǐn. In 人品 it means a person’s character. 品牌 means a brand; 品质 means quality; 品种 means a variety. Type 品 only — the 人 is already in the sentence.)"},{"t":"text","q":"pǐnpái — brand","a":["品牌"],"say":"品牌","py":null,"sent":"产品的品质很好，____也不错。","sent_en":"The quality of the products was very good, and the brand was not bad either.","ex":"品牌 pǐnpái — brand · 品牌也不错。 / the brand was not bad either. (品牌 is the name of a company or a product line that people recognise. 牌 is 2nd-tone pái. 品质 means quality — how good the thing is; 品牌 is the name it is sold under. 品种 means a variety or breed.)"},{"t":"text","q":"pǐnzhì — quality","a":["品质"],"say":"品质","py":null,"sent":"产品的____很好，品牌也不错。","sent_en":"The quality of the products was very good, and the brand was not bad either.","ex":"品质 pǐnzhì — quality · 产品的品质很好。 / the quality of the products was very good. (品质 is how good something is, such as material, work or character. 质 is 4th-tone zhì. 品牌 is the brand name; 品种 is the type or breed. Do not mix 品质 and 品牌 — one is quality, the other is the name.)"},{"t":"text","q":"pǐnzhǒng — variety, breed","a":["品种"],"say":"品种","py":null,"sent":"把新____排列好后配送出去。","sent_en":"After arranging the new varieties neatly, they delivered them out.","ex":"品种 pǐnzhǒng — variety, breed · 把新品种排列好。 / arranging the new varieties neatly. (品种 is a type of product, plant or animal. 种 is 3rd-tone zhǒng. Official spelling keeps both 3rd tones: pǐnzhǒng. 品牌 means a brand; 品质 means quality. 品种 is “what type”, not “how good” or “what name”.)"},{"t":"text","q":"pìnqǐng — to hire","a":["聘请"],"say":"聘请","py":null,"sent":"____工人要看人品。","sent_en":"When hiring workers, you should look at their character.","ex":"聘请 pìnqǐng — to hire · 聘请工人要看人品。 / When hiring workers, you should look at their character. (聘请 means to ask someone to take a job, often a more formal kind of hiring. 聘 is 4th-tone pìn; 请 is 3rd-tone qǐng. It is not 拼音, and it is not 品. 培训 is to train people you already have; 聘请 is to hire them first.)"},{"t":"text","q":"píng — flat, level","a":["平"],"say":"平","py":null,"sent":"她在一条____平的跑道旁，碰见一位穿牛仔裤的女子。","sent_en":"Beside a flat track, she ran into a woman wearing jeans.","ex":"平 píng — flat, level · 一条平平的跑道。 / a flat track. (平 means flat, level, or even. 平 is 2nd-tone píng. 平平的 is a common reduplicated form, “nice and flat”. 评 means to judge; 凭 means to rely on — both are also píng, but they are different characters. Type one 平; the second 平 is already in the sentence.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"平安","o":["píng’ǎn","pǐng’ān","píng’ān","píng’àn"],"a":2,"say":"平安","py":"píng’ān","sent":"大家祝她们平安，生活保持平衡。","sent_en":"Everyone wished them safety, and that their lives would stay in balance.","ex":"平安 píng’ān — 2nd tone + 1st tone · 祝她们平安。 / wished them safety. (平 is 2nd-tone píng; 安 is 1st-tone ān, not 3rd-tone ǎn and not 4th-tone àn. 平安 means safe and well. 平衡 is also in this family, but 衡 is 2nd-tone héng.)"},{"t":"mc","q":"平衡","o":["pínghéng","pínghěng","píngheng","pǐnghéng"],"a":0,"say":"平衡","py":"pínghéng","sent":"大家祝她们平安，生活保持平衡。","sent_en":"Everyone wished them safety, and that their lives would stay in balance.","ex":"平衡 pínghéng — 2nd tone + 2nd tone · 生活保持平衡。 / that their lives would stay in balance. (平 is 2nd-tone píng; 衡 is 2nd-tone héng, not 3rd-tone hěng, and not a neutral heng. 平安 ends with 1st-tone ān; 平衡 ends with 2nd-tone héng. 平衡 means a steady balance, or to balance two sides.)"},{"t":"mc","q":"评价","o":["píngjiá","píngjià","píngjiǎ","pǐngjià"],"a":1,"say":"评价","py":"píngjià","sent":"产品的品质很好，品牌也不错，平均评价很高。","sent_en":"The quality of the products was very good, the brand was not bad either, and the average evaluation was very high.","ex":"评价 píngjià — 2nd tone + 4th tone · 平均评价很高。 / the average evaluation was very high. (评 is 2nd-tone píng; 价 is 4th-tone jià, not 2nd-tone jiá and not 3rd-tone jiǎ. 评价 means to judge the value of something, or the judgement itself. 平均 is 2nd + 1st: píngjūn.)"},{"t":"mc","q":"平均","o":["píngjùn","píngjǔn","pǐngjūn","píngjūn"],"a":3,"say":"平均","py":"píngjūn","sent":"产品的品质很好，品牌也不错，平均评价很高。","sent_en":"The quality of the products was very good, the brand was not bad either, and the average evaluation was very high.","ex":"平均 píngjūn — 2nd tone + 1st tone · 平均评价很高。 / the average evaluation was very high. (平 is 2nd-tone píng; 均 is 1st-tone jūn, not 4th-tone jùn and not 3rd-tone jǔn. 平均 means average, or to average. 评价 ends with 4th-tone jià; 平均 ends with 1st-tone jūn. 平静 píngjìng is a different word: 静 is 4th-tone jìng, “calm”.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"偶然，Alexa去欧洲拍摄一部关于农业的纪录片。她在一条平平的跑道旁，碰见一位穿牛仔裤的女子。“哦，原来你是农民！”Alexa说。那位女子正在用一只盆洗菜，茶很浓，神情却很平静。她请Alexa陪伴她去派出所。派出所派了一位工作人员和她们配合。他们先培训，再培养配送人员，把新品种排列好后配送出去，并批准了这一批产品。产品的品质很好，品牌也不错，平均评价很高。女子凭经验说：聘请工人要看人品，不要被人骗，也要拼。要是不小心碰坏东西，就得赔。她们又碰见一匹马。Alexa跟着念了一段拼音。她凭借这次机会学习农业。这件衣服很配她的牛仔裤。大家祝她们平安，生活保持平衡。","items":[{"t":"mc","q":"偶然，Alexa去了哪里？她去做什么？","o":["偶然，Alexa去派出所拍摄一部关于培训的纪录片。","Alexa没有去欧洲，她只在家里念拼音。","偶然，Alexa去欧洲拍摄一部关于农业的纪录片。"],"a":2,"ex":"偶然，Alexa去欧洲拍摄一部关于农业的纪录片。 / By chance, Alexa went to Europe to shoot a documentary about agriculture."},{"t":"mc","q":"她在哪儿碰见了谁？那人是做什么的？她正在做什么？","o":["她在一条平平的跑道旁，碰见一位穿牛仔裤的女子。“哦，原来你是农民！”Alexa说。那位女子正在用一只盆洗菜，茶很浓，神情却很平静。","她在派出所旁，碰见一位穿品牌衣服的男子。那人正在配送产品，茶很淡，神情却很紧张。","她在农业学校旁，碰见一位老师。那人正在培训工人，没有用盆洗菜。"],"a":0,"ex":"她在一条平平的跑道旁，碰见一位穿牛仔裤的女子。“哦，原来你是农民！”Alexa说。那位女子正在用一只盆洗菜，茶很浓，神情却很平静。 / Beside a flat track, she ran into a woman wearing jeans. “Oh, so you are a farmer!” Alexa said. That woman was washing vegetables in a basin; the tea was strong, but her expression was calm."},{"t":"mc","q":"她们去派出所做了什么？工作人员怎样配合？","o":["她请Alexa陪伴她去跑道。派出所没有派人来。他们先拍摄，再聘请农民，把旧品种骗走了。","她请Alexa陪伴她去派出所。派出所派了一位工作人员和她们配合。他们先培训，再培养配送人员，把新品种排列好后配送出去，并批准了这一批产品。","她一个人去了派出所。工作人员只批评了她们，没有批准这一批产品，也没有配送。"],"a":1,"ex":"她请Alexa陪伴她去派出所。派出所派了一位工作人员和她们配合。他们先培训，再培养配送人员，把新品种排列好后配送出去，并批准了这一批产品。 / She asked Alexa to accompany her to the police substation. The police substation sent a staff member to coordinate with them. They first ran training, then cultivated delivery staff, arranged the new varieties neatly and delivered them out, and approved this batch of products."},{"t":"mc","q":"产品怎样？女子凭经验说了什么？","o":["产品的品质很好，品牌也不错，平均评价很高。女子凭经验说：聘请工人要看人品，不要被人骗，也要拼。","产品的品质很差，品牌也不好，平均评价很低。女子凭经验说：聘请工人不必看人品，可以被人骗，不必拼。","产品没有品牌，也没有评价。女子说：不要聘请工人，只要赔钱。"],"a":0,"ex":"产品的品质很好，品牌也不错，平均评价很高。女子凭经验说：聘请工人要看人品，不要被人骗，也要拼。 / The quality of the products was very good, the brand was not bad either, and the average evaluation was very high. The woman said from experience: when hiring workers, you should look at their character; do not let people cheat you, and you must also work hard."},{"t":"mc","q":"后来还发生了什么？Alexa做了什么、学到了什么？大家祝她们什么？","o":["要是不小心骗了东西，就得配。她们又碰见一批马。Alexa跟着拼了一段品牌。大家祝她们评价高，生活保持平静。","什么也没有发生。Alexa没有念拼音，也没有学习农业。大家没有祝她们平安。","要是不小心碰坏东西，就得赔。她们又碰见一匹马。Alexa跟着念了一段拼音。她凭借这次机会学习农业。这件衣服很配她的牛仔裤。大家祝她们平安，生活保持平衡。"],"a":2,"ex":"要是不小心碰坏东西，就得赔。她们又碰见一匹马。Alexa跟着念了一段拼音。她凭借这次机会学习农业。这件衣服很配她的牛仔裤。大家祝她们平安，生活保持平衡。 / If you bump into something and break it, you have to compensate for it. They also ran into a horse. Alexa followed along and read a passage of pinyin aloud. She relied on this chance to learn about agriculture. This piece of clothing went very well with her jeans. Everyone wished them safety, and that their lives would stay in balance."}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
