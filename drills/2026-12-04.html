@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 4 Dec 2026 (HSK 5 · Day 22 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">4 Dec 2026 · Day 22 of a new cycle · New HSK 5 chunk 22 (屏幕–情景) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"屏幕","o":["screen","platform","to destroy","balloon"],"a":0,"say":"屏幕","py":"píngmù","sent":"假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。","sent_en":"During the holiday, Alexa sat in front of a screen on a platform, looking forward to a miracle.","ex":"屏幕 píngmù — screen · 在一个平台的屏幕前。 / in front of a screen on a platform. (屏幕 is the display of a phone, a computer or a TV. 屏 is 2nd-tone píng; 幕 is 4th-tone mù. 平台 means a platform, not the screen itself. 破坏 means to destroy; 气球 means a balloon. 屏幕 is what you look at; 平台 is the place or system that holds it.)"},{"t":"mc","q":"平台","o":["screen","to popularize","platform","period, during"],"a":2,"say":"平台","py":"píngtái","sent":"假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。","sent_en":"During the holiday, Alexa sat in front of a screen on a platform, looking forward to a miracle.","ex":"平台 píngtái — platform · 在一个平台的屏幕前。 / in front of a screen on a platform. (平台 can be a raised floor, or an online or work platform. 台 is 2nd-tone tái, not 4th-tone tài. 屏幕 means a screen — 幕 is 4th-tone mù. Both start with 平, so look at the second character: 幕 is the screen; 台 is the platform.)"},{"t":"mc","q":"破坏","o":["to popularize, to spread","to destroy","to expect","to emphasize"],"a":1,"say":"破坏","py":"pòhuài","sent":"一家强大的企业前来普及安全知识，强调不要破坏环境，也不要轻易浪费汽油。","sent_en":"A powerful enterprise came to spread safety knowledge, and emphasized not to damage the environment, and not to waste gasoline lightly.","ex":"破坏 pòhuài — to destroy · 不要破坏环境。 / do not damage the environment. (破坏 means to break, damage or destroy something, such as the environment or a plan. Both syllables are 4th tone: pò huài. 普及 means to spread or popularize — almost the opposite idea. 期待 means to look forward to; 强调 means to emphasize.)"},{"t":"mc","q":"普及","o":["to destroy","to expect, to look forward to","to rescue","to popularize, to spread"],"a":3,"say":"普及","py":"pǔjí","sent":"一家强大的企业前来普及安全知识，强调不要破坏环境，也不要轻易浪费汽油。","sent_en":"A powerful enterprise came to spread safety knowledge, and emphasized not to damage the environment, and not to waste gasoline lightly.","ex":"普及 pǔjí — to popularize, to spread · 前来普及安全知识。 / came to spread safety knowledge. (普及 means to make knowledge or a skill common, so that many people know it. 普 is 3rd-tone pǔ; 及 is 2nd-tone jí. 破坏 means to destroy; 期待 means to look forward to; 抢救 means to rescue. 普及 is about spreading something widely, not breaking it.)"},{"t":"mc","q":"期待","o":["to expect, to look forward to","period, during","miracle","the rest, the others"],"a":0,"say":"期待","py":"qīdài","sent":"假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。","sent_en":"During the holiday, Alexa sat in front of a screen on a platform, looking forward to a miracle.","ex":"期待 qīdài — to expect, to look forward to · 期待一场奇迹。 / looking forward to a miracle. (期待 means you hope something good will happen, and you wait for it. 期 is 1st-tone qī; 待 is 4th-tone dài. 期间 means a period of time — it starts with the same 期, but 间 is about a stretch of time, not a feeling. 奇迹 means a miracle; 其余 means the rest.)"},{"t":"mc","q":"期间","o":["to expect, to look forward to","miracle","period, during","enterprise"],"a":2,"say":"期间","py":"qījiān","sent":"假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。","sent_en":"During the holiday, Alexa sat in front of a screen on a platform, looking forward to a miracle.","ex":"期间 qījiān — period, during · 假期期间。 / during the holiday. (期间 is a period of time, often used after another time word: 假期期间, 学习期间. Both syllables are 1st tone: qī jiān. 期待 means to look forward to — same first character 期, different second character. 奇迹 means a miracle; 企业 means an enterprise.)"},{"t":"mc","q":"齐","o":["his, its, that","neat, uniform; together","miracle","shallow"],"a":1,"say":"齐","py":"qí","sent":"其余的人把气球齐齐地排在青青的墙边。","sent_en":"The others lined the balloons up neatly beside the green wall.","ex":"齐 qí — neat, uniform; together · 把气球齐齐地排在墙边。 / lined the balloons up neatly beside the wall. (齐 means neat and even, or doing something together. 齐 is 2nd-tone qí. 齐齐地 is a common reduplicated form, “neatly, in a tidy line”. 其 is also 2nd-tone qí, but it is a pronoun meaning his, its or that — a different character. 奇迹 means a miracle; 浅 means shallow.)"},{"t":"mc","q":"其","o":["neat, uniform; together","the rest, the others","miracle","his, its, that"],"a":3,"say":"其","py":"qí","sent":"其意义在于：不要轻易忽略安全的轻重。","sent_en":"The meaning of it is this: do not easily ignore how serious safety is.","ex":"其 qí — his, its, that · 其意义在于。 / The meaning of it is this. (其 is a written-style pronoun: his, her, its, or that. 其 is 2nd-tone qí, the same sound as 齐, but 齐 means neat or together. 其余 means the rest — it starts with 其. 奇迹 also starts with 其, but means a miracle. Here 其 stands alone and points to “this / its”.)"},{"t":"mc","q":"奇迹","o":["miracle","the rest, the others","enterprise","platform"],"a":0,"say":"奇迹","py":"qíjì","sent":"假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。","sent_en":"During the holiday, Alexa sat in front of a screen on a platform, looking forward to a miracle.","ex":"奇迹 qíjì — miracle · 期待一场奇迹。 / looking forward to a miracle. (奇迹 is something almost impossible that still happens, a wonder. 奇 is 2nd-tone qí; 迹 is 4th-tone jì. 其余 means the rest; 其 alone means his or its; 企业 means an enterprise. 奇迹 and 其余 both start with qí, so look at the second character: 迹 vs 余.)"},{"t":"mc","q":"其余","o":["miracle","his, its, that","the rest, the others","neat, uniform; together"],"a":2,"say":"其余","py":"qíyú","sent":"其余的人把气球齐齐地排在青青的墙边。","sent_en":"The others lined the balloons up neatly beside the green wall.","ex":"其余 qíyú — the rest, the others · 其余的人把气球齐齐地排在墙边。 / The others lined the balloons up neatly beside the wall. (其余 means all the people or things that are left. 余 is 2nd-tone yú. 其 alone means his, its or that; 奇迹 means a miracle; 齐 means neat or together. 其余 points to “the remaining ones”, not to a miracle.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"enterprise","o":["奇迹","企业","其余","期待"],"a":1,"say":"企业","py":"qǐyè","sent":"一家强大的企业前来普及安全知识。","sent_en":"A powerful enterprise came to spread safety knowledge.","ex":"企业 qǐyè — enterprise · 一家强大的企业。 / a powerful enterprise. (企业 is a company or a business organisation. 企 is 3rd-tone qǐ, not 2nd-tone qí as in 奇迹 or 其余; 业 is 4th-tone yè. 奇迹 means a miracle; 其余 means the rest; 期待 means to look forward to. 企业 is 3rd + 4th: qǐyè.)"},{"t":"mc","q":"balloon","o":["汽油","屏幕","平台","气球"],"a":3,"say":"气球","py":"qìqiú","sent":"其余的人把气球齐齐地排在青青的墙边。","sent_en":"The others lined the balloons up neatly beside the green wall.","ex":"气球 qìqiú — balloon · 把气球齐齐地排在墙边。 / lined the balloons up neatly beside the wall. (气球 is a balloon, filled with air or gas. 气 is 4th-tone qì; 球 is 2nd-tone qiú. 汽油 means gasoline — it starts with the same 气, but 油 means oil. 屏幕 means a screen; 平台 means a platform. 气球 floats; 汽油 is fuel.)"},{"t":"mc","q":"gasoline","o":["汽油","气球","签","墙"],"a":0,"say":"汽油","py":"qìyóu","sent":"强调不要破坏环境，也不要轻易浪费汽油。","sent_en":"They emphasized not to damage the environment, and not to waste gasoline lightly.","ex":"汽油 qìyóu — gasoline · 不要轻易浪费汽油。 / do not waste gasoline lightly. (汽油 is the fuel used in many cars. 油 is 2nd-tone yóu. 气球 means a balloon — same first character 气, different second character. 签 means to sign; 墙 means a wall. 气 is 4th-tone qì in both 汽油 and 气球.)"},{"t":"mc","q":"to sign","o":["签订","签名","签","签字"],"a":2,"say":"签","py":"qiān","sent":"工作人员赶紧切掉绳子，签了字，又请大家签名、签字，并签订一份协议。","sent_en":"The staff quickly cut the string, signed, then asked everyone for a signature and to sign their names, and concluded an agreement.","ex":"签 qiān — to sign · 签了字。 / signed. (签 is the short verb “to sign”. 签 is 1st-tone qiān. 签订 means to conclude a formal contract; 签名 means to write one’s name, or a signature; 签字 also means to put one’s signature on a document. In 签了字, 签 stands alone as the verb, and 了 comes between 签 and 字, so this is not the word 签字.)"},{"t":"mc","q":"to sign, to conclude a contract","o":["签名","签订","签字","签"],"a":1,"say":"签订","py":"qiāndìng","sent":"又请大家签名、签字，并签订一份协议。","sent_en":"They also asked everyone for a signature and to sign their names, and concluded an agreement.","ex":"签订 qiāndìng — to sign, to conclude a contract · 签订一份协议。 / concluded an agreement. (签订 is used for a formal contract or agreement. 订 is 4th-tone dìng. 签名 is to write one’s name, often like an autograph; 签字 is to put a signature on a document; 签 is the short verb “to sign”. 签订 takes an object such as 协议 or 合同.)"},{"t":"mc","q":"to sign one’s name; signature","o":["签订","签字","签","签名"],"a":3,"say":"签名","py":"qiānmíng","sent":"又请大家签名、签字，并签订一份协议。","sent_en":"They also asked everyone for a signature and to sign their names, and concluded an agreement.","ex":"签名 qiānmíng — to sign one’s name; signature · 请大家签名。 / asked everyone for a signature. (签名 is to write your name, or the signature itself, sometimes like an autograph. 名 is 2nd-tone míng. 签字 is close, but often sounds more official, for a form or a contract; 签订 is to conclude the agreement; 签 is the short verb. 名 means name, so 签名 highlights writing the name.)"},{"t":"mc","q":"to sign; signature","o":["签字","签名","签订","签"],"a":0,"say":"签字","py":"qiānzì","sent":"又请大家签名、签字，并签订一份协议。","sent_en":"They also asked everyone for a signature and to sign their names, and concluded an agreement.","ex":"签字 qiānzì — to sign; signature · 请大家签字。 / asked everyone to sign. (签字 means to put your signature on a document. 字 is 4th-tone zì, not 2nd-tone míng as in 签名. 签订 is to conclude a contract; 签 is the short verb, as in 签了字. 签字 and 签名 are close: 签名 often stresses the name itself; 签字 stresses the formal act of signing.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the sentence · 🔊","items":[{"t":"mc","q":"企业的前途很好，大家一起____。","o":["前来","前途","前进","前往"],"a":2,"say":"前进","py":"qiánjìn","sent":"企业的前途很好，大家一起前进。","sent_en":"The enterprise’s prospects were very good, and everyone advanced together.","ex":"前进 qiánjìn — to advance, to go forward · 大家一起前进。 / everyone advanced together. (前进 means to move forward, or to make progress. 进 is 4th-tone jìn. 前来 means to come (towards the speaker); 前往 means to head for a place; 前途 means future prospects — a noun, not a verb. After 一起 you need a verb, so 前进 fits; 前途 does not.)"},{"t":"mc","q":"一家强大的企业____普及安全知识。","o":["前来","前进","前往","前途"],"a":0,"say":"前来","py":"qiánlái","sent":"一家强大的企业前来普及安全知识。","sent_en":"A powerful enterprise came to spread safety knowledge.","ex":"前来 qiánlái — to come, to come forward · 企业前来普及安全知识。 / an enterprise came to spread safety knowledge. (前来 means to come here, often a little formal. 来 is 2nd-tone lái. 前进 means to go forward; 前往 means to go to a place (away from here); 前途 means prospects. 前来 is “come here”; 前往 is “go there”.)"},{"t":"mc","q":"企业的____很好，大家一起前进。","o":["前进","前往","前途","签名"],"a":2,"say":"前途","py":"qiántú","sent":"企业的前途很好，大家一起前进。","sent_en":"The enterprise’s prospects were very good, and everyone advanced together.","ex":"前途 qiántú — future, prospect · 企业的前途很好。 / The enterprise’s prospects were very good. (前途 is the future path or the outlook for a person or a company. 途 is 2nd-tone tú. 前进 and 前往 are verbs of movement; 前途 is a noun, so it can follow 的. 签名 means a signature. A good 前途 means a promising future, not a physical road.)"},{"t":"mc","q":"他们____一个水很浅的地方。","o":["前来","前进","前途","前往"],"a":3,"say":"前往","py":"qiánwǎng","sent":"他们前往一个水很浅的地方。","sent_en":"They headed for a place where the water was very shallow.","ex":"前往 qiánwǎng — to go to, to head for · 他们前往一个水很浅的地方。 / They headed for a place where the water was very shallow. (前往 means to go towards a destination. 往 is 3rd-tone wǎng, not 4th-tone wàng. 前来 means to come here; 前进 means to advance, and usually has no place object; 前途 is a noun meaning prospects. After 前往 you name the place you are going to.)"},{"t":"mc","q":"他们前往一个水很____的地方。","o":["欠","浅","签","墙"],"a":1,"say":"浅","py":"qiǎn","sent":"他们前往一个水很浅的地方。","sent_en":"They headed for a place where the water was very shallow.","ex":"浅 qiǎn — shallow · 水很浅的地方。 / a place where the water was very shallow. (浅 means not deep, such as shallow water, or a simple idea. 浅 is 3rd-tone qiǎn, not 4th-tone qiàn as in 欠, and not 1st-tone qiān as in 签. 欠 means to owe; 签 means to sign; 墙 means a wall. 很浅 describes the water; 欠 cannot fill this gap.)"},{"t":"mc","q":"有人悄悄地说：别抢，也别____人情，轻重要分清。","o":["抢","切","欠","齐"],"a":2,"say":"欠","py":"qiàn","sent":"有人悄悄地说：别抢，也别欠人情，轻重要分清。","sent_en":"Someone said quietly: don’t snatch, and don’t owe people favours; you must tell what is important from what is not.","ex":"欠 qiàn — to owe, to be short of · 也别欠人情。 / and don’t owe people favours. (欠 means to owe money or a favour, or to be short of something. 欠 is 4th-tone qiàn, not 3rd-tone qiǎn as in 浅. 抢 means to snatch; 切 means to cut; 齐 means neat or together. 欠人情 is to owe someone a favour.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"其余的人把气球齐齐地排在青青的____边。","o":["墙","抢","强大","欠"],"a":0,"say":"墙","py":"qiáng","sent":"其余的人把气球齐齐地排在青青的墙边。","sent_en":"The others lined the balloons up neatly beside the green wall.","ex":"墙 qiáng — wall · 排在青青的墙边。 / lined them up beside the green wall. (墙 is a wall. 墙 is 2nd-tone qiáng, the same first sound as 强 in 强大, but 强 means strong. 抢 is 3rd-tone qiǎng, “to snatch” — a different tone and a different character. 欠 means to owe. 墙边 is “beside the wall”.)"},{"t":"mc","q":"一家____的企业前来普及安全知识。","o":["强烈","强度","强大","强调"],"a":2,"say":"强大","py":"qiángdà","sent":"一家强大的企业前来普及安全知识。","sent_en":"A powerful enterprise came to spread safety knowledge.","ex":"强大 qiángdà — strong, powerful · 一家强大的企业。 / a powerful enterprise. (强大 describes a country, a company or a force that is strong. 大 is 4th-tone dà. 强烈 means intense, often a feeling or a light; 强度 is a noun, the degree of strength; 强调 is a verb, to emphasize. All four start with 强 (2nd-tone qiáng) and a 4th-tone second syllable, so look at the second character and the part of speech.)"},{"t":"mc","q":"一家强大的企业前来普及安全知识，____不要破坏环境。","o":["强大","强调","强度","强烈"],"a":1,"say":"强调","py":"qiángdiào","sent":"一家强大的企业前来普及安全知识，强调不要破坏环境。","sent_en":"A powerful enterprise came to spread safety knowledge, and emphasized not to damage the environment.","ex":"强调 qiángdiào — to emphasize · 强调不要破坏环境。 / emphasized not to damage the environment. (强调 means to stress a point, to say it is especially important. 调 is 4th-tone diào. 强大 is an adjective, “powerful”; 强度 is a noun, “intensity”; 强烈 is an adjective, “intense”. 强调 is the verb you need before 不要破坏环境.)"},{"t":"mc","q":"原来气球的____不够，快要破了。","o":["强调","强大","强烈","强度"],"a":3,"say":"强度","py":"qiángdù","sent":"原来气球的强度不够，快要破了。","sent_en":"It turned out that the balloon was not strong enough, and was about to burst.","ex":"强度 qiángdù — intensity, strength · 气球的强度不够。 / the balloon was not strong enough. (强度 is a noun: how strong or intense something is, such as material, light or training. 度 is 4th-tone dù, like a degree or a measure. 强大 and 强烈 are adjectives; 强调 is a verb. After 的 you need a noun, so 强度 fits; 强大 does not.)"},{"t":"mc","q":"忽然有人____地喊：“快抢救！”","o":["强烈","强度","强大","强调"],"a":0,"say":"强烈","py":"qiángliè","sent":"忽然有人强烈地喊：“快抢救！”原来气球的强度不够，快要破了。","sent_en":"Suddenly someone shouted intensely: “Quick, rescue it!” It turned out that the balloon was not strong enough, and was about to burst.","ex":"强烈 qiángliè — strong, intense · 强烈地喊。 / shouted intensely. (强烈 describes a feeling, a light, a smell or a voice that is very strong. 烈 is 4th-tone liè. 强烈地 is the adverb form. 强大 is powerful, often for a country or a company, not usually for a shout; 强度 is a noun; 强调 is to emphasize. For a loud, fierce shout, use 强烈.)"},{"t":"mc","q":"有人悄悄地说：别____，也别欠人情，轻重要分清。","o":["抢救","强大","抢","墙"],"a":2,"say":"抢","py":"qiǎng","sent":"有人悄悄地说：别抢，也别欠人情，轻重要分清。","sent_en":"Someone said quietly: don’t snatch, and don’t owe people favours; you must tell what is important from what is not.","ex":"抢 qiǎng — to snatch, to grab · 别抢。 / don’t snatch. (抢 means to seize something quickly, often unfairly. You also met 抢 in textbook Lesson 5 济南的泉水. 抢 is 3rd-tone qiǎng, not 2nd-tone qiáng as in 墙 or 强大. 抢救 means to rescue — it starts with the same 抢, but 救 means to save. 墙 means a wall. Here 别抢 is “don’t grab / don’t snatch”.)"},{"t":"mc","q":"忽然有人强烈地喊：“快____！”原来气球的强度不够，快要破了。","o":["抢","抢救","强调","前进"],"a":1,"say":"抢救","py":"qiǎngjiù","sent":"忽然有人强烈地喊：“快抢救！”原来气球的强度不够，快要破了。","sent_en":"Suddenly someone shouted intensely: “Quick, rescue it!” It turned out that the balloon was not strong enough, and was about to burst.","ex":"抢救 qiǎngjiù — to rescue · 快抢救！ / Quick, rescue it! (抢救 means to try to save someone or something in an emergency, such as a patient or a dangerous situation. 救 is 4th-tone jiù. 抢 alone means to snatch; 强调 means to emphasize; 前进 means to advance. 抢救 is about saving, not about grabbing something for yourself.)"}]},{"title":"五、默写 Dictation in context","hint":"🔊 listen, read the sentence, type the characters","items":[{"t":"text","q":"qiāoqiāo — quietly, secretly","a":["悄悄"],"say":"悄悄","py":null,"sent":"有人____地说：别抢，也别欠人情，轻重要分清。","sent_en":"Someone said quietly: don’t snatch, and don’t owe people favours; you must tell what is important from what is not.","ex":"悄悄 qiāoqiāo — quietly, secretly · 有人悄悄地说。 / Someone said quietly. (悄悄 means in a low voice, or so that other people do not notice. Both syllables are 1st tone: qiāo qiāo. It is often used as 悄悄地 before a verb. Do not write 亲切, which means kind, or 切, which means to cut.)"},{"t":"text","q":"qiē — to cut","a":["切"],"say":"切","py":null,"sent":"工作人员赶紧____掉绳子，签了字。","sent_en":"The staff quickly cut the string and signed.","ex":"切 qiē — to cut · 赶紧切掉绳子。 / quickly cut the string. (Here 切 means to cut with a knife or scissors. 切 as “to cut” is 1st-tone qiē, not 4th-tone qiè. In 亲切, the 切 is 4th-tone qiè, a different reading. Type only 切. Do not write 签, which means to sign, or 抢, which means to snatch.)"},{"t":"text","q":"qīn — close, dear; to kiss","a":["亲"],"say":"亲","py":null,"sent":"Alexa____了亲她的亲人。","sent_en":"Alexa gave her family member a little kiss.","ex":"亲 qīn — close, dear; to kiss · Alexa亲了亲她的亲人。 / Alexa gave her family member a little kiss. (亲 can be an adjective meaning close or dear, or a verb meaning to kiss. 亲了亲 is the reduplicated form, a light little kiss. 亲 is 1st-tone qīn. Type one 亲; the second 亲 is already in the sentence. Do not write 亲爱 or 亲人 — those are longer words.)"},{"t":"text","q":"qīn’ài — dear","a":["亲爱"],"say":"亲爱","py":null,"sent":"Alexa____的亲人亲自前来，带着亲朋好友。","sent_en":"Alexa’s dear family members came in person, bringing relatives and friends.","ex":"亲爱 qīn’ài — dear · Alexa亲爱的亲人。 / Alexa’s dear family members. (亲爱 means dear, often used before a person you love, as in 亲爱的. 亲 is 1st-tone qīn; 爱 is 4th-tone ài. Write both characters. Do not write only 亲, and do not write 亲切, which means cordial or kind in manner.)"},{"t":"text","q":"qīnpéng-hǎoyǒu — relatives and friends","a":["亲朋好友"],"say":"亲朋好友","py":null,"sent":"Alexa亲爱的亲人亲自前来，带着____，亲切地和她打招呼。","sent_en":"Alexa’s dear family members came in person, bringing relatives and friends, and greeted her warmly.","ex":"亲朋好友 qīnpéng-hǎoyǒu — relatives and friends · 带着亲朋好友。 / bringing relatives and friends. (亲朋好友 is a set phrase: family, relatives and good friends together. 亲 is 1st-tone qīn; 朋 is 2nd-tone péng; 好 and 友 are both 3rd tone: hǎo yǒu. Write all four characters. Do not write only 亲人, which means family members, or 亲切.)"},{"t":"text","q":"qīnqiè — cordial, kind","a":["亲切"],"say":"亲切","py":null,"sent":"带着亲朋好友，____地和她打招呼，亲情让她心里很暖。","sent_en":"They brought relatives and friends, greeted her warmly, and the family affection made her feel warm inside.","ex":"亲切 qīnqiè — cordial, kind · 亲切地和她打招呼。 / greeted her warmly. (亲切 describes a manner that is warm, kind and close. 切 here is 4th-tone qiè, not 1st-tone qiē as in “to cut”. Write both characters. Do not write 亲情, which is family affection, or 亲爱, which means dear.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"亲情","o":["qīnqǐng","qínqíng","qīnqíng","qǐnqíng"],"a":2,"say":"亲情","py":"qīnqíng","sent":"亲切地和她打招呼，亲情让她心里很暖。","sent_en":"They greeted her warmly, and the family affection made her feel warm inside.","ex":"亲情 qīnqíng — 1st tone + 2nd tone · 亲情让她心里很暖。 / the family affection made her feel warm inside. (亲 is 1st-tone qīn, not 2nd-tone qín and not 3rd-tone qǐn; 情 is 2nd-tone qíng, not 3rd-tone qǐng. 亲情 is the love between family members. 亲切 is qīnqiè, with 4th-tone qiè; 亲情 ends with 2nd-tone qíng.)"},{"t":"mc","q":"亲人","o":["qīnrén","qínrén","qìnrén","qīnrěn"],"a":0,"say":"亲人","py":"qīnrén","sent":"Alexa亲爱的亲人亲自前来，带着亲朋好友。","sent_en":"Alexa’s dear family members came in person, bringing relatives and friends.","ex":"亲人 qīnrén — 1st tone + 2nd tone · Alexa亲爱的亲人亲自前来。 / Alexa’s dear family members came in person. (亲 is 1st-tone qīn, not 2nd-tone qín and not 4th-tone qìn; 人 is 2nd-tone rén, not 3rd-tone rěn. 亲人 are the people in your family, close relatives. 亲自 is qīnzì, ending with 4th-tone zì; 亲人 ends with 2nd-tone rén.)"},{"t":"mc","q":"亲自","o":["qínzì","qīnzì","qīnzí","qǐnzì"],"a":1,"say":"亲自","py":"qīnzì","sent":"Alexa亲爱的亲人亲自前来，带着亲朋好友。","sent_en":"Alexa’s dear family members came in person, bringing relatives and friends.","ex":"亲自 qīnzì — 1st tone + 4th tone · 亲人亲自前来。 / family members came in person. (亲 is 1st-tone qīn, not 2nd-tone qín and not 3rd-tone qǐn; 自 is 4th-tone zì, not 2nd-tone zí. 亲自 means you do it yourself, in person. 亲人 ends with 2nd-tone rén; 亲自 ends with 4th-tone zì.)"},{"t":"mc","q":"勤奋","o":["qīnfèn","qínfén","qǐnfèn","qínfèn"],"a":3,"say":"勤奋","py":"qínfèn","sent":"她的情感很真，学习也很勤奋。","sent_en":"Her feelings were genuine, and she was also diligent in her studies.","ex":"勤奋 qínfèn — 2nd tone + 4th tone · 学习也很勤奋。 / she was also diligent in her studies. (勤 is 2nd-tone qín, not 1st-tone qīn as in 亲, and not 3rd-tone qǐn; 奋 is 4th-tone fèn, not 2nd-tone fén. You also met 勤奋 in textbook Lesson 4 子路背米. 勤奋 means hard-working. 亲情 and 亲人 start with 1st-tone qīn; 勤奋 starts with 2nd-tone qín.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。一家强大的企业前来普及安全知识，强调不要破坏环境，也不要轻易浪费汽油。其余的人把气球齐齐地排在青青的墙边。Alexa亲爱的亲人亲自前来，带着亲朋好友，亲切地和她打招呼，亲情让她心里很暖。他们前往一个水很浅的地方。有人悄悄地说：别抢，也别欠人情，轻重要分清。忽然有人强烈地喊：“快抢救！”原来气球的强度不够，快要破了。工作人员赶紧切掉绳子，签了字，又请大家签名、签字，并签订一份协议。企业的前途很好，大家一起前进。Alexa亲了亲她的亲人。她的情感很真，学习也很勤奋。其意义在于：不要轻易忽略安全的轻重。看到这一情景，大家都笑了。","items":[{"t":"mc","q":"假期期间，Alexa在做什么？企业前来做什么？","o":["假期期间，Alexa在一个派出所的屏幕前，期待一场培训。一家强大的企业前来破坏安全知识。","假期期间，Alexa没有看屏幕，她只在家里签字。没有企业前来。","假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。一家强大的企业前来普及安全知识，强调不要破坏环境，也不要轻易浪费汽油。"],"a":2,"ex":"假期期间，Alexa在一个平台的屏幕前，期待一场奇迹。一家强大的企业前来普及安全知识，强调不要破坏环境，也不要轻易浪费汽油。 / During the holiday, Alexa sat in front of a screen on a platform, looking forward to a miracle. A powerful enterprise came to spread safety knowledge, and emphasized not to damage the environment, and not to waste gasoline lightly."},{"t":"mc","q":"其余的人把气球排在哪儿？谁前来了？他们怎么打招呼？","o":["其余的人把气球齐齐地排在青青的墙边。Alexa亲爱的亲人亲自前来，带着亲朋好友，亲切地和她打招呼，亲情让她心里很暖。","其余的人把气球排在汽油旁边。Alexa的领导前来，没有带亲朋好友，也没有亲切地打招呼。","其余的人把屏幕齐齐地排在平台上。没有亲人前来，亲情也没有让她心里很暖。"],"a":0,"ex":"其余的人把气球齐齐地排在青青的墙边。Alexa亲爱的亲人亲自前来，带着亲朋好友，亲切地和她打招呼，亲情让她心里很暖。 / The others lined the balloons up neatly beside the green wall. Alexa’s dear family members came in person, bringing relatives and friends, and greeted her warmly, and the family affection made her feel warm inside."},{"t":"mc","q":"他们前往哪里？有人悄悄地说了什么？后来为什么要抢救？","o":["他们前往一个水很深的地方。有人悄悄地说：可以抢，也可以欠人情。气球的强度很高，不必抢救。","他们前往一个水很浅的地方。有人悄悄地说：别抢，也别欠人情，轻重要分清。忽然有人强烈地喊：“快抢救！”原来气球的强度不够，快要破了。","他们前来一个平台。有人强烈地喊：别签字。原来汽油不够了，快要切绳子。"],"a":1,"ex":"他们前往一个水很浅的地方。有人悄悄地说：别抢，也别欠人情，轻重要分清。忽然有人强烈地喊：“快抢救！”原来气球的强度不够，快要破了。 / They headed for a place where the water was very shallow. Someone said quietly: don’t snatch, and don’t owe people favours; you must tell what is important from what is not. Suddenly someone shouted intensely: “Quick, rescue it!” It turned out that the balloon was not strong enough, and was about to burst."},{"t":"mc","q":"工作人员做了什么？企业的前途怎样？","o":["工作人员赶紧切掉绳子，签了字，又请大家签名、签字，并签订一份协议。企业的前途很好，大家一起前进。","工作人员赶紧抢绳子，没有签字，也没有签订协议。企业的前途不好，大家一起破坏。","工作人员前来普及汽油，请大家欠人情。企业没有前途，大家不必前进。"],"a":0,"ex":"工作人员赶紧切掉绳子，签了字，又请大家签名、签字，并签订一份协议。企业的前途很好，大家一起前进。 / The staff quickly cut the string, signed, then asked everyone for a signature and to sign their names, and concluded an agreement. The enterprise’s prospects were very good, and everyone advanced together."},{"t":"mc","q":"最后Alexa做了什么？这一情景的意义是什么？大家怎样？","o":["Alexa抢了抢她的亲人。她的情感不真，学习也不勤奋。其意义在于：可以轻易忽略安全的轻重。看到这一情景，大家都哭了。","Alexa没有亲她的亲人，也没有情感。大家没有看到这一情景。","Alexa亲了亲她的亲人。她的情感很真，学习也很勤奋。其意义在于：不要轻易忽略安全的轻重。看到这一情景，大家都笑了。"],"a":2,"ex":"Alexa亲了亲她的亲人。她的情感很真，学习也很勤奋。其意义在于：不要轻易忽略安全的轻重。看到这一情景，大家都笑了。 / Alexa gave her family member a little kiss. Her feelings were genuine, and she was also diligent in her studies. The meaning of it is this: do not easily ignore how serious safety is. Seeing this scene, everyone smiled."}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
