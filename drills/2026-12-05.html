@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 5 Dec 2026 (HSK 5 · Day 23 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">5 Dec 2026 · Day 23 of a new cycle · New HSK 5 chunk 23 (情绪–如今) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"情绪","o":["mood, emotion","to ask for advice","trend","region, area"],"a":0,"say":"情绪","py":"qíngxù","sent":"Alexa带着全新的日历和日用品前来，情绪很好。","sent_en":"Alexa came with a brand-new calendar and daily necessities, and she was in a very good mood.","ex":"情绪 qíngxù — mood, emotion · 情绪很好。 / she was in a very good mood. (情绪 is how you feel, your mood or emotions. 情 is 2nd-tone qíng; 绪 is 4th-tone xù. 请教 means to ask for advice; 趋势 means a trend; 区域 means a region. 情绪 is a feeling, not a request or a place.)"},{"t":"mc","q":"请教","o":["mood, emotion","to request; request","to ask for advice","to persuade"],"a":2,"say":"请教","py":"qǐngjiào","sent":"她热爱学习，向一位热心的人才请教：人类如何全面了解自己？","sent_en":"She loves studying deeply, and asked a warmhearted talented person for advice: how can humanity understand itself in an all-around way?","ex":"请教 qǐngjiào — to ask for advice · 向一位热心的人才请教。 / asked a warmhearted talented person for advice. (请教 is a polite way to ask someone for guidance. 请 is 3rd-tone qǐng; 教 is 4th-tone jiào. 请求 also starts with 请, but means to request or make a request, often for help or permission, not specifically for advice. 情绪 means mood; 劝 means to persuade.)"},{"t":"mc","q":"请求","o":["to ask for advice","to request; request","to confirm","to ensure"],"a":1,"say":"请求","py":"qǐngqiú","sent":"她请求全体工作人员全力帮助。","sent_en":"She requested that the whole staff help with all their might.","ex":"请求 qǐngqiú — to request; request · 她请求全体工作人员全力帮助。 / She requested that the whole staff help with all their might. (请求 can be a verb, to request, or a noun, a request. 求 is 2nd-tone qiú. 请教 means to ask for advice — same first character 请, different second character. 确认 means to confirm; 确保 means to ensure. 请求 is asking someone to do something; 请教 is asking someone to teach you.)"},{"t":"mc","q":"穷","o":["trend","region, area","to pass away","poor"],"a":3,"say":"穷","py":"qióng","sent":"有人说，这里从前很穷。","sent_en":"Someone said that this place used to be very poor.","ex":"穷 qióng — poor · 这里从前很穷。 / this place used to be very poor. (穷 means poor, without much money. 穷 is 2nd-tone qióng. 趋势 means a trend; 区域 means a region; 去世 means to pass away. 穷 describes a lack of money, not a place or a death.)"},{"t":"mc","q":"趋势","o":["trend","region, area","mood, emotion","group, community"],"a":0,"say":"趋势","py":"qūshì","sent":"展览上有人工和人力模型，介绍人体需要的热量，以及燃烧的趋势。","sent_en":"At the exhibition there were artificial and manpower models, introducing the heat the human body needs, and the trend of burning.","ex":"趋势 qūshì — trend · 燃烧的趋势。 / the trend of burning. (趋势 is the direction in which something is developing. 趋 is 1st-tone qū; 势 is 4th-tone shì. 区域 also starts with 1st-tone qū, but 域 is 4th-tone yù, and 区域 means a region or area. 情绪 means mood; 群体 means a group or community. 趋势 is about direction over time, not a place.)"},{"t":"mc","q":"区域","o":["trend","population","region, area","crowd"],"a":2,"say":"区域","py":"qūyù","sent":"如今，这个区域的人口很多。","sent_en":"Nowadays, the population of this region is very large.","ex":"区域 qūyù — region, area · 这个区域的人口很多。 / the population of this region is very large. (区域 is a district, region or area. 域 is 4th-tone yù. 趋势 means a trend — same first sound qū, different second character. 人口 means population; 人群 means a crowd. 区域 is the place; 人口 is how many people live there.)"},{"t":"mc","q":"去世","o":["poor","to pass away","to endure, to bear","power, authority"],"a":1,"say":"去世","py":"qùshì","sent":"一位重要人物去世后，人民有权，也有权利过上更好的生活。","sent_en":"After an important figure passed away, the people had the authority, and also the right, to live a better life.","ex":"去世 qùshì — to pass away · 一位重要人物去世后。 / after an important figure passed away. (去世 is a respectful way to say that someone has died. 去 is 4th-tone qù; 世 is 4th-tone shì. You also met 去世 in textbook Lesson 4. 穷 means poor; 忍 means to endure; 权 means power or authority. 去世 is about a person’s death, said with respect.)"},{"t":"mc","q":"权","o":["right, entitlement","full strength, all-out effort","to persuade","power, authority"],"a":3,"say":"权","py":"quán","sent":"一位重要人物去世后，人民有权，也有权利过上更好的生活。","sent_en":"After an important figure passed away, the people had the authority, and also the right, to live a better life.","ex":"权 quán — power, authority · 人民有权。 / the people had the authority. (权 is power or authority, often used in 有权, “to have the authority to…”. 权 is 2nd-tone quán. 权利 means a right or entitlement — it starts with the same 权, but the second character 利 makes it a legal or moral right. 全力 is also quánlì in pinyin, but it is written 全力 and means all-out effort. 劝 is 4th-tone quàn, “to persuade”. Here 有权 stands alone, so the word is 权, not 权利.)"},{"t":"mc","q":"权利","o":["right, entitlement","full strength, all-out effort","power, authority","to request; request"],"a":0,"say":"权利","py":"quánlì","sent":"人民有权，也有权利过上更好的生活。","sent_en":"The people had the authority, and also the right, to live a better life.","ex":"权利 quánlì — right, entitlement · 也有权利过上更好的生活。 / also had the right to live a better life. (权利 is a right you are entitled to, such as a legal or human right. 利 is 4th-tone lì. 全力 has the same pinyin quánlì, but it is a different word, written 全力, meaning all-out effort. 权 alone is power or authority; 请求 means to request. Look at the characters: 利 vs 力.)"},{"t":"mc","q":"全力","o":["right, entitlement","to ensure","full strength, all-out effort; with all one’s might","comprehensive, all-around"],"a":2,"say":"全力","py":"quánlì","sent":"她请求全体工作人员全力帮助。","sent_en":"She requested that the whole staff help with all their might.","ex":"全力 quánlì — full strength, all-out effort; with all one’s might · 全力帮助。 / help with all their might. (全力 means using all your strength. 力 is 4th-tone lì, “strength”. 权利 is also quánlì, but 权利 means a right or entitlement — 利, not 力. 确保 means to ensure; 全面 means comprehensive. Same sound as 权利; different character, different meaning.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"comprehensive, all-around","o":["全体","全面","全新","全力"],"a":1,"say":"全面","py":"quánmiàn","sent":"向一位热心的人才请教：人类如何全面了解自己？","sent_en":"She asked a warmhearted talented person for advice: how can humanity understand itself in an all-around way?","ex":"全面 quánmiàn — comprehensive, all-around · 如何全面了解自己。 / how to understand itself in an all-around way. (全面 means covering every side, not just one part. 面 is 4th-tone miàn. 全体 means all the members of a group; 全新 means brand new; 全力 means all-out effort. All four start with 全 (2nd-tone quán), so look at the second character: 面 is “all sides”, 体 is “the whole body of people”, 新 is “new”, 力 is “strength”.)"},{"t":"mc","q":"all, whole","o":["全面","全新","全力","全体"],"a":3,"say":"全体","py":"quántǐ","sent":"她请求全体工作人员全力帮助。","sent_en":"She requested that the whole staff help with all their might.","ex":"全体 quántǐ — all, whole · 全体工作人员。 / the whole staff. (全体 means every member of a group, the whole body of people. 体 is 3rd-tone tǐ. 全面 means comprehensive; 全新 means brand new; 全力 means all-out effort. 全体工作人员 is “all the staff”. Do not mix it with 群体, which means a community or a type of group.)"},{"t":"mc","q":"brand new","o":["全新","全面","全体","确认"],"a":0,"say":"全新","py":"quánxīn","sent":"Alexa带着全新的日历和日用品前来，情绪很好。","sent_en":"Alexa came with a brand-new calendar and daily necessities, and she was in a very good mood.","ex":"全新 quánxīn — brand new · 全新的日历和日用品。 / a brand-new calendar and daily necessities. (全新 means completely new, not used before. 新 is 1st-tone xīn. 全面 means comprehensive; 全体 means all the members of a group; 确认 means to confirm. 全新 describes something new; 全面 describes something complete in coverage.)"},{"t":"mc","q":"to persuade","o":["请求","请教","劝","确认"],"a":2,"say":"劝","py":"quàn","sent":"大家劝她不要缺乏信心。","sent_en":"Everyone persuaded her not to lack confidence.","ex":"劝 quàn — to persuade · 大家劝她不要缺乏信心。 / Everyone persuaded her not to lack confidence. (劝 means to advise or talk someone into (or out of) something. 劝 is 4th-tone quàn, not 2nd-tone quán as in 权, 权利 or 全力. 请求 means to request; 请教 means to ask for advice; 确认 means to confirm. 劝 is what you do when you try to change someone’s mind.)"},{"t":"mc","q":"to lack","o":["确保","缺乏","确定","确认"],"a":1,"say":"缺乏","py":"quēfá","sent":"大家劝她不要缺乏信心。","sent_en":"Everyone persuaded her not to lack confidence.","ex":"缺乏 quēfá — to lack · 不要缺乏信心。 / do not lack confidence. (缺乏 means to be short of something you need. 缺 is 1st-tone quē; 乏 is 2nd-tone fá. 确保, 确定 and 确认 all start with 确 (4th-tone què), a different character and a different tone from 缺. 缺乏 is about not having enough; the 确-words are about making something sure or definite.)"},{"t":"mc","q":"to ensure","o":["确定","确认","缺乏","确保"],"a":3,"say":"确保","py":"quèbǎo","sent":"工作人员确定了计划，确保安全，并一一确认。","sent_en":"The staff determined the plan, ensured safety, and confirmed each item one by one.","ex":"确保 quèbǎo — to ensure · 确保安全。 / ensured safety. (确保 means to make sure that something is kept or guaranteed. 保 is 3rd-tone bǎo. 确定 means to determine, or to be certain; 确认 means to confirm; 缺乏 means to lack. 确保 is about guaranteeing a result, such as safety; 确认 is about checking that something is true.)"},{"t":"mc","q":"certain, definite; to determine","o":["确定","确保","确认","缺乏"],"a":0,"say":"确定","py":"quèdìng","sent":"工作人员确定了计划，确保安全，并一一确认。","sent_en":"The staff determined the plan, ensured safety, and confirmed each item one by one.","ex":"确定 quèdìng — certain, definite; to determine · 确定了计划。 / determined the plan. (确定 can be a verb, to decide or fix something, or an adjective, certain. 定 is 4th-tone dìng. 确保 means to ensure; 确认 means to confirm; 缺乏 means to lack. 确定了计划 is “settled / determined the plan”; 确认 is checking and saying “yes, that’s right”.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"工作人员确定了计划，确保安全，并一一____。","o":["确定","确保","确认","缺乏"],"a":2,"say":"确认","py":"quèrèn","sent":"工作人员确定了计划，确保安全，并一一确认。","sent_en":"The staff determined the plan, ensured safety, and confirmed each item one by one.","ex":"确认 quèrèn — to confirm · 并一一确认。 / and confirmed each item one by one. (确认 means to check and make sure something is correct. 认 is 4th-tone rèn. 确定 is to determine or decide; 确保 is to ensure a result; 缺乏 means to lack. 一一确认 is to confirm things one by one. 确定 came earlier in the same sentence, so the blank is the later verb 确认.)"},{"t":"mc","q":"一____人绕着模型走，这一群体很高兴，人群也不小。","o":["群","群体","人群","热量"],"a":0,"say":"群","py":"qún","sent":"一群人绕着模型走，这一群体很高兴，人群也不小。","sent_en":"A group of people walked around the model; this community was very happy, and the crowd was not small either.","ex":"群 qún — measure word for groups; group · 一群人绕着模型走。 / A group of people walked around the model. (群 is often a measure word: 一群人, a group of people. 群 is 2nd-tone qún. 群体 is a noun, a community or group as a type; 人群 is a noun, a crowd. After 一 you need the measure word 群, not 群体 or 人群. 热量 means heat.)"},{"t":"mc","q":"一群人绕着模型走，这一____很高兴，人群也不小。","o":["群","人群","热量","群体"],"a":3,"say":"群体","py":"qúntǐ","sent":"一群人绕着模型走，这一群体很高兴，人群也不小。","sent_en":"A group of people walked around the model; this community was very happy, and the crowd was not small either.","ex":"群体 qúntǐ — group, community · 这一群体很高兴。 / this community was very happy. (群体 is a noun: a group or community of people who share something. 体 is 3rd-tone tǐ. 群 alone is often a measure word; 人群 is a crowd of people in one place; 热量 means heat. After 这一 you need a noun like 群体, not the measure word 群.)"},{"t":"mc","q":"展览上有人工和人力模型，介绍人体需要的热量，以及____的趋势。","o":["绕","燃烧","热爱","确认"],"a":1,"say":"燃烧","py":"ránshāo","sent":"介绍人体需要的热量，以及燃烧的趋势。","sent_en":"They introduced the heat the human body needs, and the trend of burning.","ex":"燃烧 ránshāo — to burn · 燃烧的趋势。 / the trend of burning. (燃烧 means to burn, as fire does, or as the body burns energy. 燃 is 2nd-tone rán; 烧 is 1st-tone shāo. 绕 means to go around; 热爱 means to love deeply; 确认 means to confirm. 燃烧 pairs naturally with 热量 and 趋势 here.)"},{"t":"mc","q":"一群人____着模型走，这一群体很高兴。","o":["燃烧","热爱","绕","劝"],"a":2,"say":"绕","py":"rào","sent":"一群人绕着模型走，这一群体很高兴。","sent_en":"A group of people walked around the model; this community was very happy.","ex":"绕 rào — to go around, to circle · 一群人绕着模型走。 / A group of people walked around the model. (绕 means to go around something, or to wind around it. 绕 is 4th-tone rào. 绕着…走 is a common pattern: to walk around something. 燃烧 means to burn; 热爱 means to love deeply; 劝 means to persuade. None of those fit before 着模型走.)"},{"t":"mc","q":"她____学习，向一位热心的人才请教。","o":["热爱","热心","热烈","热量"],"a":0,"say":"热爱","py":"rè’ài","sent":"她热爱学习，向一位热心的人才请教。","sent_en":"She loves studying deeply, and asked a warmhearted talented person for advice.","ex":"热爱 rè’ài — to love deeply · 她热爱学习。 / She loves studying deeply. (热爱 means to love something with real warmth, such as a subject, a place or a job. 热 is 4th-tone rè; 爱 is 4th-tone ài. 热心 means warmhearted, ready to help; 热烈 means warm and enthusiastic, often describing applause or an atmosphere; 热量 means heat, the physical kind. 热爱 takes an object you love, like 学习.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"展览上有人工和人力模型，介绍人体需要的____，以及燃烧的趋势。","o":["热烈","热量","热心","热爱"],"a":1,"say":"热量","py":"rèliàng","sent":"介绍人体需要的热量，以及燃烧的趋势。","sent_en":"They introduced the heat the human body needs, and the trend of burning.","ex":"热量 rèliàng — heat · 人体需要的热量。 / the heat the human body needs. (热量 is a noun: heat, or the amount of heat energy. 量 is 4th-tone liàng. 热烈 means enthusiastic; 热心 means warmhearted; 热爱 means to love deeply. All four start with 热 (4th-tone rè). After 需要的 you need a noun like 热量, not an adjective or a verb.)"},{"t":"mc","q":"大家____地鼓掌。","o":["热量","热心","热爱","热烈"],"a":3,"say":"热烈","py":"rèliè","sent":"大家热烈地鼓掌。","sent_en":"Everyone applauded warmly and enthusiastically.","ex":"热烈 rèliè — warm, enthusiastic · 大家热烈地鼓掌。 / Everyone applauded warmly and enthusiastically. (热烈 describes a warm, lively atmosphere or a strong, enthusiastic action, often with 地 before a verb. 烈 is 4th-tone liè. 热量 is heat energy; 热心 describes a person’s kind, helpful character; 热爱 is a verb, to love deeply. 热烈地鼓掌 is a set, natural phrase.)"},{"t":"mc","q":"她热爱学习，向一位____的人才请教。","o":["热心","热烈","热量","人口"],"a":0,"say":"热心","py":"rèxīn","sent":"她热爱学习，向一位热心的人才请教。","sent_en":"She loves studying deeply, and asked a warmhearted talented person for advice.","ex":"热心 rèxīn — enthusiastic, warmhearted · 一位热心的人才。 / a warmhearted talented person. (热心 describes a person who is kind and willing to help. 心 is 1st-tone xīn. 热烈 is also “enthusiastic”, but it usually describes an atmosphere or an action, not a person’s character; 热量 is heat; 人口 is population. Before 的人才, 热心 fits as a description of the person.)"},{"t":"mc","q":"她热爱学习，向一位热心的____请教。","o":["人工","人际","人才","人口"],"a":2,"say":"人才","py":"réncái","sent":"向一位热心的人才请教。","sent_en":"She asked a warmhearted talented person for advice.","ex":"人才 réncái — talented person, talent · 向一位热心的人才请教。 / asked a warmhearted talented person for advice. (人才 is a person with ability, or talent itself. 才 is 2nd-tone cái. You also met 人才 in textbook Lesson 4. 人工 means artificial or manual; 人际 means interpersonal; 人口 means population. All four start with 人 (2nd-tone rén). After 一位 you need a person word, so 人才 fits; 人口 does not.)"},{"t":"mc","q":"展览上有____和人力模型，介绍人体需要的热量。","o":["人才","人工","人际","人群"],"a":1,"say":"人工","py":"réngōng","sent":"展览上有人工和人力模型，介绍人体需要的热量。","sent_en":"At the exhibition there were artificial and manpower models, introducing the heat the human body needs.","ex":"人工 réngōng — artificial, manual; manual labor · 有人工和人力模型。 / there were artificial and manpower models. (人工 can mean made by people, not natural, or done by hand. 工 is 1st-tone gōng. 人才 means a talented person; 人际 means interpersonal; 人群 means a crowd. 人工和人力 are paired here as two kinds of models: artificial, and ones about manpower.)"},{"t":"mc","q":"____交流如阳光一般。","o":["人口","人才","人工","人际"],"a":3,"say":"人际","py":"rénjì","sent":"人际交流如阳光一般。","sent_en":"Interpersonal communication was like sunshine.","ex":"人际 rénjì — interpersonal · 人际交流如阳光一般。 / Interpersonal communication was like sunshine. (人际 is about relations between people. 际 is 4th-tone jì. 人际交流 is a common phrase, communication between people. 人口 means population; 人才 means a talented person; 人工 means artificial or manual. Only 人际 fits naturally before 交流.)"},{"t":"mc","q":"如今，这个区域的____很多。","o":["人口","人群","人才","人际"],"a":0,"say":"人口","py":"rénkǒu","sent":"如今，这个区域的人口很多。","sent_en":"Nowadays, the population of this region is very large.","ex":"人口 rénkǒu — population · 这个区域的人口很多。 / the population of this region is very large. (人口 is the number of people who live in a place. 口 is 3rd-tone kǒu. 人群 is a crowd you can see in front of you; 人才 means a talented person; 人际 means interpersonal. 区域的人口 is “the population of the region”; 人群 would be a crowd in one spot, not the region’s population.)"}]},{"title":"五、默写 Dictation in context","hint":"type the Chinese word · 🔊","items":[{"t":"text","q":"rénlèi — humanity, mankind","a":["人类"],"say":"人类","py":null,"sent":"向一位热心的人才请教：人类如何全面了解自己？","sent_en":"She asked a warmhearted talented person for advice: how can humanity understand itself in an all-around way?","ex":"人类 rénlèi — humanity, mankind · 人类如何全面了解自己。 / how can humanity understand itself in an all-around way. (人类 is people as a whole, mankind. 类 is 4th-tone lèi. Write both characters. Do not write 人力, which means manpower, or 人民, which means the people of a country. 人类 is the broadest of these 人-words.)"},{"t":"text","q":"rénlì — manpower, labor","a":["人力"],"say":"人力","py":null,"sent":"展览上有人工和人力模型，介绍人体需要的热量。","sent_en":"At the exhibition there were artificial and manpower models, introducing the heat the human body needs.","ex":"人力 rénlì — manpower, labor · 人工和人力模型。 / artificial and manpower models. (人力 is the labor or workforce that people provide. 力 is 4th-tone lì. Write both characters. Do not write 人工, which means artificial or manual, or 人类, which means mankind, or 全力, which means all-out effort and does not start with 人.)"},{"t":"text","q":"rénmín — people","a":["人民"],"say":"人民","py":null,"sent":"一位重要人物去世后，人民有权，也有权利过上更好的生活。","sent_en":"After an important figure passed away, the people had the authority, and also the right, to live a better life.","ex":"人民 rénmín — people · 人民有权。 / the people had the authority. (人民 means the people of a country or society. 民 is 2nd-tone mín. Write both characters. Do not write 人民币, which is the currency, even though it starts with 人民; here the sentence is about people’s rights, not money.)"},{"t":"text","q":"rénmínbì — Renminbi, Chinese currency","a":["人民币"],"say":"人民币","py":null,"sent":"Alexa忍了忍，认了认人民币，如此认真。","sent_en":"Alexa held back a little, looked carefully to recognize the Renminbi, and was so earnest.","ex":"人民币 rénmínbì — Renminbi, Chinese currency · 认了认人民币。 / looked carefully to recognize the Renminbi. (人民币 is China’s currency. 币 is 4th-tone bì. Write all three characters. Do not write only 人民, which means the people; the last character 币 is what makes it “money”.)"},{"t":"text","q":"rénqún — crowd","a":["人群"],"say":"人群","py":null,"sent":"一群人绕着模型走，这一群体很高兴，人群也不小。","sent_en":"A group of people walked around the model; this community was very happy, and the crowd was not small either.","ex":"人群 rénqún — crowd · 人群也不小。 / the crowd was not small either. (人群 is a crowd of people gathered in one place. 群 is 2nd-tone qún. Write both characters. Do not write only 群, which is often a measure word, and do not write 群体, which means a community or group as a type. 人群是你眼前的那一堆人。)"},{"t":"text","q":"réntǐ — human body","a":["人体"],"say":"人体","py":null,"sent":"展览上有人工和人力模型，介绍人体需要的热量，以及燃烧的趋势。","sent_en":"At the exhibition there were artificial and manpower models, introducing the heat the human body needs, and the trend of burning.","ex":"人体 réntǐ — human body · 人体需要的热量。 / the heat the human body needs. (人体 is the human body. 体 is 3rd-tone tǐ. Write both characters. Do not write 人类, which means mankind, or 全体, which means all the members of a group, or 群体, which means a community. 人体 is the body itself.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"人物","o":["rénwǔ","rěnwù","rénwù","rènwù"],"a":2,"say":"人物","py":"rénwù","sent":"一位重要人物去世后，人民有权，也有权利过上更好的生活。","sent_en":"After an important figure passed away, the people had the authority, and also the right, to live a better life.","ex":"人物 rénwù — 2nd tone + 4th tone · 一位重要人物去世后。 / after an important figure passed away. (人 is 2nd-tone rén, not 3rd-tone rěn and not 4th-tone rèn; 物 is 4th-tone wù, not 3rd-tone wǔ. 人物 is a person, character or figure, often someone important. 忍 is 3rd-tone rěn; 认 is 4th-tone rèn. 人物 starts with the same 人 as 人类 and 人民, 2nd-tone rén.)"},{"t":"mc","q":"忍","o":["rěn","rén","rèn","rēn"],"a":0,"say":"忍","py":"rěn","sent":"Alexa忍了忍，认了认人民币，如此认真。","sent_en":"Alexa held back a little, looked carefully to recognize the Renminbi, and was so earnest.","ex":"忍 rěn — 3rd tone · Alexa忍了忍。 / Alexa held back a little. (忍 is 3rd-tone rěn, not 2nd-tone rén as in 人, and not 4th-tone rèn as in 认. 忍了忍 is the reduplicated form, “held back a little / bore it for a moment”. 认, which comes next in the sentence, is 4th-tone rèn — a different character and a different tone.)"},{"t":"mc","q":"认","o":["rěn","rèn","rén","rēn"],"a":1,"say":"认","py":"rèn","sent":"Alexa忍了忍，认了认人民币，如此认真。","sent_en":"Alexa held back a little, looked carefully to recognize the Renminbi, and was so earnest.","ex":"认 rèn — 4th tone · 认了认人民币。 / looked carefully to recognize the Renminbi. (认 is 4th-tone rèn, not 3rd-tone rěn as in 忍, and not 2nd-tone rén as in 人. 认了认 means to look again and recognize something. 确认 also ends with this 认, 4th-tone rèn. Do not mix 认 with 忍: one is “to recognize”, the other is “to endure”.)"},{"t":"mc","q":"日历","o":["rílì","rìlí","rǐlì","rìlì"],"a":3,"say":"日历","py":"rìlì","sent":"Alexa带着全新的日历和日用品前来，情绪很好。","sent_en":"Alexa came with a brand-new calendar and daily necessities, and she was in a very good mood.","ex":"日历 rìlì — 4th tone + 4th tone · 全新的日历和日用品。 / a brand-new calendar and daily necessities. (日 is 4th-tone rì, not 2nd-tone rí and not 3rd-tone rǐ; 历 is 4th-tone lì, not 2nd-tone lí. 日历 is a calendar. 日用品 also starts with 4th-tone rì, but it means daily necessities. Both syllables of 日历 are 4th tone.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"如今，这个区域的人口很多。Alexa带着全新的日历和日用品前来，情绪很好。她热爱学习，向一位热心的人才请教：人类如何全面了解自己？她请求全体工作人员全力帮助。工作人员确定了计划，确保安全，并一一确认。有人说，这里从前很穷。一位重要人物去世后，人民有权，也有权利过上更好的生活。大家劝她不要缺乏信心。展览上有人工和人力模型，介绍人体需要的热量，以及燃烧的趋势。一群人绕着模型走，这一群体很高兴，人群也不小。大家热烈地鼓掌。人际交流如阳光一般。Alexa忍了忍，认了认人民币，如此认真。","items":[{"t":"mc","q":"如今这个区域怎样？Alexa带着什么前来？她的情绪如何？","o":["如今，这个区域的人口很少。Alexa带着旧的日历前来，情绪不好。","如今，这个区域的人口很多。Alexa带着全新的日历和日用品前来，情绪很好。","如今，这个区域没有人口。Alexa没有带着日历，也没有日用品。"],"a":1,"ex":"如今，这个区域的人口很多。Alexa带着全新的日历和日用品前来，情绪很好。 / Nowadays, the population of this region is very large. Alexa came with a brand-new calendar and daily necessities, and she was in a very good mood. (如今 is a word you also met in textbook Lesson 5.)"},{"t":"mc","q":"Alexa热爱什么？她向谁请教？她请求什么？","o":["她热爱热量，向一位穷的人物请教。她请求部分工作人员不要帮助。","她不热爱学习，也没有请教任何人。她没有请求帮助。","她热爱学习，向一位热心的人才请教：人类如何全面了解自己？她请求全体工作人员全力帮助。"],"a":2,"ex":"她热爱学习，向一位热心的人才请教：人类如何全面了解自己？她请求全体工作人员全力帮助。 / She loves studying deeply, and asked a warmhearted talented person for advice: how can humanity understand itself in an all-around way? She requested that the whole staff help with all their might."},{"t":"mc","q":"工作人员做了什么？这里从前怎样？人物去世后，人民怎样？大家劝她什么？","o":["工作人员确定了计划，确保安全，并一一确认。有人说，这里从前很穷。一位重要人物去世后，人民有权，也有权利过上更好的生活。大家劝她不要缺乏信心。","工作人员没有确定计划，也没有确保安全。这里从前很富。人物没有去世。大家劝她缺乏信心。","工作人员只确认了热量。这里从前不穷。人民没有权，也没有权利。大家没有劝她。"],"a":0,"ex":"工作人员确定了计划，确保安全，并一一确认。有人说，这里从前很穷。一位重要人物去世后，人民有权，也有权利过上更好的生活。大家劝她不要缺乏信心。 / The staff determined the plan, ensured safety, and confirmed each item one by one. Someone said that this place used to be very poor. After an important figure passed away, the people had the authority, and also the right, to live a better life. Everyone persuaded her not to lack confidence."},{"t":"mc","q":"展览上有什么？一群人做了什么？这一群体和人群怎样？","o":["展览上只有日用品。一群人燃烧了模型。这一群体不高兴，人群也很小。","展览上有人才和人际模型，介绍人民币的趋势。没有人绕着模型走。","展览上有人工和人力模型，介绍人体需要的热量，以及燃烧的趋势。一群人绕着模型走，这一群体很高兴，人群也不小。"],"a":2,"ex":"展览上有人工和人力模型，介绍人体需要的热量，以及燃烧的趋势。一群人绕着模型走，这一群体很高兴，人群也不小。 / At the exhibition there were artificial and manpower models, introducing the heat the human body needs, and the trend of burning. A group of people walked around the model; this community was very happy, and the crowd was not small either."},{"t":"mc","q":"大家怎样鼓掌？人际交流如何？最后Alexa做了什么？","o":["大家没有鼓掌。人际交流如大雨一般。Alexa没有忍，也没有认人民币。","大家热烈地鼓掌。人际交流如阳光一般。Alexa忍了忍，认了认人民币，如此认真。","大家热量地鼓掌。人际交流如日历一般。Alexa绕了绕人民币，如此缺乏。"],"a":1,"ex":"大家热烈地鼓掌。人际交流如阳光一般。Alexa忍了忍，认了认人民币，如此认真。 / Everyone applauded warmly and enthusiastically. Interpersonal communication was like sunshine. Alexa held back a little, looked carefully to recognize the Renminbi, and was so earnest."}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
