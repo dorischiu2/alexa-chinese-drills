@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 6 Dec 2026 (HSK 5 · Day 24 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">6 Dec 2026 · Day 24 of a new cycle · New HSK 5 chunk 24 (如同–身材) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"如同","o":["like, as","as follows","soft","weak"],"a":0,"say":"如同","py":"rútóng","sent":"风景美得如同画一样。","sent_en":"The scenery was as beautiful as a painting.","ex":"如同 rútóng — like, as · 风景美得如同画一样。 / The scenery was as beautiful as a painting. (如同 compares two things: A is like B. 如 is 2nd-tone rú; 同 is 2nd-tone tóng. 如下 looks similar, but means as follows — it introduces a list, not a comparison. 软 means soft; 弱 means weak.)"},{"t":"mc","q":"如下","o":["like, as","to upload","as follows","to design"],"a":2,"say":"如下","py":"rúxià","sent":"她把照片上传到网上，如下是她的作品：沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。","sent_en":"She uploaded the photos online; her works are as follows: the sand in the desert is very soft, the colors are beautiful, and the people's figures in the photos also look natural.","ex":"如下 rúxià — as follows · 如下是她的作品。 / her works are as follows. (如下 introduces what comes next, often a list or an example. 下 is 4th-tone xià. 如同 also starts with 如, but means like or as in a comparison, not as follows. 上传 means to upload; 设计 means to design.)"},{"t":"mc","q":"软","o":["weak","soft","stupid, foolish","to sprinkle"],"a":1,"say":"软","py":"ruǎn","sent":"沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。","sent_en":"The sand in the desert is very soft, the colors are beautiful, and the people's figures in the photos also look natural.","ex":"软 ruǎn — soft · 沙漠里的沙子很软。 / The sand in the desert is very soft. (软 is 3rd-tone ruǎn. It describes something soft to the touch, like sand, a pillow, or a soft voice. 弱 ruò is 4th-tone and means weak — not strong — which is a different idea. 傻 means foolish; 洒 means to sprinkle.)"},{"t":"mc","q":"软件","o":["equipment, device","facilities","to design","software"],"a":3,"say":"软件","py":"ruǎnjiàn","sent":"Alexa擅长设计软件，也善于摄影。","sent_en":"Alexa is skilled at designing software, and she is also good at photography.","ex":"软件 ruǎnjiàn — software · 擅长设计软件。 / is skilled at designing software. (软件 is computer programs. 软 is 3rd-tone ruǎn; 件 is 4th-tone jiàn. 设备 means equipment or a device — the hardware you can touch. 设施 means facilities, like a sports ground. 设计 means to design, the verb in this sentence, not the thing being designed.)"},{"t":"mc","q":"弱","o":["weak","soft","stupid, foolish","to sprinkle"],"a":0,"say":"弱","py":"ruò","sent":"有人觉得自己很弱，有人做了傻事，于是删除了几张不好的照片，又删了重复的文件。","sent_en":"Some people felt they were weak, and some had done something foolish, so they deleted a few poor photos and also deleted duplicate files.","ex":"弱 ruò — weak · 有人觉得自己很弱。 / Some people felt they were weak. (弱 is 4th-tone ruò. It means not strong, in body, ability, or force. 软 ruǎn means soft, not weak. 傻 means foolish — in this sentence 傻 appears in 傻事, a foolish thing, which is different from 弱. 洒 means to sprinkle.)"},{"t":"mc","q":"洒","o":["to fan","to sunbathe, to dry in the sun","to sprinkle","to delete"],"a":2,"say":"洒","py":"sǎ","sent":"她伸手洒了些水，又用扇子扇了扇，因为天气很晒。","sent_en":"She reached out and sprinkled some water, then fanned herself with a fan, because the weather was very sunny and hot.","ex":"洒 sǎ — to sprinkle · 她伸手洒了些水。 / She reached out and sprinkled some water. (洒 is 3rd-tone sǎ. It means to sprinkle or splash a liquid, often water. 扇 (verb, 1st-tone shān) means to fan. 晒 shài means to be in the sun or to dry something in the sun. 删 shān means to delete.)"},{"t":"mc","q":"赛场","o":["competition venue, arena","community","mountain area","facilities"],"a":0,"say":"赛场","py":"sàichǎng","sent":"这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。","sent_en":"This mountain-area community recently established a competition venue, and also set up new photography equipment and other facilities.","ex":"赛场 sàichǎng — competition venue, arena · 设立了一个赛场。 / established a competition venue. (赛 is 4th-tone sài, a match or race; 场 is 3rd-tone chǎng, a place or field. 社区 means a community; 山区 means a mountain area; 设施 means facilities in general, not specifically a place for competitions.)"},{"t":"mc","q":"色彩","o":["sand","desert","figure, stature","color"],"a":3,"say":"色彩","py":"sècǎi","sent":"沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。","sent_en":"The sand in the desert is very soft, the colors are beautiful, and the people's figures in the photos also look natural.","ex":"色彩 sècǎi — color · 色彩很美。 / the colors are beautiful. (色 is 4th-tone sè; 彩 is 3rd-tone cǎi. 色彩 is the colors or color palette of a scene or a picture. 沙子 means sand; 沙漠 means desert; 身材 means a person's figure or build.)"},{"t":"mc","q":"沙漠","o":["sand","desert","mountain area","community"],"a":1,"say":"沙漠","py":"shāmò","sent":"沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。","sent_en":"The sand in the desert is very soft, the colors are beautiful, and the people's figures in the photos also look natural.","ex":"沙漠 shāmò — desert · 沙漠里的沙子很软。 / The sand in the desert is very soft. (沙 is 1st-tone shā; 漠 is 4th-tone mò. 沙漠 is a desert, a large dry place. 沙子 is the sand itself — the grains. 山区 is a mountain area, not a desert. 社区 is a community.)"},{"t":"mc","q":"沙子","o":["desert","color","sand","soft"],"a":2,"say":"沙子","py":"shāzi","sent":"沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。","sent_en":"The sand in the desert is very soft, the colors are beautiful, and the people's figures in the photos also look natural.","ex":"沙子 shāzi — sand · 沙漠里的沙子很软。 / The sand in the desert is very soft. (沙 is 1st-tone shā; 子 is neutral-tone zi. 沙子 is sand, the material. 沙漠 is the desert as a place. 色彩 means color; 软 means soft, which describes the sand here but is not the word 沙子.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"stupid, foolish","o":["弱","软","晒","傻"],"a":3,"say":"傻","py":"shǎ","sent":"有人觉得自己很弱，有人做了傻事，于是删除了几张不好的照片，又删了重复的文件。","sent_en":"Some people felt they were weak, and some had done something foolish, so they deleted a few poor photos and also deleted duplicate files.","ex":"傻 shǎ — stupid, foolish · 有人做了傻事。 / some had done something foolish. (傻 is 3rd-tone shǎ. 傻事 is a foolish thing someone did. 弱 means weak; 软 means soft; 晒 means to be in the sun. Do not mix 傻 with 弱 — feeling weak is not the same as doing something foolish.)"},{"t":"mc","q":"to sunbathe, to dry in the sun","o":["洒","晒","扇","删"],"a":1,"say":"晒","py":"shài","sent":"她伸手洒了些水，又用扇子扇了扇，因为天气很晒。","sent_en":"She reached out and sprinkled some water, then fanned herself with a fan, because the weather was very sunny and hot.","ex":"晒 shài — to sunbathe, to dry in the sun · 因为天气很晒。 / because the weather was very sunny and hot. (晒 is 4th-tone shài. It can mean to put something in the sun, to get sun, or, as here, that the sun is strong and hot. 洒 sǎ is to sprinkle water. 扇 shān (verb) is to fan. 删 shān is to delete. 晒 and 扇 can both be about staying cool, but 晒 is the sun, 扇 is the fan.)"},{"t":"mc","q":"to delete (one-character verb)","o":["扇","删除","删","晒"],"a":2,"say":"删","py":"shān","sent":"有人觉得自己很弱，有人做了傻事，于是删除了几张不好的照片，又删了重复的文件。","sent_en":"Some people felt they were weak, and some had done something foolish, so they deleted a few poor photos and also deleted duplicate files.","ex":"删 shān — to delete (one-character verb) · 又删了重复的文件。 / and also deleted duplicate files. (删 is 1st-tone shān. 删除 shānchú is the full two-character word with the same basic meaning. In this sentence both appear: first 删除了几张不好的照片, then 删了重复的文件. For this question, choose the one-character verb 删, not 删除. 扇 as a verb is also shān, but means to fan, not to delete. 晒 means to be in the sun.)"},{"t":"mc","q":"to fan (verb)","o":["扇","扇子","洒","晒"],"a":0,"say":"扇","py":"shān","sent":"她伸手洒了些水，又用扇子扇了扇，因为天气很晒。","sent_en":"She reached out and sprinkled some water, then fanned herself with a fan, because the weather was very sunny and hot.","ex":"扇 shān — to fan (verb) · 又用扇子扇了扇。 / then fanned herself with a fan. (As a verb, 扇 is 1st-tone shān: 扇了扇 means fanned a little. 扇子 shànzi is the noun, a fan — and here 扇 is 4th-tone shàn. Same character, different tone and part of speech! 洒 means to sprinkle; 晒 means the sun is strong.)"},{"t":"mc","q":"to delete (two-character word)","o":["删","扇","晒","删除"],"a":3,"say":"删除","py":"shānchú","sent":"有人觉得自己很弱，有人做了傻事，于是删除了几张不好的照片，又删了重复的文件。","sent_en":"Some people felt they were weak, and some had done something foolish, so they deleted a few poor photos and also deleted duplicate files.","ex":"删除 shānchú — to delete (two-character word) · 删除了几张不好的照片。 / deleted a few poor photos. (删 is 1st-tone shān; 除 is 2nd-tone chú. 删除 and 删 share the same basic meaning, but this question asks for the two-character word. 扇 means to fan; 晒 means to be in the sun.)"},{"t":"mc","q":"mountain area","o":["社区","沙漠","山区","赛场"],"a":2,"say":"山区","py":"shānqū","sent":"这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。","sent_en":"This mountain-area community recently established a competition venue, and also set up new photography equipment and other facilities.","ex":"山区 shānqū — mountain area · 这个山区的社区。 / This mountain-area community. (山 is 1st-tone shān; 区 is 1st-tone qū. 山区 is a region of mountains, often countryside. 社区 is a community, the people and neighborhood — here the community is in the 山区. 沙漠 is a desert; 赛场 is a competition venue.)"},{"t":"mc","q":"to be skilled in, to be good at (a specialty)","o":["善于","善良","设计","擅长"],"a":3,"say":"擅长","py":"shàncháng","sent":"Alexa擅长设计软件，也善于摄影。","sent_en":"Alexa is skilled at designing software, and she is also good at photography.","ex":"擅长 shàncháng — to be skilled in, to be good at · Alexa擅长设计软件。 / Alexa is skilled at designing software. (擅 is 4th-tone shàn; 长 is 2nd-tone cháng. 擅长 often takes a specialty or skill, like software design. 善于 also means to be good at, but it more often takes a method or activity: 善于摄影. In this sentence both appear, with a small difference. 善良 means kind; 设计 means to design.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"一位____的商人来帮助商家。","o":["善良","擅长","善于","弱"],"a":0,"say":"善良","py":"shànliáng","sent":"一位善良的商人来帮助商家。","sent_en":"A kind businessman came to help the shops.","ex":"善良 shànliáng — kind, virtuous · 一位善良的商人。 / A kind businessman. (善 is 4th-tone shàn; 良 is 2nd-tone liáng. 善良 describes a person's kind heart. You also met 善良 in textbook Lesson 5, 济南的泉水. 擅长 and 善于 mean to be good at a skill, not kind. 弱 means weak.)"},{"t":"mc","q":"Alexa擅长设计软件，也____摄影。","o":["擅长","善于","善良","设计"],"a":1,"say":"善于","py":"shànyú","sent":"Alexa擅长设计软件，也善于摄影。","sent_en":"Alexa is skilled at designing software, and she is also good at photography.","ex":"善于 shànyú — to be good at · 也善于摄影。 / and she is also good at photography. (善 is 4th-tone shàn; 于 is 2nd-tone yú. The sentence already used 擅长 for software design, so the blank is 善于. 善于 often takes an activity or way of doing something. 善良 means kind; 设计 means to design.)"},{"t":"mc","q":"她伸手洒了些水，又用____扇了扇，因为天气很晒。","o":["扇","洒","扇子","沙子"],"a":2,"say":"扇子","py":"shànzi","sent":"她伸手洒了些水，又用扇子扇了扇，因为天气很晒。","sent_en":"She reached out and sprinkled some water, then fanned herself with a fan, because the weather was very sunny and hot.","ex":"扇子 shànzi — fan (the object) · 又用扇子扇了扇。 / then fanned herself with a fan. (扇 in 扇子 is 4th-tone shàn; 子 is neutral-tone zi. 用扇子 = with a fan, so the blank needs the noun 扇子, not the verb 扇. 洒 means to sprinkle; 沙子 means sand.)"},{"t":"mc","q":"忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小____，没有受到更大的伤害。","o":["伤害","伤","赏","傻"],"a":1,"say":"伤","py":"shāng","sent":"忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小伤，没有受到更大的伤害。","sent_en":"Suddenly a snake crawled over. Everyone got a fright, but luckily there was only a small injury, and no one suffered greater harm.","ex":"伤 shāng — injury, wound; to injure · 幸好只有一点小伤。 / luckily there was only a small injury. (伤 is 1st-tone shāng. 小伤 is a small wound or injury. 伤害 shānghài is the two-character word to harm, used later in the same sentence. After 小 you need 伤, not 伤害. 赏 shǎng means to appreciate or to reward; 傻 means foolish.)"},{"t":"mc","q":"忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小伤，没有受到更大的____。","o":["伤","赏","商家","伤害"],"a":3,"say":"伤害","py":"shānghài","sent":"忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小伤，没有受到更大的伤害。","sent_en":"Suddenly a snake crawled over. Everyone got a fright, but luckily there was only a small injury, and no one suffered greater harm.","ex":"伤害 shānghài — to harm · 没有受到更大的伤害。 / no one suffered greater harm. (伤 is 1st-tone shāng; 害 is 4th-tone hài. 受到伤害 is a common pattern: to suffer harm. 伤 alone is already used in 小伤. 赏 means to appreciate; 商家 means a shop or business.)"},{"t":"mc","q":"一位善良的商人来帮助____。","o":["商家","商人","商业","商务"],"a":0,"say":"商家","py":"shāngjiā","sent":"一位善良的商人来帮助商家。","sent_en":"A kind businessman came to help the shops.","ex":"商家 shāngjiā — business, merchant (the shop or company) · 来帮助商家。 / came to help the shops. (商 is 1st-tone shāng; 家 is 1st-tone jiā. 商家 is the business as a seller or shop. 商人 is the person, a businessman — already used before the blank. 商业 is commerce as a sector; 商务 is business affairs, as in 商务活动.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"一位善良的____来帮助商家。","o":["商家","商人","商业","商务"],"a":1,"say":"商人","py":"shāngrén","sent":"一位善良的商人来帮助商家。","sent_en":"A kind businessman came to help the shops.","ex":"商人 shāngrén — businessman, merchant · 一位善良的商人。 / A kind businessman. (人 is 2nd-tone rén. 商人 is a person who does business. 商家 is the shop or company, the one being helped here. 商业 is commerce; 商务 is commercial affairs. Person = 商人; shop = 商家.)"},{"t":"mc","q":"这里的商业和____活动正在上升，价格也有上涨。","o":["商业","商家","商务","商人"],"a":2,"say":"商务","py":"shāngwù","sent":"这里的商业和商务活动正在上升，价格也有上涨。","sent_en":"Business and commercial activities here are on the rise, and prices have also gone up.","ex":"商务 shāngwù — business, commercial affairs · 商业和商务活动。 / Business and commercial activities. (务 is 4th-tone wù. 商务 often appears before 活动, 酒店, 会议: business activities, a business hotel, a business meeting. 商业 is already used at the start of the phrase, so the blank is 商务. 商家 is a shop; 商人 is a businessman.)"},{"t":"mc","q":"这里的____和商务活动正在上升，价格也有上涨。","o":["商务","商家","商人","商业"],"a":3,"say":"商业","py":"shāngyè","sent":"这里的商业和商务活动正在上升，价格也有上涨。","sent_en":"Business and commercial activities here are on the rise, and prices have also gone up.","ex":"商业 shāngyè — commerce, business · 这里的商业和商务活动。 / Business and commercial activities here. (业 is 4th-tone yè. 商业 is business as a sector or type of activity. 商务 is business affairs (often used as a modifier). The pattern is 商业和商务活动, so this blank is 商业. 商家 and 商人 are the shop and the person.)"},{"t":"mc","q":"全场上下都来____风景。","o":["伤","晒","赏","上传"],"a":2,"say":"赏","py":"shǎng","sent":"全场上下都来赏风景。","sent_en":"Everyone there, from top to bottom, came to enjoy the scenery.","ex":"赏 shǎng — to appreciate, to reward · 都来赏风景。 / came to enjoy the scenery. (赏 is 3rd-tone shǎng. 赏风景 means to enjoy or appreciate the view. 伤 shāng (1st tone) means injury — close in shape, different tone and meaning. 晒 means to be in the sun; 上传 means to upload.)"},{"t":"mc","q":"她把照片____到网上，如下是她的作品。","o":["上升","上涨","上下","上传"],"a":3,"say":"上传","py":"shàngchuán","sent":"她把照片上传到网上，如下是她的作品：沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。","sent_en":"She uploaded the photos online; her works are as follows: the sand in the desert is very soft, the colors are beautiful, and the people's figures in the photos also look natural.","ex":"上传 shàngchuán — to upload · 把照片上传到网上。 / uploaded the photos online. (上 is 4th-tone shàng; 传 is 2nd-tone chuán. 上传 is to send files up to the internet. 上升 means to rise or go up, in a general sense. 上涨 is also to rise, usually of prices. 上下 means up and down, or everyone from top to bottom.)"},{"t":"mc","q":"这里的商业和商务活动正在____，价格也有上涨。","o":["上涨","上传","上升","上下"],"a":2,"say":"上升","py":"shàngshēng","sent":"这里的商业和商务活动正在上升，价格也有上涨。","sent_en":"Business and commercial activities here are on the rise, and prices have also gone up.","ex":"上升 shàngshēng — to rise, to go up · 活动正在上升。 / activities are on the rise. (升 is 1st-tone shēng. 上升 is a general word for going up: numbers, levels, activities. 上涨 also means to rise, but it is typically used for prices, fees, or water levels — here 价格也有上涨 already uses 上涨, so the blank is 上升. 上传 means to upload; 上下 means up and down / everyone.)"},{"t":"mc","q":"全场____都来赏风景。","o":["上下","上升","上涨","上传"],"a":0,"say":"上下","py":"shàngxià","sent":"全场上下都来赏风景。","sent_en":"Everyone there, from top to bottom, came to enjoy the scenery.","ex":"上下 shàngxià — up and down, high and low; everyone from top to bottom · 全场上下都来赏风景。 / Everyone there, from top to bottom, came to enjoy the scenery. (下 is 4th-tone xià. 全场上下 means all the people there, of every role or level — not that something is rising. 上升 and 上涨 both mean to rise; 上传 means to upload.)"}]},{"title":"五、默写 Dictation in context","hint":"type the Chinese word · 🔊","items":[{"t":"text","q":"shàngzhǎng — to rise, to increase","a":["上涨"],"say":"上涨","py":null,"sent":"这里的商业和商务活动正在上升，价格也有上涨。","sent_en":"Business and commercial activities here are on the rise, and prices have also gone up.","ex":"上涨 shàngzhǎng — to rise, to increase · 价格也有上涨。 / prices have also gone up. (上 is 4th-tone shàng; 涨 is 3rd-tone zhǎng. Write 上涨, not 上升. 上涨 is the usual word when prices go up. 升 and 涨 look and sound different: shēng vs zhǎng.)"},{"t":"text","q":"shāo — to burn; barbecue, burnt food","a":["烧"],"say":"烧","py":null,"sent":"有人在赛场旁边烧东西，做烧烤。","sent_en":"Someone was burning (cooking) something beside the arena, making a barbecue.","ex":"烧 shāo — to burn; barbecue, burnt food · 烧东西，做烧烤。 / was burning (cooking) something, making a barbecue. (烧 is 1st-tone shāo. Here it means to cook over a fire. Write only the one character 烧, not the two-character word 烧烤, which is the next item. 烧烤 is barbecue as a food or activity.)"},{"t":"text","q":"shāokǎo — barbecue","a":["烧烤"],"say":"烧烤","py":null,"sent":"有人在赛场旁边烧东西，做烧烤。","sent_en":"Someone was burning (cooking) something beside the arena, making a barbecue.","ex":"烧烤 shāokǎo — barbecue · 做烧烤。 / making a barbecue. (烧 is 1st-tone shāo; 烤 is 3rd-tone kǎo. Write both characters. 烧烤 is the food or the activity of grilling. Do not write only 烧.)"},{"t":"text","q":"shé — snake","a":["蛇"],"say":"蛇","py":null,"sent":"忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小伤，没有受到更大的伤害。","sent_en":"Suddenly a snake crawled over. Everyone got a fright, but luckily there was only a small injury, and no one suffered greater harm.","ex":"蛇 shé — snake · 忽然一条蛇爬过来。 / Suddenly a snake crawled over. (蛇 is 2nd-tone shé. The measure word is 条. Write 蛇, not a look-alike such as 她 or 射.)"},{"t":"text","q":"shěbude — to hate to part with, to be reluctant to give up","a":["舍不得"],"say":"舍不得","py":null,"sent":"Alexa舍不得离开，但她舍得把时间留给家人。","sent_en":"Alexa was reluctant to leave, but she was willing to leave time for her family.","ex":"舍不得 shěbude — to hate to part with, to be reluctant to give up · Alexa舍不得离开。 / Alexa was reluctant to leave. (舍 is 3rd-tone shě; 不 is neutral bu; 得 is neutral de. Write all three characters. 舍得, without 不, means the opposite: to be willing to give or spend. Do not write 舍得 here.)"},{"t":"text","q":"shěde — to be willing to","a":["舍得"],"say":"舍得","py":null,"sent":"Alexa舍不得离开，但她舍得把时间留给家人。","sent_en":"Alexa was reluctant to leave, but she was willing to leave time for her family.","ex":"舍得 shěde — to be willing to · 她舍得把时间留给家人。 / she was willing to leave time for her family. (舍 is 3rd-tone shě; 得 is neutral de. Write 舍得, two characters. 舍不得 means you cannot bear to give something up. In this sentence Alexa 舍不得离开, but 舍得把时间留给家人 — two sides of the same pair.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"设备","o":["shébèi","shěbèi","shèbèi","shèbéi"],"a":2,"say":"设备","py":"shèbèi","sent":"这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。","sent_en":"This mountain-area community recently established a competition venue, and also set up new photography equipment and other facilities.","ex":"设备 shèbèi — equipment, device · 新的摄影设备。 / new photography equipment. (设 is 4th-tone shè; 备 is 4th-tone bèi. Both syllables are 4th tone. Watch 设: not 2nd-tone shé or 3rd-tone shě — those would confuse it with 蛇 shé or 舍 shě. 设施 means facilities; 设备 is the equipment itself.)"},{"t":"mc","q":"设计","o":["shējì","shèjì","shějì","shèjí"],"a":1,"say":"设计","py":"shèjì","sent":"Alexa擅长设计软件，也善于摄影。","sent_en":"Alexa is skilled at designing software, and she is also good at photography.","ex":"设计 shèjì — to design; design · 擅长设计软件。 / is skilled at designing software. (设 is 4th-tone shè; 计 is 4th-tone jì. Both 4th tone. Not 1st-tone shē or 3rd-tone shě on the first syllable, and not 2nd-tone jí on 计.)"},{"t":"mc","q":"设立","o":["shèlì","shélì","shělì","shèlí"],"a":0,"say":"设立","py":"shèlì","sent":"这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。","sent_en":"This mountain-area community recently established a competition venue, and also set up new photography equipment and other facilities.","ex":"设立 shèlì — to establish · 最近设立了一个赛场。 / recently established a competition venue. (设 is 4th-tone shè; 立 is 4th-tone lì. 设立 is to found or establish something fairly official, like a venue or an office. 设置 means to set up or install equipment, or to configure settings — used later in the same sentence. Different second character, same first tone pattern.)"},{"t":"mc","q":"社区","o":["shéqū","shěqū","shèqǔ","shèqū"],"a":3,"say":"社区","py":"shèqū","sent":"这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。","sent_en":"This mountain-area community recently established a competition venue, and also set up new photography equipment and other facilities.","ex":"社区 shèqū — community · 这个山区的社区。 / This mountain-area community. (社 is 4th-tone shè; 区 is 1st-tone qū. Not 2nd-tone shé or 3rd-tone shě on 社, and not 3rd-tone qǔ on 区. 山区 shānqū is a mountain area; 社区 is the community living there.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。Alexa擅长设计软件，也善于摄影。她把照片上传到网上，如下是她的作品：沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。她伸手洒了些水，又用扇子扇了扇，因为天气很晒。有人在赛场旁边烧东西，做烧烤。忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小伤，没有受到更大的伤害。一位善良的商人来帮助商家。这里的商业和商务活动正在上升，价格也有上涨。全场上下都来赏风景。有人觉得自己很弱，有人做了傻事，于是删除了几张不好的照片，又删了重复的文件。风景美得如同画一样。Alexa舍不得离开，但她舍得把时间留给家人。","items":[{"t":"mc","q":"这个山区的社区最近做了什么？","o":["这个山区的社区最近删除了一个赛场，没有设置摄影设备。","这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。","这个沙漠的社区最近设立了一个软件，还洒了一些沙子。"],"a":1,"ex":"这个山区的社区最近设立了一个赛场，还设置了新的摄影设备和其他设施。 / This mountain-area community recently established a competition venue, and also set up new photography equipment and other facilities. (设立 a venue; 设置 equipment and 设施. 删除 would mean they deleted the arena, which is the opposite of the passage.)"},{"t":"mc","q":"Alexa擅长什么？善于什么？她把照片怎样了？如下是什么？","o":["Alexa擅长烧烤，也善于扇扇子。她把沙子上传到网上，如下是她的沙漠。","Alexa不擅长设计软件，也不善于摄影。她删除了照片，如下不是她的作品。","Alexa擅长设计软件，也善于摄影。她把照片上传到网上，如下是她的作品：沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。"],"a":2,"ex":"Alexa擅长设计软件，也善于摄影。她把照片上传到网上，如下是她的作品：沙漠里的沙子很软，色彩很美，照片里人物的身材也很自然。 / Alexa is skilled at designing software, and she is also good at photography. She uploaded the photos online; her works are as follows: the sand in the desert is very soft, the colors are beautiful, and the people's figures in the photos also look natural. (擅长 + 软件; 善于 + 摄影; 上传 photos; 如下 introduces the works, including 沙子, 色彩 and 身材.)"},{"t":"mc","q":"她伸手做了什么？为什么用扇子？赛场旁边有人做什么？忽然怎样了？伤得怎样？","o":["她伸手洒了些水，又用扇子扇了扇，因为天气很晒。有人在赛场旁边烧东西，做烧烤。忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小伤，没有受到更大的伤害。","她伸手删除了沙子，又用软件扇了扇，因为天气很弱。有人在赛场旁边上传东西。忽然没有蛇，大家都受了很大的伤害。","她没有伸手，也没有用扇子。没有人做烧烤。蛇没有爬过来，也没有人伤。"],"a":0,"ex":"她伸手洒了些水，又用扇子扇了扇，因为天气很晒。有人在赛场旁边烧东西，做烧烤。忽然一条蛇爬过来，大家吓了一跳，幸好只有一点小伤，没有受到更大的伤害。 / She reached out and sprinkled some water, then fanned herself with a fan, because the weather was very sunny and hot. Someone was burning (cooking) something beside the arena, making a barbecue. Suddenly a snake crawled over. Everyone got a fright, but luckily there was only a small injury, and no one suffered greater harm. (伸手 + 洒水; 扇子 + 扇; 天气很晒; 烧 / 烧烤; 蛇; 小伤, not a greater 伤害.)"},{"t":"mc","q":"谁来帮助商家？商业和商务怎样？谁来赏风景？","o":["一位弱的商家来帮助商人。这里的商业和商务活动正在下降，价格没有上涨。没有人来赏风景。","没有商人，也没有商家。商业和商务都停止了。只有蛇来赏风景。","一位善良的商人来帮助商家。这里的商业和商务活动正在上升，价格也有上涨。全场上下都来赏风景。"],"a":2,"ex":"一位善良的商人来帮助商家。这里的商业和商务活动正在上升，价格也有上涨。全场上下都来赏风景。 / A kind businessman came to help the shops. Business and commercial activities here are on the rise, and prices have also gone up. Everyone there, from top to bottom, came to enjoy the scenery. (善良 is a word you also met in textbook Lesson 5. 商人 helps 商家; activities 上升; prices 上涨; 全场上下 赏风景.)"},{"t":"mc","q":"有人觉得怎样？他们删了什么？风景如何？Alexa舍不舍得离开？","o":["有人觉得自己很软，有人做了好事，于是上传了几张不好的照片。风景美得如下画一样。Alexa舍得离开，但她舍不得把时间留给家人。","有人觉得自己很弱，有人做了傻事，于是删除了几张不好的照片，又删了重复的文件。风景美得如同画一样。Alexa舍不得离开，但她舍得把时间留给家人。","没有人觉得自己弱，也没有人做傻事。他们没有删除照片。风景不美。Alexa很想离开，也不舍得把时间留给家人。"],"a":1,"ex":"有人觉得自己很弱，有人做了傻事，于是删除了几张不好的照片，又删了重复的文件。风景美得如同画一样。Alexa舍不得离开，但她舍得把时间留给家人。 / Some people felt they were weak, and some had done something foolish, so they deleted a few poor photos and also deleted duplicate files. The scenery was as beautiful as a painting. Alexa was reluctant to leave, but she was willing to leave time for her family. (弱 and 傻事; 删除 / 删 files; 如同画一样, not 如下; 舍不得离开, but 舍得把时间留给家人.)"}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
