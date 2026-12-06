@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 7 Dec 2026 (HSK 5 · Day 25 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">7 Dec 2026 · Day 25 of a new cycle · New HSK 5 chunk 25 (深度–食用) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"深度","o":["depth; deep","identity","to upgrade","mysterious"],"a":0,"say":"深度","py":"shēndù","sent":"老师实施了设备升级，让温度升温，还测量了湖水的深度。","sent_en":"The teacher implemented an equipment upgrade, had the temperature raised, and also measured the depth of the lake water.","ex":"深度 shēndù — depth; deep · 还测量了湖水的深度。 / and also measured the depth of the lake water. (深 is 1st-tone shēn; 度 is 4th-tone dù. 深度 is how deep something is, like water, or the depth of an idea. 深厚 describes a deep friendship or foundation; 深刻 is a deep understanding or impression; 深入 means to go deeply into something; 深远 means far-reaching. 身份 means identity.)"},{"t":"mc","q":"身份","o":["province","strength, capability","identity","period, phase"],"a":2,"say":"身份","py":"shēnfèn","sent":"她的身份是实习生。","sent_en":"Her status / identity is that of an intern.","ex":"身份 shēnfèn — identity, status · 她的身份是实习生。 / Her identity is that of an intern. (身 is 1st-tone shēn; 份 is 4th-tone fèn. 身份 is who you are, or your role. Do not confuse it with 省份 shěngfèn — a province. The first syllable is shēn, not shěng, and 身 is the body / oneself, not 省.)"},{"t":"mc","q":"深厚","o":["far-reaching","deep, profound (feelings or foundation)","vivid, lively","wet, damp"],"a":1,"say":"深厚","py":"shēnhòu","sent":"她对这项研究有深刻的认识，也做了深入的调查，和老师建立了深厚的友谊，这项工作的影响很深远。","sent_en":"She has a profound understanding of this research, also carried out a thorough investigation, and built a deep friendship with her teacher; the impact of this work is far-reaching.","ex":"深厚 shēnhòu — deep, profound (feelings, friendship, or a foundation) · 建立了深厚的友谊。 / built a deep friendship. (厚 is 4th-tone hòu. 深厚 often describes 友谊, 感情, or 基础 — something built up and solid. 深刻 is a deep understanding or impression; 深入 is to go deeply into a topic; 深远 is far-reaching, usually of influence; 深度 is depth as a measurement or level.)"},{"t":"mc","q":"深刻","o":["to go deeply into; thorough","identity","profound (understanding or impression)","to survive"],"a":2,"say":"深刻","py":"shēnkè","sent":"她对这项研究有深刻的认识，也做了深入的调查，和老师建立了深厚的友谊，这项工作的影响很深远。","sent_en":"She has a profound understanding of this research, also carried out a thorough investigation, and built a deep friendship with her teacher; the impact of this work is far-reaching.","ex":"深刻 shēnkè — profound, deep · 有深刻的认识。 / has a profound understanding. (刻 is 4th-tone kè. 深刻 commonly describes 认识, 印象, or 教训 — a deep understanding or a lasting impression. 深入 is the verb/adjective for going thoroughly into a topic (深入的调查). 深厚 is for friendship or foundation. 深远 is for long-term influence.)"},{"t":"mc","q":"深入","o":["to go deeply into; thorough","to produce, to manufacture","Chinese zodiac","to save (money)"],"a":0,"say":"深入","py":"shēnrù","sent":"她对这项研究有深刻的认识，也做了深入的调查，和老师建立了深厚的友谊，这项工作的影响很深远。","sent_en":"She has a profound understanding of this research, also carried out a thorough investigation, and built a deep friendship with her teacher; the impact of this work is far-reaching.","ex":"深入 shēnrù — to go deeply into; deep, thorough · 做了深入的调查。 / carried out a thorough investigation. (入 is 4th-tone rù. 深入 means to go in deeply, often with 研究, 调查, or 了解. 深刻 describes how deep an understanding or impression is, not the action of investigating. 深远 is far-reaching; 生产 means to produce.)"},{"t":"mc","q":"深远","o":["mysterious","to rise, to go up","myth, mythology","far-reaching"],"a":3,"say":"深远","py":"shēnyuǎn","sent":"她对这项研究有深刻的认识，也做了深入的调查，和老师建立了深厚的友谊，这项工作的影响很深远。","sent_en":"She has a profound understanding of this research, also carried out a thorough investigation, and built a deep friendship with her teacher; the impact of this work is far-reaching.","ex":"深远 shēnyuǎn — far-reaching · 这项工作的影响很深远。 / the impact of this work is far-reaching. (远 is 3rd-tone yuǎn. 深远 usually describes 影响, 意义, or 意义深远的变化 — effects that reach far into the future. It is not the same as 深刻 (a deep impression) or 深厚 (a deep friendship). 神秘 means mysterious; 神话 means a myth.)"},{"t":"mc","q":"神话","o":["poet","myth, mythology","mysterious","poetry"],"a":1,"say":"神话","py":"shénhuà","sent":"这里流传着一个神秘的神话：古代诗人常在湖边写诗。","sent_en":"A mysterious myth is passed down here: ancient poets often wrote poetry by the lake.","ex":"神话 shénhuà — myth, mythology · 一个神秘的神话。 / a mysterious myth. (神 is 2nd-tone shén; 话 is 4th-tone huà. 神话 is a traditional story about gods or wonders. 神秘 shénmì means mysterious — an adjective, not the story itself. 诗 means a poem; 诗人 means a poet. Both 神 words start with 2nd-tone shén, but the second characters are different: 话 huà vs 秘 mì.)"},{"t":"mc","q":"神秘","o":["vivid, lively","to heat up","mysterious","practical, functional"],"a":2,"say":"神秘","py":"shénmì","sent":"这里流传着一个神秘的神话：古代诗人常在湖边写诗。","sent_en":"A mysterious myth is passed down here: ancient poets often wrote poetry by the lake.","ex":"神秘 shénmì — mysterious · 一个神秘的神话。 / a mysterious myth. (秘 is 4th-tone mì. 神秘 describes something hard to understand or full of secrets. 神话 is the myth itself, the story. 生动 means vivid; 升温 means to heat up; 实用 means practical.)"},{"t":"mc","q":"升","o":["to rise, to go up","to win, to defeat","to save (money)","wet, damp"],"a":0,"say":"升","py":"shēng","sent":"早晨太阳升起来的时候，湖边的石头是湿的。","sent_en":"When the sun rose in the morning, the stones by the lake were wet.","ex":"升 shēng — to rise, to go up · 太阳升起来的时候。 / when the sun rose. (升 is 1st-tone shēng. 升起来 is a common way to say the sun comes up. Do not mix it with 胜 shèng (4th tone) — to win — or 省 shěng (3rd tone) — to save money, or a province. 湿 shī means wet, and describes the stones in the same sentence. 升级 means to upgrade; 升温 means to heat up — both start with this 升.)"},{"t":"mc","q":"生产","o":["to survive","to grow","to intern, to practice","to produce, to manufacture"],"a":3,"say":"生产","py":"shēngchǎn","sent":"这间实验室很实用，旁边的工厂还生产可以食用的油。","sent_en":"This laboratory is very practical, and the factory next to it also produces oil that can be eaten.","ex":"生产 shēngchǎn — to produce, to manufacture · 工厂还生产可以食用的油。 / the factory also produces oil that can be eaten. (产 is 3rd-tone chǎn. 生产 is what a factory does: it makes goods. 生存 shēngcún means to survive — close in sound, different second character (存). 生长 means to grow, used for living things. 实习 means to intern.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"to survive","o":["生产","生存","生动","生长"],"a":1,"say":"生存","py":"shēngcún","sent":"这个时代，人们要有实力才能更好地生存。","sent_en":"In this era, people need real capability in order to survive better.","ex":"生存 shēngcún — to survive · 才能更好地生存。 / in order to survive better. (存 is 2nd-tone cún. 生存 is to stay alive or to make a living under pressure. 生产 means to produce; 生动 means vivid; 生长 means to grow. All start with 生, but only 生存 means to survive.)"},{"t":"mc","q":"vivid, lively","o":["生存","升级","生动","升温"],"a":2,"say":"生动","py":"shēngdòng","sent":"中国的生肖故事很生动。","sent_en":"China's Chinese-zodiac stories are very vivid.","ex":"生动 shēngdòng — vivid, lively · 生肖故事很生动。 / the zodiac stories are very vivid. (动 is 4th-tone dòng. 生动 describes language, a story, or a description that feels alive. 生存 means to survive; 升级 means to upgrade; 升温 means to heat up.)"},{"t":"mc","q":"to upgrade","o":["升级","升温","升","生长"],"a":0,"say":"升级","py":"shēngjí","sent":"老师实施了设备升级，让温度升温，还测量了湖水的深度。","sent_en":"The teacher implemented an equipment upgrade, had the temperature raised, and also measured the depth of the lake water.","ex":"升级 shēngjí — to upgrade · 实施了设备升级。 / implemented an equipment upgrade. (级 is 2nd-tone jí. 升级 is to raise something to a higher level: software, equipment, or a grade. 升温 is to heat up, used later in the same sentence for temperature. 升 alone means to rise, as in 太阳升起来. 生长 means to grow.)"},{"t":"mc","q":"to heat up, (of temperature) to rise","o":["升级","升温","生产","深入"],"a":1,"say":"升温","py":"shēngwēn","sent":"老师实施了设备升级，让温度升温，还测量了湖水的深度。","sent_en":"The teacher implemented an equipment upgrade, had the temperature raised, and also measured the depth of the lake water.","ex":"升温 shēngwēn — to heat up; (of temperature or interest) to rise · 让温度升温。 / had the temperature raised. (温 is 1st-tone wēn. 升温 is about temperature, or figuratively about a topic heating up. 升级 is to upgrade equipment or a level, not the temperature. 生产 means to produce; 深入 means to go deeply into.)"},{"t":"mc","q":"living things, organism","o":["生肖","神话","生物","石头"],"a":2,"say":"生物","py":"shēngwù","sent":"她每天在实验室做实验，研究生物的生长。","sent_en":"Every day she does experiments in the laboratory, studying the growth of living things.","ex":"生物 shēngwù — living things, organism · 研究生物的生长。 / studying the growth of living things. (物 is 4th-tone wù. 生物 is plants, animals, and other living organisms. 生肖 is the Chinese zodiac (rat, ox, tiger…). 神话 means a myth; 石头 means a stone, which is not a living thing.)"},{"t":"mc","q":"Chinese zodiac","o":["生物","生长","诗人","生肖"],"a":3,"say":"生肖","py":"shēngxiào","sent":"中国的生肖故事很生动。","sent_en":"China's Chinese-zodiac stories are very vivid.","ex":"生肖 shēngxiào — Chinese zodiac · 生肖故事很生动。 / the zodiac stories are very vivid. (肖 is 4th-tone xiào. The 十二生肖 are the twelve animal signs, one for each year. 生物 means living things in general, not the zodiac signs. 生长 means to grow; 诗人 means a poet.)"},{"t":"mc","q":"to grow","o":["生存","生长","升","生产"],"a":1,"say":"生长","py":"shēngzhǎng","sent":"她每天在实验室做实验，研究生物的生长。","sent_en":"Every day she does experiments in the laboratory, studying the growth of living things.","ex":"生长 shēngzhǎng — to grow · 研究生物的生长。 / studying the growth of living things. (长 is 3rd-tone zhǎng here, not 2nd-tone cháng. 生长 is how living things get bigger or develop. 生存 is to survive; 升 is to rise, like the sun; 生产 is to manufacture.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"她想____一些钱去旅行，并时刻提醒自己要认真学习。","o":["省","胜","升","湿"],"a":0,"say":"省","py":"shěng","sent":"她想省一些钱去旅行，并时刻提醒自己要认真学习。","sent_en":"She wants to save some money to travel, and she constantly reminds herself to study seriously.","ex":"省 shěng — to save (money, time, or effort) · 想省一些钱去旅行。 / wants to save some money to travel. (省 is 3rd-tone shěng. Here it is the verb 'to save', as in 省钱 or 省时间. 省份 is a province; 省会 is a provincial capital — same 省, different use. 胜 shèng (4th tone) means to win; 升 shēng (1st tone) means to rise; 湿 shī means wet. Listen for the 3rd tone.)"},{"t":"mc","q":"Alexa在这个____的省会实习。","o":["身份","省份","省会","时期"],"a":1,"say":"省份","py":"shěngfèn","sent":"Alexa在这个省份的省会实习。","sent_en":"Alexa is interning in the provincial capital of this province.","ex":"省份 shěngfèn — province · 在这个省份的省会实习。 / interning in the provincial capital of this province. (省 is 3rd-tone shěng; 份 is 4th-tone fèn. 省份 is the province as a place. 省会 is the capital city of that province — already used after the blank, so this blank is 省份. 身份 shēnfèn looks similar and also ends in 份, but it means identity, and the first syllable is shēn, not shěng. 时期 means a period of time.)"},{"t":"mc","q":"Alexa在这个省份的____实习。","o":["省份","神话","省会","实验室"],"a":2,"say":"省会","py":"shěnghuì","sent":"Alexa在这个省份的省会实习。","sent_en":"Alexa is interning in the provincial capital of this province.","ex":"省会 shěnghuì — provincial capital · 这个省份的省会。 / the provincial capital of this province. (会 is 4th-tone huì. 省会 is the main city of a 省份, for example 杭州 is the 省会 of 浙江. The sentence already has 省份, so the blank is 省会. 神话 means a myth; 实验室 means a laboratory.)"},{"t":"mc","q":"比赛中他们终于____了，全场为胜利欢呼。","o":["省","升","湿","胜"],"a":3,"say":"胜","py":"shèng","sent":"比赛中他们终于胜了，全场为胜利欢呼。","sent_en":"They finally won in the competition, and the whole venue cheered for the victory.","ex":"胜 shèng — to win, to defeat · 他们终于胜了。 / they finally won. (胜 is 4th-tone shèng. 胜了 means they won. 胜利 is the two-character noun/verb 'victory', used later in 为胜利欢呼. After 终于 you need the verb 胜. 省 shěng (3rd) is to save; 升 shēng (1st) is to rise; 湿 shī is wet. Same series of look-alike sounds, different tones.)"},{"t":"mc","q":"比赛中他们终于胜了，全场为____欢呼。","o":["胜利","失业","实力","生存"],"a":0,"say":"胜利","py":"shènglì","sent":"比赛中他们终于胜了，全场为胜利欢呼。","sent_en":"They finally won in the competition, and the whole venue cheered for the victory.","ex":"胜利 shènglì — victory, triumph; to win · 全场为胜利欢呼。 / the whole venue cheered for the victory. (利 is 4th-tone lì. 为胜利欢呼 is to cheer for the victory. 胜 is already used in 胜了; this blank needs the two-character word 胜利. 失业 means to lose one's job; 实力 means strength or capability; 生存 means to survive.)"},{"t":"mc","q":"这里流传着一个神秘的神话：古代诗人常在湖边写____。","o":["湿","诗","石","失"],"a":1,"say":"诗","py":"shī","sent":"这里流传着一个神秘的神话：古代诗人常在湖边写诗。","sent_en":"A mysterious myth is passed down here: ancient poets often wrote poetry by the lake.","ex":"诗 shī — poetry, poem · 常在湖边写诗。 / often wrote poetry by the lake. (诗 is 1st-tone shī. You also met 诗 in textbook Lesson 5, 济南的泉水. 写诗 means to write a poem. 诗人 is the person, already used before the blank. 湿 is also 1st-tone shī, but it means wet — same sound, different character. 石 is stone (as in 石头); 失 means to lose, as in 失眠, 失恋, 失业, 失误.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"早晨太阳升起来的时候，湖边的石头是____的。","o":["诗","湿","失","师"],"a":1,"say":"湿","py":"shī","sent":"早晨太阳升起来的时候，湖边的石头是湿的。","sent_en":"When the sun rose in the morning, the stones by the lake were wet.","ex":"湿 shī — wet, damp · 湖边的石头是湿的。 / the stones by the lake were wet. (湿 is 1st-tone shī, the same pinyin as 诗. After 是…的, you need an adjective: 湿的 = wet. 诗 means a poem — you cannot say 石头是诗的 here. 失 means to lose; 师 means teacher, as in 老师. Shape and sound are close, meanings are not.)"},{"t":"mc","q":"在那个困难的时期，她时常因为时差而失眠，也曾____，工作上有过一次失误，但她没有失业。","o":["失眠","失业","失恋","失误"],"a":2,"say":"失恋","py":"shīliàn","sent":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","sent_en":"In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job.","ex":"失恋 shīliàn — to go through a breakup, to lose in love · 也曾失恋。 / she had also gone through a breakup. (恋 is 4th-tone liàn. 失恋 is about a love relationship ending. The four 失- words in this sentence are easy to mix: 失眠 is insomnia (already used); 失误 is a mistake at work (used later); 失业 is to lose one's job (used at the end). This blank, after 也曾, is 失恋.)"},{"t":"mc","q":"在那个困难的时期，她时常因为时差而____，也曾失恋，工作上有过一次失误，但她没有失业。","o":["失恋","失眠","失业","失误"],"a":1,"say":"失眠","py":"shīmián","sent":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","sent_en":"In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job.","ex":"失眠 shīmián — to suffer from insomnia · 因为时差而失眠。 / had insomnia because of jet lag. (眠 is 2nd-tone mián, from 睡眠 'sleep'. 时差 (jet lag / time difference) often causes 失眠. 失恋 is a breakup; 失业 is losing a job; 失误 is a mistake. After 因为时差而, only 失眠 fits.)"},{"t":"mc","q":"这里流传着一个神秘的神话：古代____常在湖边写诗。","o":["诗","湿","诗人","神话"],"a":2,"say":"诗人","py":"shīrén","sent":"这里流传着一个神秘的神话：古代诗人常在湖边写诗。","sent_en":"A mysterious myth is passed down here: ancient poets often wrote poetry by the lake.","ex":"诗人 shīrén — poet · 古代诗人常在湖边写诗。 / ancient poets often wrote poetry by the lake. (人 is 2nd-tone rén. 诗人 is the person who writes 诗. The blank is the subject who 写诗, so you need 诗人, not 诗. 湿 means wet; 神话 is the myth told at the start of the sentence.)"},{"t":"mc","q":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次____，但她没有失业。","o":["失业","失恋","失眠","失误"],"a":3,"say":"失误","py":"shīwù","sent":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","sent_en":"In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job.","ex":"失误 shīwù — to make a mistake; a mistake, an error · 工作上有过一次失误。 / she made a mistake at work once. (误 is 4th-tone wù. 一次失误 is one error, often in work or sport. After 一次 you need a countable event: 失误, not 失业 (losing a job), 失恋 (a breakup), or 失眠 (insomnia). Those three appear elsewhere in the same sentence.)"},{"t":"mc","q":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有____。","o":["失业","失误","失恋","失眠"],"a":0,"say":"失业","py":"shīyè","sent":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","sent_en":"In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job.","ex":"失业 shīyè — to lose one's job, to be unemployed · 但她没有失业。 / but she did not lose her job. (业 is 4th-tone yè, as in 职业 / 事业. 没有失业 means she still had work. 失误 is already used in 一次失误; repeating it here would not make sense after 没有. 失恋 and 失眠 are the breakup and the insomnia earlier in the sentence.)"},{"t":"mc","q":"在那个困难的时期，她时常因为____而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","o":["时常","时代","时差","时期"],"a":2,"say":"时差","py":"shíchā","sent":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","sent_en":"In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job.","ex":"时差 shíchā — time difference, jet lag · 因为时差而失眠。 / had insomnia because of jet lag. (差 is 1st-tone chā here. 时差 is the time gap between places, and the tired feeling after a long flight. 时常 shícháng means often — already used before 因为. 时代 means an era; 时期 means a period, already used in 困难的时期. After 因为…而失眠, the cause is 时差.)"}]},{"title":"五、默写 Dictation in context","hint":"type the Chinese word · 🔊","items":[{"t":"text","q":"shícháng — often","a":["时常"],"say":"时常","py":null,"sent":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","sent_en":"In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job.","ex":"时常 shícháng — often · 她时常因为时差而失眠。 / she often had insomnia because of jet lag. (时 is 2nd-tone shí; 常 is 2nd-tone cháng. Write 时常, not 时差, 时代, or 时期. 时常 is an adverb meaning often / frequently. 时差 is jet lag; 时刻 can mean constantly, but it is a different word, used later in the passage.)"},{"t":"text","q":"shídài — era, times","a":["时代"],"say":"时代","py":null,"sent":"这个时代，人们要有实力才能更好地生存。","sent_en":"In this era, people need real capability in order to survive better.","ex":"时代 shídài — era, times · 这个时代。 / In this era. (代 is 4th-tone dài. Write 时代, two characters. 时期 also means a period, but 时代 is a larger historical or social age, like 'this era'. 时常 means often; 时刻 means a moment, or constantly.)"},{"t":"text","q":"shíjiàn — to practice, to put into practice","a":["实践"],"say":"实践","py":null,"sent":"她希望通过实践实现自己的目标，并实行一项新计划。","sent_en":"She hopes to achieve her goal through practice, and to carry out a new plan.","ex":"实践 shíjiàn — to practice, to put into practice · 通过实践实现自己的目标。 / achieve her goal through practice. (践 is 4th-tone jiàn. Write 实践, not 实现, 实行, 实验, or 实习. 实践 is putting knowledge to use in real life. 实现 (next in the sentence) is to achieve a goal; 实行 is to carry out a plan; 实验 is a scientific experiment; 实习 is an internship.)"},{"t":"text","q":"shíkè — moment; constantly","a":["时刻"],"say":"时刻","py":null,"sent":"她想省一些钱去旅行，并时刻提醒自己要认真学习。","sent_en":"She wants to save some money to travel, and she constantly reminds herself to study seriously.","ex":"时刻 shíkè — moment; constantly · 并时刻提醒自己要认真学习。 / and she constantly reminds herself to study seriously. (刻 is 4th-tone kè. You also met 时刻 in textbook Lesson 3, 人生有选择. Here it is an adverb: all the time / at every moment. Write 时刻, not 时常 (often), 时代 (era), or 时期 (period).)"},{"t":"text","q":"shílì — strength, capability","a":["实力"],"say":"实力","py":null,"sent":"这个时代，人们要有实力才能更好地生存。","sent_en":"In this era, people need real capability in order to survive better.","ex":"实力 shílì — strength, capability · 人们要有实力才能更好地生存。 / people need real capability in order to survive better. (力 is 4th-tone lì. Write 实力, not 胜利 or 实习. 实力 is real ability or strength, in study, work, or competition. 胜利 means victory; 实习 means to intern.)"},{"t":"text","q":"shíqī — period, phase","a":["时期"],"say":"时期","py":null,"sent":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。","sent_en":"In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job.","ex":"时期 shíqī — period, phase · 在那个困难的时期。 / In that difficult period. (期 is 1st-tone qī. Write 时期, not 时代 or 时刻. 时期 is a stretch of time, often with an adjective: 困难的时期, 青春时期. 时代 is a wider era; 时刻 is a moment, or 'constantly'.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"实施","o":["shǐshī","shíshī","shìshí","shíshí"],"a":1,"say":"实施","py":"shíshī","sent":"老师实施了设备升级，让温度升温，还测量了湖水的深度。","sent_en":"The teacher implemented an equipment upgrade, had the temperature raised, and also measured the depth of the lake water.","ex":"实施 shíshī — to implement · 老师实施了设备升级。 / The teacher implemented an equipment upgrade. (实 is 2nd-tone shí; 施 is 1st-tone shī. 2nd + 1st, not 3rd-tone shǐ, not 4th-tone shì, and not two 2nd tones. 实施 is to put a plan, policy, or measure into effect. 实行 is close in meaning (to carry out), but it is shíxíng, with 行 as the second character.)"},{"t":"mc","q":"石头","o":["shǐtou","shìtóu","shítǒu","shítou"],"a":3,"say":"石头","py":"shítou","sent":"早晨太阳升起来的时候，湖边的石头是湿的。","sent_en":"When the sun rose in the morning, the stones by the lake were wet.","ex":"石头 shítou — stone · 湖边的石头是湿的。 / the stones by the lake were wet. (石 is 2nd-tone shí; 头 is neutral-tone tou, not 2nd-tone tóu or 3rd-tone tǒu. This is a common '石头' pattern: the second syllable is light. Not 3rd-tone shǐ or 4th-tone shì on 石.)"},{"t":"mc","q":"实习","o":["shíxí","shǐxí","shíxì","shìxí"],"a":0,"say":"实习","py":"shíxí","sent":"Alexa在这个省份的省会实习。","sent_en":"Alexa is interning in the provincial capital of this province.","ex":"实习 shíxí — to intern, to practice · Alexa在这个省份的省会实习。 / Alexa is interning in the provincial capital of this province. (实 is 2nd-tone shí; 习 is 2nd-tone xí. Both 2nd tone. Not 3rd-tone shǐ or 4th-tone shì on 实, and not 4th-tone xì on 习. 实习 is work practice during or after study. 实验 shíyàn is a scientific experiment; 实践 shíjiàn is putting ideas into practice; 实现 shíxiàn is to achieve a goal.)"},{"t":"mc","q":"实现","o":["shǐxiàn","shíxián","shíxiàn","shìxiàn"],"a":2,"say":"实现","py":"shíxiàn","sent":"她希望通过实践实现自己的目标，并实行一项新计划。","sent_en":"She hopes to achieve her goal through practice, and to carry out a new plan.","ex":"实现 shíxiàn — to realize, to achieve · 通过实践实现自己的目标。 / achieve her goal through practice. (实 is 2nd-tone shí; 现 is 4th-tone xiàn. 2nd + 4th. Not 3rd-tone shǐ or 4th-tone shì on 实, and not 2nd-tone xián on 现. 实现 a 目标 or 梦想 is to make it come true. 实践 (shíjiàn) is the practice you go through; 实行 (shíxíng) is to carry out a plan — both appear in the same sentence.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"Alexa在这个省份的省会实习。她每天在实验室做实验，研究生物的生长。这间实验室很实用，旁边的工厂还生产可以食用的油。她希望通过实践实现自己的目标，并实行一项新计划。老师实施了设备升级，让温度升温，还测量了湖水的深度。早晨太阳升起来的时候，湖边的石头是湿的。她对这项研究有深刻的认识，也做了深入的调查，和老师建立了深厚的友谊，这项工作的影响很深远。这里流传着一个神秘的神话：古代诗人常在湖边写诗。这个时代，人们要有实力才能更好地生存。在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。她的身份是实习生。中国的生肖故事很生动。比赛中他们终于胜了，全场为胜利欢呼。她想省一些钱去旅行，并时刻提醒自己要认真学习。","items":[{"t":"mc","q":"Alexa在哪里实习？她每天做什么？实验室怎样？她希望怎样？","o":["Alexa在这个实验室的省份实习。她每天在省会写诗，研究神话的生长。这间实验室不实用，旁边的工厂不生产油。她不希望实现自己的目标。","Alexa在这个省份的省会实习。她每天在实验室做实验，研究生物的生长。这间实验室很实用，旁边的工厂还生产可以食用的油。她希望通过实践实现自己的目标，并实行一项新计划。","Alexa在这个时代的省会失业。她每天在石头边失眠，研究生肖的升级。这间实验室很神秘，旁边的工厂只生产诗。她希望通过时差实现自己的目标。"],"a":1,"ex":"Alexa在这个省份的省会实习。她每天在实验室做实验，研究生物的生长。这间实验室很实用，旁边的工厂还生产可以食用的油。她希望通过实践实现自己的目标，并实行一项新计划。 / Alexa is interning in the provincial capital of this province. Every day she does experiments in the laboratory, studying the growth of living things. This laboratory is very practical, and the factory next to it also produces oil that can be eaten. She hopes to achieve her goal through practice, and to carry out a new plan. (省份 + 省会 + 实习; 实验室 / 实验 / 生物的生长; 实用; 生产 + 食用的油; 实践 → 实现目标, and 实行 a new plan.)"},{"t":"mc","q":"老师实施了什么？早晨湖边的石头怎样？她对研究的认识、调查、友谊和影响如何？","o":["老师实施了设备降温，没有测量湖水的深度。早晨太阳升起来的时候，湖边的石头是干的。她对这项研究只有浅的认识，没有做调查，也没有和老师建立友谊，这项工作没有影响。","老师没有实施升级。湖边没有石头。她对这项研究没有认识，也没有友谊，影响不深远。","老师实施了设备升级，让温度升温，还测量了湖水的深度。早晨太阳升起来的时候，湖边的石头是湿的。她对这项研究有深刻的认识，也做了深入的调查，和老师建立了深厚的友谊，这项工作的影响很深远。"],"a":2,"ex":"老师实施了设备升级，让温度升温，还测量了湖水的深度。早晨太阳升起来的时候，湖边的石头是湿的。她对这项研究有深刻的认识，也做了深入的调查，和老师建立了深厚的友谊，这项工作的影响很深远。 / The teacher implemented an equipment upgrade, had the temperature raised, and also measured the depth of the lake water. When the sun rose in the morning, the stones by the lake were wet. She has a profound understanding of this research, also carried out a thorough investigation, and built a deep friendship with her teacher; the impact of this work is far-reaching. (实施 + 升级 + 升温 + 深度; 升起来 + 石头是湿的; then the four 'deep' words: 深刻的认识, 深入的调查, 深厚的友谊, 影响很深远.)"},{"t":"mc","q":"这里流传着什么？这个时代，人们要有什么才能更好地生存？","o":["这里流传着一个神秘的神话：古代诗人常在湖边写诗。这个时代，人们要有实力才能更好地生存。","这里流传着一个实用的实验：古代商人常在湖边写省份。这个时代，人们要有时差才能更好地失业。","这里没有神话，也没有诗人。这个时代，人们不需要实力，也能很容易地生存。"],"a":0,"ex":"这里流传着一个神秘的神话：古代诗人常在湖边写诗。这个时代，人们要有实力才能更好地生存。 / A mysterious myth is passed down here: ancient poets often wrote poetry by the lake. In this era, people need real capability in order to survive better. (神秘的神话; 诗人写诗 — 诗 is also a Lesson 5 review word; 这个时代 + 实力 + 生存.)"},{"t":"mc","q":"在那个困难的时期，她怎样？她的身份是什么？","o":["在那个困难的时期，她从不失眠，也没有失恋，工作上没有失误，但是失业了。她的身份是诗人。","在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。她的身份是实习生。","在那个胜利的时期，她时常因为神话而升级，也曾生产，工作上有过一次生长，但她没有实习。她的身份是老师。"],"a":1,"ex":"在那个困难的时期，她时常因为时差而失眠，也曾失恋，工作上有过一次失误，但她没有失业。她的身份是实习生。 / In that difficult period, she often had insomnia because of jet lag, and she had also gone through a breakup; she made a mistake at work once, but she did not lose her job. Her status / identity is that of an intern. (时期; 时常 + 时差 + 失眠; 失恋; 一次失误; 没有失业; 身份是实习生.)"},{"t":"mc","q":"生肖故事怎样？比赛结果如何？她想做什么，并怎样提醒自己？","o":["中国的生肖故事很神秘。比赛中他们终于输了，全场为失败欢呼。她想花一些钱去旅行，并从不提醒自己。","中国没有生肖故事。比赛还没有开始。她不想旅行，也不想学习。","中国的生肖故事很生动。比赛中他们终于胜了，全场为胜利欢呼。她想省一些钱去旅行，并时刻提醒自己要认真学习。"],"a":2,"ex":"中国的生肖故事很生动。比赛中他们终于胜了，全场为胜利欢呼。她想省一些钱去旅行，并时刻提醒自己要认真学习。 / China's Chinese-zodiac stories are very vivid. They finally won in the competition, and the whole venue cheered for the victory. She wants to save some money to travel, and she constantly reminds herself to study seriously. (生肖 + 生动; 胜了 / 胜利; 省一些钱; 时刻提醒 — 时刻 is also a Lesson 3 review word.)"}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
