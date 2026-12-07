@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 8 Dec 2026 (HSK 5 · Day 26 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">8 Dec 2026 · Day 26 of a new cycle · New HSK 5 chunk 26 (使得–双方) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"使得","o":["to cause, to make","like, as if","accident","from beginning to end; always"],"a":0,"say":"使得","py":"shǐde","sent":"这个事件使得双方都很紧张。","sent_en":"This incident made both sides very nervous.","ex":"使得 shǐde — to cause, to make · 这个事件使得双方都很紧张。 / This incident made both sides very nervous. (使 is 3rd-tone shǐ; 得 is neutral-tone de. 使得 means to cause or to make something happen. 似的 is shìde, with 4th-tone shì, and means like / as if, usually after 像. 事故 means accident.)"},{"t":"mc","q":"始终","o":["to cause, to make","from beginning to end; always","appropriate, suitable","first time"],"a":1,"say":"始终","py":"shǐzhōng","sent":"Alexa始终认真练习书法。","sent_en":"Alexa always practised calligraphy seriously, from beginning to end.","ex":"始终 shǐzhōng — from beginning to end; always · Alexa始终认真练习书法。 / Alexa always practised calligraphy seriously, from beginning to end. (始 is 3rd-tone shǐ; 终 is 1st-tone zhōng. 始终 means all along, the whole time. 首次 means the first time.)"},{"t":"mc","q":"式","o":["exam paper","citizen","suffix meaning style, type","fact"],"a":2,"say":"式","py":"shì","sent":"她可以试用新的中式毛笔，这种写法也适用于比赛。","sent_en":"She can try out the new Chinese-style brush, and this way of writing is also suitable for the competition.","ex":"式 shì — suffix meaning style, type · 新的中式毛笔 / the new Chinese-style brush. (式 is 4th-tone shì. Here it is a suffix: 中式 = Chinese-style. It is not 试, which is in 试用 and 试验.)"},{"t":"mc","q":"适当","o":["like, as if","accident","in advance","appropriate, suitable"],"a":3,"say":"适当","py":"shìdàng","sent":"老师说，适当的练习会使她的书法更加熟练。","sent_en":"The teacher said that appropriate practice would make her calligraphy more skilled.","ex":"适当 shìdàng — appropriate, suitable · 适当的练习 / appropriate practice. (适 is 4th-tone shì; 当 is 4th-tone dàng. 适当 describes an amount or manner that is just right. 适用 shìyòng also means applicable / suitable, but it is about whether a rule or method applies. 事先 means in advance.)"},{"t":"mc","q":"似的","o":["like, as if","to cause, to make","incident, event","surgery"],"a":0,"say":"似的","py":"shìde","sent":"她写的字像书法家写的似的。","sent_en":"The characters she wrote were like those written by a calligrapher.","ex":"似的 shìde — like, as if · 她写的字像书法家写的似的。 / The characters she wrote were like those written by a calligrapher. (似 is 4th-tone shì; 的 is neutral-tone de. The pattern is 像…似的 = like / as if. 使得 shǐde is 3rd tone on 使 and means to cause, to make.)"},{"t":"mc","q":"事故","o":["incident, event","accident","exam paper","fact"],"a":1,"say":"事故","py":"shìgù","sent":"新闻说，昨天路上发生了一起交通事故。","sent_en":"The news said that a traffic accident happened on the road yesterday.","ex":"事故 shìgù — accident · 昨天路上发生了一起交通事故。 / a traffic accident happened on the road yesterday. (事 is 4th-tone shì; 故 is 4th-tone gù. 事故 is an accident, often 交通事故. 事件 is a broader incident or event, not necessarily an accident.)"},{"t":"mc","q":"事件","o":["citizen","thing, object","incident, event","career, undertaking"],"a":2,"say":"事件","py":"shìjiàn","sent":"这个事件使得双方都很紧张。","sent_en":"This incident made both sides very nervous.","ex":"事件 shìjiàn — incident, event · 这个事件使得双方都很紧张。 / This incident made both sides very nervous. (件 is 4th-tone jiàn. 事件 is an incident or event. 事故 is specifically an accident. 事物 means a thing or object.)"},{"t":"mc","q":"试卷","o":["bookshelf","procedure, formality","data","exam paper"],"a":3,"say":"试卷","py":"shìjuàn","sent":"她事先准备好了试卷，这是她首次参加书法比赛。","sent_en":"She prepared the exam paper in advance; this was the first time she took part in a calligraphy competition.","ex":"试卷 shìjuàn — exam paper · 她事先准备好了试卷。 / She prepared the exam paper in advance. (试 is 4th-tone shì; 卷 is 4th-tone juàn. 试卷 is the paper you write an exam on. 试验 means to test or experiment.)"},{"t":"mc","q":"市民","o":["citizen","acquaintance","both sides, both parties","trees"],"a":0,"say":"市民","py":"shìmín","sent":"市民们正在收看新闻。","sent_en":"The citizens were watching the news.","ex":"市民 shìmín — citizen · 市民们正在收看新闻。 / The citizens were watching the news. (市 is 4th-tone shì; 民 is 2nd-tone mín. 市民 is a person who lives in a city, a citizen. 熟人 means an acquaintance.)"},{"t":"mc","q":"事实","o":["thing, object","fact","career, undertaking, cause","to regard as"],"a":1,"say":"事实","py":"shìshí","sent":"事实上，双方事先已经办好了手续。","sent_en":"In fact, both sides had already completed the formalities in advance.","ex":"事实 shìshí — fact · 事实上，双方事先已经办好了手续。 / In fact, both sides had already completed the formalities in advance. (事 is 4th-tone shì; 实 is 2nd-tone shí. 事实上 = in fact. 事物 shìwù means a thing or object; 事业 shìyè means a career or cause. All three start with 事.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"to regard as","o":["事实","视为","事物","事先"],"a":1,"say":"视为","py":"shìwéi","sent":"她把这次练习视为自己事业的一部分。","sent_en":"She regarded this practice as part of her career.","ex":"视为 shìwéi — to regard as · 她把这次练习视为自己事业的一部分。 / She regarded this practice as part of her career. (视 is 4th-tone shì; 为 is 2nd-tone wéi. Pattern: 把 A 视为 B = regard A as B. 事实 is a fact; 事物 is a thing.)"},{"t":"mc","q":"thing, object","o":["事实","事业","事物","事件"],"a":2,"say":"事物","py":"shìwù","sent":"她对周围的事物都很好奇，也喜欢在书房里做小试验。","sent_en":"She was curious about the things around her, and she also liked doing small experiments in the study.","ex":"事物 shìwù — thing, object · 她对周围的事物都很好奇。 / She was curious about the things around her. (物 is 4th-tone wù. 事物 is a thing or object in general. 事实 is a fact; 事业 is a career; 事件 is an incident.)"},{"t":"mc","q":"in advance","o":["事先","试验","首次","适当"],"a":0,"say":"事先","py":"shìxiān","sent":"她事先准备好了试卷，这是她首次参加书法比赛。","sent_en":"She prepared the exam paper in advance; this was the first time she took part in a calligraphy competition.","ex":"事先 shìxiān — in advance · 她事先准备好了试卷。 / She prepared the exam paper in advance. (先 is 1st-tone xiān. 事先 means beforehand. 首次 means the first time, not in advance.)"},{"t":"mc","q":"to test, to experiment","o":["试用","适用","试卷","试验"],"a":3,"say":"试验","py":"shìyàn","sent":"她对周围的事物都很好奇，也喜欢在书房里做小试验。","sent_en":"She was curious about the things around her, and she also liked doing small experiments in the study.","ex":"试验 shìyàn — to test, to experiment · 也喜欢在书房里做小试验。 / she also liked doing small experiments in the study. (验 is 4th-tone yàn. 试验 is to experiment or to test. 试用 shìyòng is to try something out; 适用 shìyòng is applicable; 试卷 is an exam paper.)"},{"t":"mc","q":"career, undertaking, cause","o":["事业","事实","事物","事件"],"a":0,"say":"事业","py":"shìyè","sent":"她把这次练习视为自己事业的一部分。","sent_en":"She regarded this practice as part of her career.","ex":"事业 shìyè — career, undertaking, cause · 视为自己事业的一部分。 / regarded as part of her career. (业 is 4th-tone yè. 事业 is one's career or a cause one works for. 事实 is a fact; 事物 is a thing; 事件 is an incident.)"},{"t":"mc","q":"to try out, to be on probation","o":["适用","试用","食用","试验"],"a":1,"say":"试用","py":"shìyòng","sent":"她可以试用新的中式毛笔，这种写法也适用于比赛。","sent_en":"She can try out the new Chinese-style brush, and this way of writing is also suitable for the competition.","ex":"试用 shìyòng — to try out, to be on probation · 她可以试用新的中式毛笔。 / She can try out the new Chinese-style brush. (试 is 4th-tone shì; 用 is 4th-tone yòng. 试用 is to try something before deciding. 适用 has the same pinyin shìyòng, but it means applicable / suitable, and it starts with 适, not 试. 食用 shíyòng means to eat / to be edible — light review, 2nd-tone shí.)"},{"t":"mc","q":"applicable, suitable","o":["试用","适当","适用","始终"],"a":2,"say":"适用","py":"shìyòng","sent":"她可以试用新的中式毛笔，这种写法也适用于比赛。","sent_en":"She can try out the new Chinese-style brush, and this way of writing is also suitable for the competition.","ex":"适用 shìyòng — applicable, suitable · 这种写法也适用于比赛。 / this way of writing is also suitable for the competition. (适 is 4th-tone shì; 用 is 4th-tone yòng. Same sound as 试用, different character and meaning. 适用 = applicable. 试用 = to try out. 适当 also means appropriate, but it often describes degree: 适当的练习.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"她收集了很多书法资料，____很大。","o":["收获","收集","收看","守"],"a":0,"say":"收获","py":"shōuhuò","sent":"她收集了很多书法资料，收获很大。","sent_en":"She collected a lot of calligraphy material and gained a great deal.","ex":"收获 shōuhuò — to reap; harvest · 收获很大。 / gained a great deal. (收 is 1st-tone shōu; 获 is 4th-tone huò. 收获 is what you gain, a harvest or the benefit of effort. 收集 means to collect; 收看 means to watch a programme.)"},{"t":"mc","q":"她____了很多书法资料，收获很大。","o":["收获","收集","收看","首次"],"a":1,"say":"收集","py":"shōují","sent":"她收集了很多书法资料，收获很大。","sent_en":"She collected a lot of calligraphy material and gained a great deal.","ex":"收集 shōují — to collect · 她收集了很多书法资料。 / She collected a lot of calligraphy material. (集 is 2nd-tone jí. 收集 is to gather things together. 收获 is the harvest or gain that comes afterwards.)"},{"t":"mc","q":"市民们正在____新闻。","o":["收集","收获","收看","输入"],"a":2,"say":"收看","py":"shōukàn","sent":"市民们正在收看新闻。","sent_en":"The citizens were watching the news.","ex":"收看 shōukàn — to watch (TV, a programme) · 市民们正在收看新闻。 / The citizens were watching the news. (看 is 4th-tone kàn. 收看 is to watch a broadcast. 收集 is to collect; 收获 is harvest / gain.)"},{"t":"mc","q":"门口有人____着。","o":["数","守","摔","束"],"a":1,"say":"守","py":"shǒu","sent":"门口有人守着。","sent_en":"Someone was guarding the door.","ex":"守 shǒu — to guard, to keep · 门口有人守着。 / Someone was guarding the door. (守 is 3rd-tone shǒu. 守着 = is guarding. 数 shǔ means to count; 摔 means to fall or throw; 束 is a measure word for bunches.)"},{"t":"mc","q":"这是她____参加书法比赛。","o":["事先","始终","首次","适当"],"a":2,"say":"首次","py":"shǒucì","sent":"她事先准备好了试卷，这是她首次参加书法比赛。","sent_en":"She prepared the exam paper in advance; this was the first time she took part in a calligraphy competition.","ex":"首次 shǒucì — first time · 这是她首次参加书法比赛。 / this was the first time she took part in a calligraphy competition. (首 is 3rd-tone shǒu; 次 is 4th-tone cì. 首次 = for the first time. 事先 means in advance; 始终 means always, from beginning to end.)"},{"t":"mc","q":"有人用不正当的____，这让人担心，但双方最后同意好好解决问题。","o":["手续","手工","手术","手段"],"a":3,"say":"手段","py":"shǒuduàn","sent":"有人用不正当的手段，这让人担心，但双方最后同意好好解决问题。","sent_en":"Someone used improper means, which was worrying, but both sides finally agreed to solve the problem properly.","ex":"手段 shǒuduàn — method, means · 有人用不正当的手段。 / Someone used improper means. (手 is 3rd-tone shǒu; 段 is 4th-tone duàn. 手段 is a method or means, sometimes a trick. 手续 is a procedure or formality; 手工 is handmade; 手术 is surgery. All start with 手.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"她戴着手套，手里拿着一束____做的小花。","o":["手工","手术","手续","手指"],"a":0,"say":"手工","py":"shǒugōng","sent":"她戴着手套，手里拿着一束手工做的小花。","sent_en":"She was wearing gloves, and in her hand she held a bunch of handmade little flowers.","ex":"手工 shǒugōng — handmade, manual · 一束手工做的小花 / a bunch of handmade little flowers. (工 is 1st-tone gōng. 手工 means made by hand. 手术 is surgery; 手续 is a formality; 手指 is a finger.)"},{"t":"mc","q":"医生给受伤的市民做了____。","o":["手续","手术","手段","手套"],"a":1,"say":"手术","py":"shǒushù","sent":"医生给受伤的市民做了手术。","sent_en":"The doctor performed surgery on the injured citizen.","ex":"手术 shǒushù — surgery; to operate · 医生给受伤的市民做了手术。 / The doctor performed surgery on the injured citizen. (术 is 4th-tone shù. 做手术 = to perform / have surgery. 手续 is paperwork; 手段 is a means; 手套 is a glove.)"},{"t":"mc","q":"她戴着____，手里拿着一束手工做的小花。","o":["手指","手术","手套","手续"],"a":2,"say":"手套","py":"shǒutào","sent":"她戴着手套，手里拿着一束手工做的小花。","sent_en":"She was wearing gloves, and in her hand she held a bunch of handmade little flowers.","ex":"手套 shǒutào — glove · 她戴着手套。 / She was wearing gloves. (套 is 4th-tone tào. You 戴 gloves. 手指 is a finger; you do not usually say 戴着手指 for wearing.)"},{"t":"mc","q":"事实上，双方事先已经办好了____。","o":["手段","手工","手术","手续"],"a":3,"say":"手续","py":"shǒuxù","sent":"事实上，双方事先已经办好了手续。","sent_en":"In fact, both sides had already completed the formalities in advance.","ex":"手续 shǒuxù — procedure, formality · 双方事先已经办好了手续。 / both sides had already completed the formalities in advance. (续 is 4th-tone xù. 办手续 = to complete formalities / paperwork. 手段 is a method; 手术 is surgery.)"},{"t":"mc","q":"她把____放在鼠标上，往电脑里输入数据。","o":["手指","手套","手工","鼠标"],"a":0,"say":"手指","py":"shǒuzhǐ","sent":"她把手指放在鼠标上，往电脑里输入数据。","sent_en":"She put her finger on the mouse and entered data into the computer.","ex":"手指 shǒuzhǐ — finger · 她把手指放在鼠标上。 / She put her finger on the mouse. (指 is 3rd-tone zhǐ. 手指 is a finger. 鼠标 is the computer mouse. 手套 is a glove.)"},{"t":"mc","q":"这些手工书法作品的____不高。","o":["书架","售价","数据","手续"],"a":1,"say":"售价","py":"shòujià","sent":"这些手工书法作品的售价不高。","sent_en":"The selling price of these handmade calligraphy works was not high.","ex":"售价 shòujià — selling price · 这些手工书法作品的售价不高。 / The selling price of these handmade calligraphy works was not high. (售 is 4th-tone shòu; 价 is 4th-tone jià. 售价 is the price at which something is sold. 书架 shūjià is a bookshelf — 书, not 售.)"},{"t":"mc","q":"桌上有新鲜的____。","o":["树木","书法","蔬菜","手套"],"a":2,"say":"蔬菜","py":"shūcài","sent":"桌上有新鲜的蔬菜，这些蔬菜可以食用。","sent_en":"There were fresh vegetables on the table, and these vegetables could be eaten.","ex":"蔬菜 shūcài — vegetable · 桌上有新鲜的蔬菜，这些蔬菜可以食用。 / There were fresh vegetables on the table, and these vegetables could be eaten. (蔬 is 1st-tone shū; 菜 is 4th-tone cài. 食用 is light review: to eat / to be edible. 树木 means trees.)"}]},{"title":"五、默写 Dictation in context","hint":"type the Chinese word · 🔊","items":[{"t":"text","q":"shūfǎ — calligraphy","a":["书法"],"say":"书法","py":null,"sent":"Alexa在书房里学习书法。","sent_en":"Alexa was studying calligraphy in the study.","ex":"书法 shūfǎ — calligraphy · Alexa在书房里学习书法。 / Alexa was studying calligraphy in the study. (书 is 1st-tone shū; 法 is 3rd-tone fǎ. Write 书法, not 书房 or 书架. 书法 is the art of writing characters with a brush.)"},{"t":"text","q":"shūfáng — study, den","a":["书房"],"say":"书房","py":null,"sent":"Alexa在书房里学习书法。这间书房很舒适。","sent_en":"Alexa was studying calligraphy in the study. This study was very comfortable.","ex":"书房 shūfáng — study, den · Alexa在书房里学习书法。 / Alexa was studying calligraphy in the study. (房 is 2nd-tone fáng. Write 书房, the room for reading and writing. 书法 is calligraphy; 书架 is a bookshelf.)"},{"t":"text","q":"shūjià — bookshelf","a":["书架"],"say":"书架","py":null,"sent":"这间书房很舒适，书架上放着一束花。","sent_en":"This study was very comfortable, and a bunch of flowers was on the bookshelf.","ex":"书架 shūjià — bookshelf · 书架上放着一束花。 / a bunch of flowers was on the bookshelf. (架 is 4th-tone jià. Write 书架. 售价 shòujià is a selling price — same second syllable, different first character. 束 is the measure word for the bunch of flowers.)"},{"t":"text","q":"shūrù — to input","a":["输入"],"say":"输入","py":null,"sent":"她把手指放在鼠标上，往电脑里输入数据。","sent_en":"She put her finger on the mouse and entered data into the computer.","ex":"输入 shūrù — to input · 往电脑里输入数据。 / entered data into the computer. (输 is 1st-tone shū; 入 is 4th-tone rù. Write 输入. 数据 is the data that is entered.)"},{"t":"text","q":"shūshì — comfortable","a":["舒适"],"say":"舒适","py":null,"sent":"这间书房很舒适，书架上放着一束花。","sent_en":"This study was very comfortable, and a bunch of flowers was on the bookshelf.","ex":"舒适 shūshì — comfortable · 这间书房很舒适。 / This study was very comfortable. (舒 is 1st-tone shū; 适 is 4th-tone shì. Write 舒适. This is also a Lesson 3 textbook word. 熟练 means skilled; 熟人 means an acquaintance.)"},{"t":"text","q":"shúliàn — skilled, proficient","a":["熟练"],"say":"熟练","py":null,"sent":"老师说，适当的练习会使她的书法更加熟练。","sent_en":"The teacher said that appropriate practice would make her calligraphy more skilled.","ex":"熟练 shúliàn — skilled, proficient · 会使她的书法更加熟练。 / would make her calligraphy more skilled. (熟 is 2nd-tone shú; 练 is 4th-tone liàn. Write 熟练. 舒适 is comfortable; 熟人 is an acquaintance. 熟 here is 2nd tone, not 1st-tone shū.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"熟人","o":["shǔrén","shúrén","shùrén","shūrén"],"a":1,"say":"熟人","py":"shúrén","sent":"她在书房里遇见了一位熟人。","sent_en":"She met an acquaintance in the study.","ex":"熟人 shúrén — acquaintance · 她在书房里遇见了一位熟人。 / She met an acquaintance in the study. (熟 is 2nd-tone shú; 人 is 2nd-tone rén. 2nd + 2nd, not 3rd-tone shǔ, not 4th-tone shù, and not 1st-tone shū. 舒适 is shūshì, with 1st-tone shū.)"},{"t":"mc","q":"数","o":["shū","shú","shǔ","shù"],"a":2,"say":"数","py":"shǔ","sent":"她又数了数书架上的书。","sent_en":"She counted the books on the bookshelf again.","ex":"数 shǔ — to count · 她又数了数书架上的书。 / She counted the books on the bookshelf again. (Here 数 is the verb to count, 3rd-tone shǔ. The noun 数 meaning 'number' is 4th-tone shù, as in 数据 shùjù. In this sentence she is counting, so the answer is shǔ.)"},{"t":"mc","q":"鼠标","o":["shǔbiāo","shùbiāo","shúbiāo","shūbiāo"],"a":0,"say":"鼠标","py":"shǔbiāo","sent":"她把手指放在鼠标上，往电脑里输入数据。","sent_en":"She put her finger on the mouse and entered data into the computer.","ex":"鼠标 shǔbiāo — mouse (computer) · 她把手指放在鼠标上。 / She put her finger on the mouse. (鼠 is 3rd-tone shǔ; 标 is 1st-tone biāo. 3rd + 1st. 鼠标 is the computer mouse, not a finger.)"},{"t":"mc","q":"属于","o":["shúyú","shùyú","shǔyù","shǔyú"],"a":3,"say":"属于","py":"shǔyú","sent":"这些数据属于学校。","sent_en":"These data belong to the school.","ex":"属于 shǔyú — to belong to · 这些数据属于学校。 / These data belong to the school. (属 is 3rd-tone shǔ; 于 is 2nd-tone yú. 3rd + 2nd, not 2nd-tone shú, not 4th-tone shù, and not 4th-tone yù on the second syllable.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"Alexa在书房里学习书法。这间书房很舒适，书架上放着一束花。她事先准备好了试卷，这是她首次参加书法比赛。她把手指放在鼠标上，往电脑里输入数据。这些数据属于学校。她又数了数书架上的书。她对周围的事物都很好奇，也喜欢在书房里做小试验。门口有人守着。窗外有许多树木。桌上有新鲜的蔬菜，这些蔬菜可以食用。她戴着手套，手里拿着一束手工做的小花。她在书房里遇见了一位熟人。市民们正在收看新闻。新闻说，昨天路上发生了一起交通事故。这个事件使得双方都很紧张。事实上，双方事先已经办好了手续。医生给受伤的市民做了手术。有人用不正当的手段，这让人担心，但双方最后同意好好解决问题。Alexa始终认真练习书法。她写的字像书法家写的似的。老师说，适当的练习会使她的书法更加熟练。她把这次练习视为自己事业的一部分。她可以试用新的中式毛笔，这种写法也适用于比赛。她收集了很多书法资料，收获很大。这些手工书法作品的售价不高。她小心练习，没有把毛笔摔在地上。","items":[{"t":"mc","q":"Alexa在哪里学习书法？书房怎样？她事先准备了什么？这是她第几次参加书法比赛？","o":["Alexa在书架上学习书法。这间书房不舒适。她事先没有准备试卷。这不是她首次参加书法比赛。","Alexa在书房里学习书法。这间书房很舒适，书架上放着一束花。她事先准备好了试卷，这是她首次参加书法比赛。","Alexa在树木旁边学习书法。书房里没有花。她事先准备好了手套。这是她始终参加手术。"],"a":1,"ex":"Alexa在书房里学习书法。这间书房很舒适，书架上放着一束花。她事先准备好了试卷，这是她首次参加书法比赛。 / Alexa was studying calligraphy in the study. This study was very comfortable, and a bunch of flowers was on the bookshelf. She prepared the exam paper in advance; this was the first time she took part in a calligraphy competition. (书房 + 书法; 舒适; 一束花; 事先 + 试卷; 首次.)"},{"t":"mc","q":"她怎样输入数据？这些数据属于谁？她对周围的事物怎样？门口怎样？","o":["她把手指放在鼠标上，往电脑里输入数据。这些数据属于学校。她又数了数书架上的书。她对周围的事物都很好奇，也喜欢在书房里做小试验。门口有人守着。","她把手套放在书架上，没有输入数据。这些数据不属于学校。她对周围的事物不好奇，也不做试验。门口没有人。","她用手指写诗。数据属于市民。她只喜欢事故，不喜欢试验。门口有人在摔毛笔。"],"a":0,"ex":"她把手指放在鼠标上，往电脑里输入数据。这些数据属于学校。她又数了数书架上的书。她对周围的事物都很好奇，也喜欢在书房里做小试验。门口有人守着。 / She put her finger on the mouse and entered data into the computer. These data belong to the school. She counted the books on the bookshelf again. She was curious about the things around her, and she also liked doing small experiments in the study. Someone was guarding the door. (手指 + 鼠标 + 输入数据; 属于学校; 数了数; 事物; 试验; 守着.)"},{"t":"mc","q":"窗外和桌上有什么？她手里拿着什么？她在书房里遇见了谁？","o":["窗外没有树木。桌上没有蔬菜。她手里拿着试卷。她遇见了一位医生。","窗外有许多事故。桌上有鼠标。她戴着书架。她遇见了双方。","窗外有许多树木。桌上有新鲜的蔬菜，这些蔬菜可以食用。她戴着手套，手里拿着一束手工做的小花。她在书房里遇见了一位熟人。"],"a":2,"ex":"窗外有许多树木。桌上有新鲜的蔬菜，这些蔬菜可以食用。她戴着手套，手里拿着一束手工做的小花。她在书房里遇见了一位熟人。 / Outside the window there were many trees. There were fresh vegetables on the table, and these vegetables could be eaten. She was wearing gloves, and in her hand she held a bunch of handmade little flowers. She met an acquaintance in the study. (树木; 蔬菜 + 食用 — 食用 is light review; 手套; 一束手工做的小花; 熟人.)"},{"t":"mc","q":"市民们在做什么？新闻说发生了什么？这个事件使得双方怎样？手续和手术呢？","o":["市民们正在收集蔬菜。新闻说没有事故。双方都很高兴。双方没有办手续，医生也没有做手术。","市民们正在收看新闻。新闻说，昨天路上发生了一起交通事故。这个事件使得双方都很紧张。事实上，双方事先已经办好了手续。医生给受伤的市民做了手术。有人用不正当的手段，这让人担心，但双方最后同意好好解决问题。","市民们正在做手术。新闻说书房很舒适。双方始终在试用毛笔。手续是一束花。"],"a":1,"ex":"市民们正在收看新闻。新闻说，昨天路上发生了一起交通事故。这个事件使得双方都很紧张。事实上，双方事先已经办好了手续。医生给受伤的市民做了手术。有人用不正当的手段，这让人担心，但双方最后同意好好解决问题。 / The citizens were watching the news. The news said that a traffic accident happened on the road yesterday. This incident made both sides very nervous. In fact, both sides had already completed the formalities in advance. The doctor performed surgery on the injured citizen. Someone used improper means, which was worrying, but both sides finally agreed to solve the problem properly. (收看; 交通事故; 事件使得双方都很紧张; 事实; 手续; 手术; 手段; 双方.)"},{"t":"mc","q":"Alexa怎样练习书法？她的字像什么？老师怎么说？她把练习视为怎样？她试用什么？收获和售价怎样？毛笔摔了吗？","o":["Alexa始终认真练习书法。她写的字像书法家写的似的。老师说，适当的练习会使她的书法更加熟练。她把这次练习视为自己事业的一部分。她可以试用新的中式毛笔，这种写法也适用于比赛。她收集了很多书法资料，收获很大。这些手工书法作品的售价不高。她小心练习，没有把毛笔摔在地上。","Alexa从不练习书法。她写的字不像书法家。老师说练习不重要。她不把练习视为事业。她不能试用毛笔。收获很小，售价很高。她把毛笔摔在地上。","Alexa只在事故以后练习。她的字像树木。老师说她不熟练。她试用的是蔬菜。双方把数据摔了。"],"a":0,"ex":"Alexa始终认真练习书法。她写的字像书法家写的似的。老师说，适当的练习会使她的书法更加熟练。她把这次练习视为自己事业的一部分。她可以试用新的中式毛笔，这种写法也适用于比赛。她收集了很多书法资料，收获很大。这些手工书法作品的售价不高。她小心练习，没有把毛笔摔在地上。 / Alexa always practised calligraphy seriously, from beginning to end. The characters she wrote were like those written by a calligrapher. The teacher said that appropriate practice would make her calligraphy more skilled. She regarded this practice as part of her career. She can try out the new Chinese-style brush, and this way of writing is also suitable for the competition. She collected a lot of calligraphy material and gained a great deal. The selling price of these handmade calligraphy works was not high. She practised carefully and did not drop the brush on the ground. (始终; 像…似的; 适当 + 熟练; 视为 + 事业; 试用 + 中式 + 适用; 收集 + 收获; 售价; 摔.)"}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
