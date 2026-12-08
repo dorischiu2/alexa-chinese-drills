@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 9 Dec 2026 (HSK 5 · Day 27 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">9 Dec 2026 · Day 27 of a new cycle · New HSK 5 chunk 27 (水分–题目) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"水分","o":["moisture, water content","tax","sleep","to persuade"],"a":0,"say":"水分","py":"shuǐfèn","sent":"水果里水分很多的是桃。","sent_en":"The fruit with a lot of moisture is the peach.","ex":"水分 shuǐfèn — moisture, water content · 水果里水分很多的是桃。 / The fruit with a lot of moisture is the peach. (水 is 3rd-tone shuǐ; 分 is 4th-tone fèn here. 水分 is the water inside fruit, food, or skin. Do not read 分 as 1st-tone fēn.)"},{"t":"mc","q":"税","o":["sleep","tax","lock; to lock","peach"],"a":1,"say":"税","py":"shuì","sent":"买桃要交税吗？不用。","sent_en":"Do you have to pay tax when you buy peaches? No.","ex":"税 shuì — tax · 买桃要交税吗？ / Do you have to pay tax when you buy peaches? (税 is 4th-tone shuì. 交税 = to pay tax. 睡眠 is sleep; 锁 is a lock.)"},{"t":"mc","q":"睡眠","o":["moisture, water content","to think","sleep","smooth; to go along"],"a":2,"say":"睡眠","py":"shuìmián","sent":"宿舍的四周很安静，她的睡眠很好。","sent_en":"It was very quiet all around the dormitory, and her sleep was good.","ex":"睡眠 shuìmián — sleep · 她的睡眠很好。 / her sleep was good. (睡 is 4th-tone shuì; 眠 is 2nd-tone mián. 睡眠 is sleep as a noun: 睡眠很好 = sleep well. 税 is tax, same syllable shuì but a different word.)"},{"t":"mc","q":"顺","o":["to break, to smash; broken","to follow","afterward","smooth; to go along"],"a":3,"say":"顺","py":"shùn","sent":"她顺着思路往下写。","sent_en":"She followed her train of thought and kept writing.","ex":"顺 shùn — smooth; to go along · 她顺着思路往下写。 / She followed her train of thought and kept writing. (顺 is 4th-tone shùn. 顺着 = going along / following a direction or a line of thought. 随 suí is 2nd tone and means to follow a person. 碎 suì means broken.)"},{"t":"mc","q":"说不定","o":["hard to say; maybe, perhaps","to persuade","seem, as if","at any time"],"a":0,"say":"说不定","py":"shuōbudìng","sent":"说不定明天就能交。","sent_en":"Maybe she can hand it in tomorrow.","ex":"说不定 shuōbudìng — hard to say; maybe, perhaps · 说不定明天就能交。 / Maybe she can hand it in tomorrow. (说 is 1st-tone shuō; 不 is neutral-tone bu; 定 is 4th-tone dìng. 说不定 = it is hard to say, maybe. 说服 means to persuade.)"},{"t":"mc","q":"说服","o":["to search","to persuade","to advocate","to submit, to hand in"],"a":1,"say":"说服","py":"shuōfú","sent":"太太说服她按时提交作文。","sent_en":"The lady persuaded her to submit the composition on time.","ex":"说服 shuōfú — to persuade · 太太说服她按时提交作文。 / The lady persuaded her to submit the composition on time. (说 is 1st-tone shuō; 服 is 2nd-tone fú. 说服 = to talk someone into doing something. 说不定 means maybe.)"},{"t":"mc","q":"思考","o":["sleep","private, personal","to think, to ponder","thought, idea"],"a":2,"say":"思考","py":"sīkǎo","sent":"晚上她在台灯下思考作文题目。","sent_en":"In the evening she pondered the composition topic under the desk lamp.","ex":"思考 sīkǎo — to think, to ponder · 晚上她在台灯下思考作文题目。 / In the evening she pondered the composition topic under the desk lamp. (思 is 1st-tone sī; 考 is 3rd-tone kǎo. 思考 is the verb: to think something through. 思想 is a thought or idea, a noun. 思维 is thinking as a way of thinking.)"},{"t":"mc","q":"私人","o":["others, other people","dormitory","special, particular","private, personal"],"a":3,"say":"私人","py":"sīrén","sent":"这是她的私人时间，她不打扰他人。","sent_en":"This was her private time, and she did not disturb other people.","ex":"私人 sīrén — private, personal · 这是她的私人时间。 / This was her private time. (私 is 1st-tone sī; 人 is 2nd-tone rén. 私人 = private, belonging to one person, as in 私人时间. 他人 means other people.)"},{"t":"mc","q":"思维","o":["thinking; a way of thinking","tax","peach","to persuade"],"a":0,"say":"思维","py":"sīwéi","sent":"她的思维很清楚，思想也很积极。","sent_en":"Her thinking was clear, and her ideas were also positive.","ex":"思维 sīwéi — thinking; a way of thinking · 她的思维很清楚。 / Her thinking was clear. (思 is 1st-tone sī; 维 is 2nd-tone wéi. 思维 is the faculty or style of thinking. 思考 is the act of pondering. 思想 is a thought or an idea.)"},{"t":"mc","q":"思想","o":["sleep","thought, idea","all around","desk lamp"],"a":1,"say":"思想","py":"sīxiǎng","sent":"她的思维很清楚，思想也很积极。","sent_en":"Her thinking was clear, and her ideas were also positive.","ex":"思想 sīxiǎng — thought, idea · 思想也很积极。 / her ideas were also positive. (思 is 1st-tone sī; 想 is 3rd-tone xiǎng. 思想 is a thought, an idea, or one's thinking. Compare 思维 sīwéi, a way of thinking, and 思考 sīkǎo, to think.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"everywhere (looking in all directions)","o":["四处","四周","似乎","搜索"],"a":0,"say":"四处","py":"sìchù","sent":"她四处找资料。","sent_en":"She looked everywhere for materials.","ex":"四处 sìchù — all around, everywhere · 她四处找资料。 / She looked everywhere for materials. (四 is 4th-tone sì; 处 is 4th-tone chù. 四处 often goes with an action: 四处找 = look everywhere. 四周 is the surrounding area.)"},{"t":"mc","q":"seem, as if","o":["四处","似乎","随后","随时"],"a":1,"say":"似乎","py":"sìhū","sent":"她似乎已经想好了要写什么。","sent_en":"She seemed to have already decided what to write.","ex":"似乎 sìhū — seem, as if · 她似乎已经想好了要写什么。 / She seemed to have already decided what to write. (似 is 4th-tone sì; 乎 is 1st-tone hū. 似乎 = it seems. 四处 and 四周 mean all around.)"},{"t":"mc","q":"the surrounding area; all around","o":["似乎","搜索","四周","宿舍"],"a":2,"say":"四周","py":"sìzhōu","sent":"宿舍的四周很安静，她的睡眠很好。","sent_en":"It was very quiet all around the dormitory, and her sleep was good.","ex":"四周 sìzhōu — all around; the surrounding area · 宿舍的四周很安静。 / It was very quiet all around the dormitory. (四 is 4th-tone sì; 周 is 1st-tone zhōu. 四周 is the area around a place. 四处 sìchù is everywhere, often with movement: 四处找.)"},{"t":"mc","q":"to search (the shorter verb, as in having a quick look through something)","o":["搜索","宿舍","似乎","搜"],"a":3,"say":"搜","py":"sōu","sent":"也用手搜了搜书架。","sent_en":"She also searched through the bookshelf with her hands.","ex":"搜 sōu — to search · 也用手搜了搜书架。 / She also searched through the bookshelf with her hands. (搜 is 1st-tone sōu. 搜一搜 / 搜了搜 = to search a bit. 搜索 sōusuǒ also means to search, and is common for searching online.)"},{"t":"mc","q":"to search (often used for searching online)","o":["搜索","搜","宿舍","四周"],"a":0,"say":"搜索","py":"sōusuǒ","sent":"她四处找资料，又在网上搜索。","sent_en":"She looked everywhere for materials, and also searched online.","ex":"搜索 sōusuǒ — to search · 又在网上搜索。 / and also searched online. (搜 is 1st-tone sōu; 索 is 3rd-tone suǒ. 搜索 is to search, very common for the internet. 搜 is the shorter verb, as in 搜了搜.)"},{"t":"mc","q":"dormitory","o":["四处","宿舍","台阶","台灯"],"a":1,"say":"宿舍","py":"sùshè","sent":"Alexa住在学校的一所宿舍里。","sent_en":"Alexa lived in a dormitory at the school.","ex":"宿舍 sùshè — dormitory · Alexa住在学校的一所宿舍里。 / Alexa lived in a dormitory at the school. (宿 is 4th-tone sù; 舍 is 4th-tone shè. 一所宿舍 = one dormitory. 所 is the measure word for buildings and institutions.)"},{"t":"mc","q":"sour, sweet, bitter and hot; the joys and sorrows of life","o":["似乎","搜索","酸甜苦辣","宿舍"],"a":2,"say":"酸甜苦辣","py":"suān-tián-kǔ-là","sent":"她想写生活的酸甜苦辣。","sent_en":"She wanted to write about the joys and sorrows of life.","ex":"酸甜苦辣 suān-tián-kǔ-là — sour, sweet, bitter and hot; the joys and sorrows of life · 她想写生活的酸甜苦辣。 / She wanted to write about the joys and sorrows of life. (酸 suān 1st, 甜 tián 2nd, 苦 kǔ 3rd, 辣 là 4th. Literally the four tastes; figuratively all the ups and downs of life.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"她愿意____老师去图书馆。","o":["随","随后","随时","随意"],"a":0,"say":"随","py":"suí","sent":"她愿意随老师去图书馆。","sent_en":"She was willing to go to the library with the teacher.","ex":"随 suí — to follow · 她愿意随老师去图书馆。 / She was willing to go with the teacher to the library. (随 is 2nd-tone suí. 随老师 = follow / go along with the teacher. 随后 means afterward; 随时 means at any time; 随意 means as one pleases.)"},{"t":"mc","q":"她们先谈话，____一起吃了桃。","o":["随","随后","随手","碎"],"a":1,"say":"随后","py":"suíhòu","sent":"随后她们一起吃了桃。","sent_en":"Afterwards they ate a peach together.","ex":"随后 suíhòu — afterward · 随后她们一起吃了桃。 / Afterwards they ate a peach together. (随 is 2nd-tone suí; 后 is 4th-tone hòu. 随后 = after that, afterward. 随手 means conveniently, without extra effort.)"},{"t":"mc","q":"有问题____可以问老师。","o":["随后","随手","随时","随意"],"a":2,"say":"随时","py":"suíshí","sent":"Alexa随时可以问老师问题。","sent_en":"Alexa could ask the teacher questions at any time.","ex":"随时 suíshí — at any time · Alexa随时可以问老师问题。 / Alexa could ask the teacher questions at any time. (随 is 2nd-tone suí; 时 is 2nd-tone shí. 随时 = whenever, at any time. 随后 is afterward.)"},{"t":"mc","q":"门上有一把锁，她____把门锁上。","o":["随时","随后","随意","随手"],"a":3,"say":"随手","py":"suíshǒu","sent":"门上有一把锁，她随手把门锁上。","sent_en":"There was a lock on the door, and she locked it in passing, without extra effort.","ex":"随手 suíshǒu — conveniently; without extra effort; in passing · 她随手把门锁上。 / she locked the door in passing. (随 is 2nd-tone suí; 手 is 3rd-tone shǒu. 随手 = do something easily, on the way, without a special trip. 随意 means as one pleases.)"},{"t":"mc","q":"没有规定，她可以____选择写法。","o":["随意","随时","随后","随手"],"a":0,"say":"随意","py":"suíyì","sent":"没有规定，她可以随意选择写法。","sent_en":"There was no rule, so she could choose how to write as she pleased.","ex":"随意 suíyì — as one pleases, casual · 她可以随意选择写法。 / she could choose how to write as she pleased. (随 is 2nd-tone suí; 意 is 4th-tone yì. 没有规定 = there is no rule, so 随意 = as one pleases. 随时 means at any time, which does not fit “没有规定” as well.)"},{"t":"mc","q":"她小心，没有把杯子打____。","o":["随","碎","锁","税"],"a":1,"say":"碎","py":"suì","sent":"她小心，没有把杯子打碎。","sent_en":"She was careful and did not smash the cup.","ex":"碎 suì — to break, to smash; broken · 没有把杯子打碎。 / did not smash the cup. (碎 is 4th-tone suì. 打碎 = to break into pieces. 顺 shùn means smooth or to go along.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"熬夜会____健康。","o":["损害","损失","缩短","缩小"],"a":0,"say":"损害","py":"sǔnhài","sent":"熬夜会损害健康。","sent_en":"Staying up late can harm your health.","ex":"损害 sǔnhài — to damage, to harm · 熬夜会损害健康。 / Staying up late can harm your health. (损 is 3rd-tone sǔn; 害 is 4th-tone hài. 损害 is to harm health, interests, or a reputation. 损失 is a loss, often of money or things.)"},{"t":"mc","q":"她小心，没有把杯子打碎，所以没有造成____。","o":["损害","损失","缩短","缩小"],"a":1,"say":"损失","py":"sǔnshī","sent":"所以没有损害任何东西，也没有造成损失。","sent_en":"So nothing was damaged, and there was no loss.","ex":"损失 sǔnshī — loss; to lose · 也没有造成损失。 / and there was no loss. (损 is 3rd-tone sǔn; 失 is 1st-tone shī. 造成损失 = to cause a loss. 损害 is to harm or damage.)"},{"t":"mc","q":"老师提倡____每天的练习时间。","o":["缩小","损失","缩短","损害"],"a":2,"say":"缩短","py":"suōduǎn","sent":"老师提倡缩短每天的练习时间。","sent_en":"The teacher advocated shortening the daily practice time.","ex":"缩短 suōduǎn — to shorten · 老师提倡缩短每天的练习时间。 / The teacher advocated shortening the daily practice time. (缩 is 1st-tone suō; 短 is 3rd-tone duǎn. 缩短 is to make something shorter, often time or length. 缩小 is to make something smaller in size or scope.)"},{"t":"mc","q":"但不要把思考的范围____。","o":["缩短","损害","损失","缩小"],"a":3,"say":"缩小","py":"suōxiǎo","sent":"但不要把思考的范围缩小。","sent_en":"But do not narrow the scope of her thinking.","ex":"缩小 suōxiǎo — to shrink, to reduce · 不要把思考的范围缩小。 / do not narrow the scope of thinking. (缩 is 1st-tone suō; 小 is 3rd-tone xiǎo. 缩小范围 = to reduce the scope. 缩短 is to shorten, often time.)"},{"t":"mc","q":"Alexa住在学校的一____宿舍里。","o":["所","锁","套","桃"],"a":0,"say":"所","py":"suǒ","sent":"Alexa住在学校的一所宿舍里。","sent_en":"Alexa lived in a dormitory at the school.","ex":"所 suǒ — measure word for places, buildings, or institutions · 一所宿舍 / one dormitory. (所 is 3rd-tone suǒ. Use 所 for 宿舍, 学校, 医院. 锁 suǒ is also 3rd tone, but it is a lock. 套 is a measure word for sets.)"},{"t":"mc","q":"门上有一把____。","o":["所","锁","套","桃"],"a":1,"say":"锁","py":"suǒ","sent":"门上有一把锁，她随手把门锁上。","sent_en":"There was a lock on the door, and she locked it in passing.","ex":"锁 suǒ — lock; to lock · 门上有一把锁。 / There was a lock on the door. (锁 is 3rd-tone suǒ. 一把锁 = a lock; 锁上 = to lock. 所 suǒ is the measure word for a dormitory or a school, not a lock.)"},{"t":"mc","q":"这是她的私人时间，她不打扰____。","o":["太太","宿舍","他人","双方"],"a":2,"say":"他人","py":"tārén","sent":"这是她的私人时间，她不打扰他人。","sent_en":"This was her private time, and she did not disturb other people.","ex":"他人 tārén — others, other people · 她不打扰他人。 / she did not disturb other people. (他 is 1st-tone tā; 人 is 2nd-tone rén. 他人 = other people. 太太 means Mrs. or wife. 双方 means both sides, a review word from yesterday.)"}]},{"title":"五、默写 Dictation in context","hint":"type the Chinese word · 🔊","items":[{"t":"text","q":"táidēng — desk lamp","a":["台灯"],"say":"台灯","py":null,"sent":"书桌上有一盏台灯，旁边放着一套书。","sent_en":"There was a desk lamp on the desk, and a set of books beside it.","ex":"台灯 táidēng — desk lamp · 书桌上有一盏台灯。 / There was a desk lamp on the desk. (台 is 2nd-tone tái; 灯 is 1st-tone dēng. Write 台灯. 台阶 táijiē is steps or stairs.)"},{"t":"text","q":"táijiē — steps, stairs","a":["台阶"],"say":"台阶","py":null,"sent":"宿舍门口有几个台阶。","sent_en":"There were a few steps at the dormitory door.","ex":"台阶 táijiē — steps, stairs · 宿舍门口有几个台阶。 / There were a few steps at the dormitory door. (台 is 2nd-tone tái; 阶 is 1st-tone jiē. Write 台阶, not 台灯. 台灯 is a desk lamp.)"},{"t":"text","q":"tàitai — Mrs.; wife (respectful)","a":["太太"],"say":"太太","py":null,"sent":"一位太太来和她谈话。","sent_en":"A lady came to talk with her.","ex":"太太 tàitai — Mrs.; wife (respectful) · 一位太太来和她谈话。 / A lady came to talk with her. (太 is 4th-tone tài; the second 太 is neutral-tone tai. Write 太太.)"},{"t":"text","q":"tánhuà — to talk; to have a conversation","a":["谈话"],"say":"谈话","py":null,"sent":"一位太太来和她谈话。","sent_en":"A lady came to talk with her.","ex":"谈话 tánhuà — to talk, to have a conversation · 一位太太来和她谈话。 / A lady came to talk with her. (谈 is 2nd-tone tán; 话 is 4th-tone huà. Write 谈话.)"},{"t":"text","q":"táo — peach","a":["桃"],"say":"桃","py":null,"sent":"水果里水分很多的是桃，这个桃是当地的特产。","sent_en":"The fruit with a lot of moisture is the peach, and this peach is a local specialty.","ex":"桃 táo — peach · 这个桃是当地的特产。 / this peach is a local specialty. (桃 is 2nd-tone táo. Write 桃. 套 tào is 4th tone and means a set.)"},{"t":"text","q":"tào — set; measure word for sets","a":["套"],"say":"套","py":null,"sent":"书桌上有一盏台灯，旁边放着一套书。","sent_en":"There was a desk lamp on the desk, and a set of books beside it.","ex":"套 tào — set; measure word for sets · 旁边放着一套书。 / a set of books beside it. (套 is 4th-tone tào. 一套书 = a set of books. 桃 táo is 2nd tone and means peach.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"特产","o":["téchǎn","tèchán","tèchǎn","těchǎn"],"a":2,"say":"特产","py":"tèchǎn","sent":"这个桃是当地的特产。","sent_en":"This peach is a local specialty.","ex":"特产 tèchǎn — specialty, local product · 这个桃是当地的特产。 / This peach is a local specialty. (特 is 4th-tone tè; 产 is 3rd-tone chǎn. 4th + 3rd. Not 2nd-tone té, and not 2nd-tone chán.)"},{"t":"mc","q":"特色","o":["tèsě","tèsè","těsè","tésè"],"a":1,"say":"特色","py":"tèsè","sent":"宿舍的特色是安静。","sent_en":"The distinctive feature of the dormitory is that it is quiet.","ex":"特色 tèsè — characteristic, feature · 宿舍的特色是安静。 / The distinctive feature of the dormitory is that it is quiet. (特 is 4th-tone tè; 色 is 4th-tone sè. 4th + 4th. 特色 is a distinctive feature or style. 特征 is a distinguishing feature or trait.)"},{"t":"mc","q":"特殊","o":["tèshù","těshū","téshū","tèshū"],"a":3,"say":"特殊","py":"tèshū","sent":"这个题目有点儿特殊。","sent_en":"This topic was a little special.","ex":"特殊 tèshū — special, particular · 这个题目有点儿特殊。 / This topic was a little special. (特 is 4th-tone tè; 殊 is 1st-tone shū. 4th + 1st, not 4th-tone shù.)"},{"t":"mc","q":"特有","o":["tèyǒu","téyǒu","tèyóu","těyǒu"],"a":0,"say":"特有","py":"tèyǒu","sent":"这里特有的桃子很甜。","sent_en":"The peaches distinctive to this place are very sweet.","ex":"特有 tèyǒu — characteristic, distinctive; unique to · 这里特有的桃子很甜。 / The peaches distinctive to this place are very sweet. (特 is 4th-tone tè; 有 is 3rd-tone yǒu. 4th + 3rd. 特有 = found especially here, distinctive to a place.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"Alexa住在学校的一所宿舍里。宿舍门口有几个台阶，门上有一把锁，她随手把门锁上。宿舍里有一张书桌，书桌上有一盏台灯，旁边放着一套书。晚上她在台灯下思考作文题目，这个题目有点儿特殊。她似乎已经想好了要写什么。她想写生活的酸甜苦辣。她的思维很清楚，思想也很积极。她四处找资料，又在网上搜索，也用手搜了搜书架。宿舍的四周很安静，她的睡眠很好。水果里水分很多的是桃，这个桃是当地的特产。这里特有的桃子很甜。宿舍的特色是安静。她注意到桃子的特征是圆圆的。一位太太来和她谈话。太太说服她按时提交作文。说不定明天就能交。随后她们一起吃了桃。Alexa随时可以问老师问题，也可以随意选择写法。她顺着思路往下写。她愿意随老师去图书馆。她小心，没有把杯子打碎，所以没有损害任何东西，也没有造成损失。老师提倡缩短每天的练习时间，但不要把思考的范围缩小。这是她的私人时间，她不打扰他人。双方都同意这个安排。她的手有一点疼痛，但很快就好了。买桃要交税吗？不用。","items":[{"t":"mc","q":"Alexa住在哪里？门口和门上有什么？书桌上有什么？她晚上思考什么题目？她似乎怎样？","o":["Alexa住在图书馆。门口没有台阶，门上没有锁。书桌上没有台灯。她晚上不思考题目。","Alexa住在学校的一所宿舍里。宿舍门口有几个台阶，门上有一把锁，她随手把门锁上。宿舍里有一张书桌，书桌上有一盏台灯，旁边放着一套书。晚上她在台灯下思考作文题目，这个题目有点儿特殊。她似乎已经想好了要写什么。","Alexa住在一所医院里。她把锁打碎了。书桌上放着一个桃。这个题目很普通。"],"a":1,"ex":"Alexa住在学校的一所宿舍里。宿舍门口有几个台阶，门上有一把锁，她随手把门锁上。宿舍里有一张书桌，书桌上有一盏台灯，旁边放着一套书。晚上她在台灯下思考作文题目，这个题目有点儿特殊。她似乎已经想好了要写什么。 / Alexa lived in a dormitory at the school. There were a few steps at the dormitory door, and a lock on the door; she locked it in passing. There was a desk in the dormitory, a desk lamp on the desk, and a set of books beside it. In the evening she pondered the composition topic under the desk lamp; this topic was a little special. She seemed to have already decided what to write. (一所宿舍; 台阶; 锁; 随手; 台灯; 一套书; 思考; 题目; 特殊; 似乎.)"},{"t":"mc","q":"她想写什么？她的思维和思想怎样？她怎样找资料？宿舍的四周和她的睡眠怎样？","o":["她想写生活的酸甜苦辣。她的思维很清楚，思想也很积极。她四处找资料，又在网上搜索，也用手搜了搜书架。宿舍的四周很安静，她的睡眠很好。","她不想写生活。她的思维不清楚。她没有找资料，也不搜索。宿舍很吵，她的睡眠不好。","她只想写税。她四处睡觉。她在网上买桃。四周有很多人谈话。"],"a":0,"ex":"她想写生活的酸甜苦辣。她的思维很清楚，思想也很积极。她四处找资料，又在网上搜索，也用手搜了搜书架。宿舍的四周很安静，她的睡眠很好。 / She wanted to write about the joys and sorrows of life. Her thinking was clear, and her ideas were also positive. She looked everywhere for materials, searched online, and also searched through the bookshelf with her hands. It was very quiet all around the dormitory, and her sleep was good. (酸甜苦辣; 思维; 思想; 四处; 搜索; 搜; 四周; 睡眠.)"},{"t":"mc","q":"哪种水果水分很多？这个桃是什么？这里特有的桃子怎样？宿舍的特色是什么？桃子的特征是什么？","o":["水分很多的是杯子。这个桃不是特产。桃子不甜。宿舍的特色是吵。桃子的特征是方的。","水分很多的是书。没有特产。宿舍很特殊，因为有锁。","水果里水分很多的是桃，这个桃是当地的特产。这里特有的桃子很甜。宿舍的特色是安静。她注意到桃子的特征是圆圆的。"],"a":2,"ex":"水果里水分很多的是桃，这个桃是当地的特产。这里特有的桃子很甜。宿舍的特色是安静。她注意到桃子的特征是圆圆的。 / The fruit with a lot of moisture is the peach, and this peach is a local specialty. The peaches distinctive to this place are very sweet. The distinctive feature of the dormitory is that it is quiet. She noticed that the peach's distinguishing feature is that it is round. (水分; 桃; 特产; 特有; 特色; 特征.)"},{"t":"mc","q":"谁来和她谈话？太太说服她做什么？说不定怎样？随后她们做什么？她随时和随意可以怎样？她顺着什么写？她愿意随谁去图书馆？","o":["一位太太来和她谈话。太太说服她按时提交作文。说不定明天就能交。随后她们一起吃了桃。Alexa随时可以问老师问题，也可以随意选择写法。她顺着思路往下写。她愿意随老师去图书馆。","没有人来谈话。太太不说服她提交作文。她们没有吃桃。她不能问老师。她不愿意去图书馆。","一位老师来收税。太太让她把杯子打碎。随后她们去交税。她不愿意随老师去图书馆。"],"a":0,"ex":"一位太太来和她谈话。太太说服她按时提交作文。说不定明天就能交。随后她们一起吃了桃。Alexa随时可以问老师问题，也可以随意选择写法。她顺着思路往下写。她愿意随老师去图书馆。 / A lady came to talk with her. The lady persuaded her to submit the composition on time. Maybe she can hand it in tomorrow. Afterwards they ate a peach together. Alexa could ask the teacher questions at any time, and she could also choose how to write as she pleased. She followed her train of thought and kept writing. She was willing to go to the library with the teacher. (太太; 谈话; 说服; 提交; 说不定; 随后; 随时; 随意; 顺; 随.)"},{"t":"mc","q":"杯子碎了吗？有没有损害和损失？老师提倡什么？不要缩小什么？这是谁的时间？她打扰他人吗？双方怎样？她的手怎样？买桃要交税吗？","o":["杯子打碎了，造成了损失。老师不提倡缩短练习时间。她打扰他人。双方不同意。她的手不疼痛。买桃要交税。","她小心，没有把杯子打碎，所以没有损害任何东西，也没有造成损失。老师提倡缩短每天的练习时间，但不要把思考的范围缩小。这是她的私人时间，她不打扰他人。双方都同意这个安排。她的手有一点疼痛，但很快就好了。买桃要交税吗？不用。","杯子碎了。老师提倡扩大范围。这是他人的时间。双方吵架。她的手很疼，而且要交税。"],"a":1,"ex":"她小心，没有把杯子打碎，所以没有损害任何东西，也没有造成损失。老师提倡缩短每天的练习时间，但不要把思考的范围缩小。这是她的私人时间，她不打扰他人。双方都同意这个安排。她的手有一点疼痛，但很快就好了。买桃要交税吗？不用。 / She was careful and did not smash the cup, so nothing was damaged and there was no loss. The teacher advocated shortening the daily practice time, but not narrowing the scope of thinking. This was her private time, and she did not disturb other people. Both sides agreed to this arrangement. Her hand was a little painful, but it soon got better. Do you have to pay tax when you buy peaches? No. (碎; 损害; 损失; 提倡; 缩短; 缩小; 私人; 他人; 双方; 疼痛; 税.)"}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
