@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 10 Dec 2026 (HSK 5 · Day 28 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">10 Dec 2026 · Day 28 of a new cycle · New HSK 5 chunk 28 (提起–推荐) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"提起","o":["to mention, to bring up","to promote, to raise","to ask a question","physical strength"],"a":0,"say":"提起","py":"tíqǐ","sent":"老师说，写作时先不要提起考试，要写真实的感受。","sent_en":"The teacher said that when writing, one should not bring up the exam first, but should write about real feelings.","ex":"提起 tíqǐ — to mention, to bring up · 写作时先不要提起考试。 / when writing, do not bring up the exam first. (提 is 2nd-tone tí; 起 is 3rd-tone qǐ. 提起 = to mention something in conversation or writing. 提升 means to raise or improve; 提问 means to ask a question.)"},{"t":"mc","q":"提升","o":["to mention, to bring up","to promote, to raise","to experience","to embody, to reflect"],"a":1,"say":"提升","py":"tíshēng","sent":"Alexa全身投入练习，想提升自己的体力。","sent_en":"Alexa threw herself into practice and wanted to improve her physical strength.","ex":"提升 tíshēng — to promote, to raise, to improve · 想提升自己的体力。 / wanted to improve her physical strength. (提 is 2nd-tone tí; 升 is 1st-tone shēng. 提升 = to raise a level, such as ability, strength, or a position. 提起 tíqǐ means to mention.)"},{"t":"mc","q":"提问","o":["to fill in","dessert, sweet snack","to ask a question","the sky"],"a":2,"say":"提问","py":"tíwèn","sent":"老师也鼓励大家提问。","sent_en":"The teacher also encouraged everyone to ask questions.","ex":"提问 tíwèn — to ask a question · 老师也鼓励大家提问。 / The teacher also encouraged everyone to ask questions. (提 is 2nd-tone tí; 问 is 4th-tone wèn. 提问 = to put a question to someone, often a teacher or speaker. 题目 tímù is a topic or a question on a test.)"},{"t":"mc","q":"体会","o":["physical strength","to embody, to reflect","in the sky, heaven","to understand, to realize; understanding"],"a":3,"say":"体会","py":"tǐhuì","sent":"这次作文的题目，是介绍自己的体会。","sent_en":"The topic of this composition was to introduce one's own understanding.","ex":"体会 tǐhuì — to understand, to realize; understanding · 是介绍自己的体会。 / was to introduce one's own understanding. (体 is 3rd-tone tǐ; 会 is 4th-tone huì. 体会 is understanding gained from personal experience. 体验 means to experience something yourself; 体现 means to embody or reflect.)"},{"t":"mc","q":"体力","o":["physical strength","to mention, to bring up","railway","dessert, sweet snack"],"a":0,"say":"体力","py":"tǐlì","sent":"Alexa全身投入练习，想提升自己的体力。","sent_en":"Alexa threw herself into practice and wanted to improve her physical strength.","ex":"体力 tǐlì — physical strength · 想提升自己的体力。 / wanted to improve her physical strength. (体 is 3rd-tone tǐ; 力 is 4th-tone lì. 体力 is the strength of the body, used for sport and hard work. 体会 is understanding.)"},{"t":"mc","q":"体现","o":["to experience","to embody, to reflect","to ask a question","to fill in"],"a":1,"say":"体现","py":"tǐxiàn","sent":"这次体验体现了团队合作。","sent_en":"This experience reflected the teamwork of the group.","ex":"体现 tǐxiàn — to embody, to reflect · 这次体验体现了团队合作。 / This experience reflected teamwork. (体 is 3rd-tone tǐ; 现 is 4th-tone xiàn. 体现 = to show or reflect a quality, such as teamwork. 体验 tǐyàn means to experience.)"},{"t":"mc","q":"体验","o":["the sky","to replace; on behalf of","to experience","to embody, to reflect"],"a":2,"say":"体验","py":"tǐyàn","sent":"周末，Alexa和她的团队坐铁路去乡下，体验乡村生活。","sent_en":"At the weekend, Alexa and her team took the railway to the countryside to experience rural life.","ex":"体验 tǐyàn — to experience · 体验乡村生活。 / to experience rural life. (体 is 3rd-tone tǐ; 验 is 4th-tone yàn. 体验 = to experience something for yourself. 体现 tǐxiàn means to embody or reflect; 体会 tǐhuì means to understand from experience.)"},{"t":"mc","q":"替","o":["in the sky, heaven","to fill in","dessert, sweet snack","to replace, to substitute; on behalf of"],"a":3,"say":"替","py":"tì","sent":"她替生病的同学填好了一张表格。","sent_en":"She filled in a form on behalf of a classmate who was ill.","ex":"替 tì — to replace, to substitute; on behalf of · 她替生病的同学填好了一张表格。 / She filled in a form on behalf of a classmate who was ill. (替 is 4th-tone tì. 替某人做 = to do something for / on behalf of someone. 填 means to fill in.)"},{"t":"mc","q":"天空","o":["sky","in the sky, heaven","land","books"],"a":0,"say":"天空","py":"tiānkōng","sent":"天空很蓝，天上飘着一团白云。","sent_en":"The sky was very blue, and a white cloud was floating in the sky.","ex":"天空 tiānkōng — sky · 天空很蓝。 / The sky was very blue. (天 is 1st-tone tiān; 空 is 1st-tone kōng. 天空 is the sky itself. 天上 tiānshàng means up in the sky, a place where something is.)"},{"t":"mc","q":"天上","o":["sky","in the sky, heaven","potato","rabbit"],"a":1,"say":"天上","py":"tiānshàng","sent":"天空很蓝，天上飘着一团白云。","sent_en":"The sky was very blue, and a white cloud was floating in the sky.","ex":"天上 tiānshàng — in the sky, heaven · 天上飘着一团白云。 / a white cloud was floating in the sky. (天 is 1st-tone tiān; 上 is 4th-tone shàng. 天上 = up in the sky. 天空 is the sky as a whole.)"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"to fill in (a form or a blank)","o":["填","贴","挑","调"],"a":0,"say":"填","py":"tián","sent":"她替生病的同学填好了一张表格。","sent_en":"She filled in a form on behalf of a classmate who was ill.","ex":"填 tián — to fill · 她替生病的同学填好了一张表格。 / She filled in a form on behalf of a classmate who was ill. (填 is 2nd-tone tián. 填表格 = to fill in a form. 贴 tiē is 1st tone and means to stick or paste.)"},{"t":"mc","q":"dessert, sweet snack","o":["土豆","甜品","图书","图画"],"a":1,"say":"甜品","py":"tiánpǐn","sent":"晚饭后，桌上摆着甜品。","sent_en":"After dinner, there were desserts on the table.","ex":"甜品 tiánpǐn — dessert, sweet snack · 晚饭后，桌上摆着甜品。 / After dinner, there were desserts on the table. (甜 is 2nd-tone tián; 品 is 3rd-tone pǐn. 甜品 = a sweet dish eaten after a meal. 土豆 tǔdòu is a potato.)"},{"t":"mc","q":"to choose, to pick (the shorter verb, tiāo)","o":["挑选","挑战","挑","调"],"a":2,"say":"挑","py":"tiāo","sent":"Alexa挑选了一本图书，又挑了一本故事书。","sent_en":"Alexa selected one book, and also picked a storybook.","ex":"挑 tiāo — to choose, to pick · 又挑了一本故事书。 / and also picked a storybook. (挑 is 1st-tone tiāo when it means to choose. 挑选 tiāoxuǎn is the longer word for to select. 挑战 tiǎozhàn is 3rd tone and means a challenge.)"},{"t":"mc","q":"to select, to choose (the two-character verb)","o":["挑","调皮","调整","挑选"],"a":3,"say":"挑选","py":"tiāoxuǎn","sent":"Alexa挑选了一本图书，又挑了一本故事书。","sent_en":"Alexa selected one book, and also picked a storybook.","ex":"挑选 tiāoxuǎn — to select, to choose · Alexa挑选了一本图书。 / Alexa selected one book. (挑 is 1st-tone tiāo; 选 is 3rd-tone xuǎn. 挑选 = to select carefully from several things. 挑 is the shorter verb with the same meaning.)"},{"t":"mc","q":"to adjust, to tune (tiáo, as in turning the volume)","o":["调","调整","挑","贴"],"a":0,"say":"调","py":"tiáo","sent":"老师调整了晚上的活动时间，也把收音机的声音调小了一点。","sent_en":"The teacher adjusted the time of the evening activity, and also turned the radio down a little.","ex":"调 tiáo — to adjust, to tune · 也把收音机的声音调小了一点。 / and also turned the radio down a little. (Here 调 is 2nd-tone tiáo, to adjust or tune. Another reading, diào, means to transfer or a tone, and is a different word. 调整 tiáozhěng also means to adjust, often a plan or a time.)"},{"t":"mc","q":"naughty, mischievous","o":["调整","调皮","挑","挑选"],"a":1,"say":"调皮","py":"tiáopí","sent":"一只兔子从土豆地边跑出来，样子很调皮。","sent_en":"A rabbit ran out from the edge of the potato field, and it looked very mischievous.","ex":"调皮 tiáopí — naughty, mischievous · 样子很调皮。 / it looked very mischievous. (调 is 2nd-tone tiáo; 皮 is 2nd-tone pí. 调皮 describes a naughty child or animal. 调整 means to adjust.)"},{"t":"mc","q":"to adjust (a time or a plan)","o":["调","调皮","调整","挑"],"a":2,"say":"调整","py":"tiáozhěng","sent":"老师调整了晚上的活动时间，也把收音机的声音调小了一点。","sent_en":"The teacher adjusted the time of the evening activity, and also turned the radio down a little.","ex":"调整 tiáozhěng — to adjust · 老师调整了晚上的活动时间。 / The teacher adjusted the time of the evening activity. (调 is 2nd-tone tiáo; 整 is 3rd-tone zhěng. 调整 = to adjust a time, plan, or arrangement. 调 alone is often used for tuning a sound or a machine.)"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"下午，跳高和跳远成了新的____。","o":["挑战","铁路","停留","甜品"],"a":0,"say":"挑战","py":"tiǎozhàn","sent":"下午，跳高和跳远成了新的挑战。","sent_en":"In the afternoon, the high jump and the long jump became a new challenge.","ex":"挑战 tiǎozhàn — to challenge; challenge · 下午，跳高和跳远成了新的挑战。 / In the afternoon, the high jump and the long jump became a new challenge. (挑 is 3rd-tone tiǎo here; 战 is 4th-tone zhàn. 挑战 = a challenge. Do not read 挑 as 1st-tone tiāo, which means to choose.)"},{"t":"mc","q":"下午的比赛有____，同学们要跳过一根横杆。","o":["跳远","跳高","挑战","贴"],"a":1,"say":"跳高","py":"tiàogāo","sent":"下午的比赛有跳高，同学们要跳过一根横杆。","sent_en":"The afternoon competition included the high jump; the classmates had to jump over a bar.","ex":"跳高 tiàogāo — high jump · 下午的比赛有跳高。 / The afternoon competition included the high jump. (跳 is 4th-tone tiào; 高 is 1st-tone gāo. 跳高 = high jump, jumping over a bar. 跳远 tiàoyuǎn is the long jump.)"},{"t":"mc","q":"另一项是____，同学们要向前跳得尽量远。","o":["跳高","挑战","跳远","铁路"],"a":2,"say":"跳远","py":"tiàoyuǎn","sent":"另一项是跳远，同学们要向前跳得尽量远。","sent_en":"The other event was the long jump; the classmates had to jump forward as far as they could.","ex":"跳远 tiàoyuǎn — long jump · 另一项是跳远。 / The other event was the long jump. (跳 is 4th-tone tiào; 远 is 3rd-tone yuǎn. 跳远 = long jump, jumping forward for distance. 跳高 is the high jump.)"},{"t":"mc","q":"墙上____着一张图画。","o":["填","挑","调","贴"],"a":3,"say":"贴","py":"tiē","sent":"墙上贴着一张图画，图画旁边摆着几本图书。","sent_en":"A picture was stuck on the wall, and several books were placed beside the picture.","ex":"贴 tiē — to paste, to stick · 墙上贴着一张图画。 / A picture was stuck on the wall. (贴 is 1st-tone tiē. 贴着 = is stuck / pasted on. 填 tián means to fill in a form.)"},{"t":"mc","q":"Alexa和她的团队坐____去乡下。","o":["铁路","停留","通行","土地"],"a":0,"say":"铁路","py":"tiělù","sent":"周末，Alexa和她的团队坐铁路去乡下，体验乡村生活。","sent_en":"At the weekend, Alexa and her team took the railway to the countryside to experience rural life.","ex":"铁路 tiělù — railway · 坐铁路去乡下。 / took the railway to the countryside. (铁 is 3rd-tone tiě; 路 is 4th-tone lù. 铁路 = railway. 坐铁路 = to travel by rail.)"},{"t":"mc","q":"他们没有在小站____。","o":["铁路","停留","通行","通常"],"a":1,"say":"停留","py":"tíngliú","sent":"他们没有在小站停留。","sent_en":"They did not stop at the small station.","ex":"停留 tíngliú — to stay, to remain · 他们没有在小站停留。 / They did not stop at the small station. (停 is 2nd-tone tíng; 留 is 2nd-tone liú. 停留 = to stop and stay for a while. 通行 means to pass through.)"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"火车____早上出发。","o":["通常","通行","同一","统一"],"a":0,"say":"通常","py":"tōngcháng","sent":"火车通常早上出发，这条线路白天可以通行。","sent_en":"The train usually left in the morning, and this line was open during the day.","ex":"通常 tōngcháng — usual, common; usually · 火车通常早上出发。 / The train usually left in the morning. (通 is 1st-tone tōng; 常 is 2nd-tone cháng. 通常 = usually. 通行 tōngxíng means to pass through.)"},{"t":"mc","q":"这条线路白天可以____。","o":["通常","通行","同情","统计"],"a":1,"say":"通行","py":"tōngxíng","sent":"火车通常早上出发，这条线路白天可以通行。","sent_en":"The train usually left in the morning, and this line was open during the day.","ex":"通行 tōngxíng — to pass through · 这条线路白天可以通行。 / this line was open during the day. (通 is 1st-tone tōng; 行 is 2nd-tone xíng. 通行 = to be able to pass through, to be open to traffic. 通常 means usually.)"},{"t":"mc","q":"同学们在同一地点集合，____老师一起出发去运动场。","o":["同情","同一","同","统一"],"a":2,"say":"同","py":"tóng","sent":"同学们在同一地点集合，同老师一起出发去运动场。","sent_en":"The classmates gathered at the same place and set off for the sports ground together with the teacher.","ex":"同 tóng — same; together; with · 同老师一起出发去运动场。 / set off for the sports ground together with the teacher. (同 is 2nd-tone tóng. Here 同 is a preposition meaning with: 同老师一起 = together with the teacher. 同一 means identical, the same one.)"},{"t":"mc","q":"Alexa____这只兔子，担心它感到痛苦。","o":["通常","通行","统一","同情"],"a":3,"say":"同情","py":"tóngqíng","sent":"Alexa同情这只兔子，担心它感到痛苦。","sent_en":"Alexa felt sorry for this rabbit and worried that it was in pain.","ex":"同情 tóngqíng — to sympathize, to have compassion · Alexa同情这只兔子。 / Alexa felt sorry for this rabbit. (同 is 2nd-tone tóng; 情 is 2nd-tone qíng. 同情 = to sympathize with someone or an animal. 痛苦 means painful.)"},{"t":"mc","q":"同学们在____地点集合，同老师一起出发去运动场。","o":["同一","同情","统一","通常"],"a":0,"say":"同一","py":"tóngyī","sent":"同学们在同一地点集合，同老师一起出发去运动场。","sent_en":"The classmates gathered at the same place and set off for the sports ground together with the teacher.","ex":"同一 tóngyī — identical, the same · 同学们在同一地点集合。 / The classmates gathered at the same place. (同 is 2nd-tone tóng; 一 is 1st-tone yī. 同一地点 = the same place. 统一 means to unify.)"},{"t":"mc","q":"老师____了大家的成绩，并统一了评分规则。","o":["统一","统计","同情","通行"],"a":1,"say":"统计","py":"tǒngjì","sent":"老师统计了大家的成绩，并统一了评分规则。","sent_en":"The teacher tallied everyone's results and unified the marking rules.","ex":"统计 tǒngjì — to count, to tally · 老师统计了大家的成绩。 / The teacher tallied everyone's results. (统 is 3rd-tone tǒng; 计 is 4th-tone jì. 统计 = to count or collect numbers. 统一 tǒngyī means to unify.)"},{"t":"mc","q":"老师统计了大家的成绩，并____了评分规则。","o":["统计","同一","统一","同情"],"a":2,"say":"统一","py":"tǒngyī","sent":"老师统计了大家的成绩，并统一了评分规则。","sent_en":"The teacher tallied everyone's results and unified the marking rules.","ex":"统一 tǒngyī — to unify; unified · 并统一了评分规则。 / and unified the marking rules. (统 is 3rd-tone tǒng; 一 is 1st-tone yī. 统一 = to make things the same, to unify. 统计 means to tally. 同一 means the same one.)"}]},{"title":"五、默写 Dictation in context","hint":"type the Chinese word · 🔊","items":[{"t":"text","q":"tòngkǔ — painful","a":["痛苦"],"say":"痛苦","py":null,"sent":"Alexa同情这只兔子，担心它感到痛苦。","sent_en":"Alexa felt sorry for this rabbit and worried that it was in pain.","ex":"痛苦 tòngkǔ — painful · 担心它感到痛苦。 / worried that it was in pain. (痛 is 4th-tone tòng; 苦 is 3rd-tone kǔ. Write 痛苦. 痛 is the feeling of pain; 苦 is bitterness or suffering.)"},{"t":"text","q":"tóu — to throw, to cast","a":["投"],"say":"投","py":null,"sent":"有人把球投进了篮子。","sent_en":"Someone threw the ball into the basket.","ex":"投 tóu — to throw, to cast · 有人把球投进了篮子。 / Someone threw the ball into the basket. (投 is 2nd-tone tóu. 投进 = to throw into. 投入 tóurù means to put oneself into something, or to invest.)"},{"t":"text","q":"tóurù — to put into; absorbed; investment","a":["投入"],"say":"投入","py":null,"sent":"Alexa全身投入练习，想提升自己的体力。","sent_en":"Alexa threw herself into practice and wanted to improve her physical strength.","ex":"投入 tóurù — to invest, to put into; absorbed · Alexa全身投入练习。 / Alexa threw herself into practice. (投 is 2nd-tone tóu; 入 is 4th-tone rù. 全身投入 = to be fully absorbed. 投 alone means to throw.)"},{"t":"text","q":"tou — suffix used after nouns","a":["头"],"say":"头","py":null,"sent":"路边有一块大石头。","sent_en":"There was a big stone by the roadside.","ex":"头 tou — suffix used after nouns · 路边有一块大石头。 / There was a big stone by the roadside. (In 石头, 头 is a neutral-tone suffix tou, with no tone mark. Write 头. Examples: 石头 stone, 木头 wood.)"},{"t":"text","q":"tūchū — outstanding; to protrude","a":["突出"],"say":"突出","py":null,"sent":"她的表现很突出。","sent_en":"Her performance was outstanding.","ex":"突出 tūchū — to protrude; outstanding · 她的表现很突出。 / Her performance was outstanding. (突 is 1st-tone tū; 出 is 1st-tone chū. 突出 = standing out, outstanding. Write 突出.)"},{"t":"text","q":"túhuà — picture, drawing","a":["图画"],"say":"图画","py":null,"sent":"墙上贴着一张图画，图画旁边摆着几本图书。","sent_en":"A picture was stuck on the wall, and several books were placed beside the picture.","ex":"图画 túhuà — picture, drawing · 墙上贴着一张图画。 / A picture was stuck on the wall. (图 is 2nd-tone tú; 画 is 4th-tone huà. Write 图画. 图书 túshū means books.)"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"图书","o":["túshǔ","túshū","tǔshū","tùshū"],"a":1,"say":"图书","py":"túshū","sent":"墙上贴着一张图画，图画旁边摆着几本图书。","sent_en":"A picture was stuck on the wall, and several books were placed beside the picture.","ex":"图书 túshū — books · 图画旁边摆着几本图书。 / several books were placed beside the picture. (图 is 2nd-tone tú; 书 is 1st-tone shū. 2nd + 1st. 图书 = books. 图画 túhuà is a picture or drawing.)"},{"t":"mc","q":"土地","o":["tǔdī","túdì","tǔdì","tùdì"],"a":2,"say":"土地","py":"tǔdì","sent":"乡下有一大片土地，土地上种着土豆。","sent_en":"In the countryside there was a large area of land, and potatoes were grown on the land.","ex":"土地 tǔdì — land · 乡下有一大片土地。 / In the countryside there was a large area of land. (土 is 3rd-tone tǔ; 地 is 4th-tone dì. 3rd + 4th. 土地 = land. 土豆 tǔdòu is a potato.)"},{"t":"mc","q":"土豆","o":["tǔdóu","túdòu","tùdòu","tǔdòu"],"a":3,"say":"土豆","py":"tǔdòu","sent":"乡下有一大片土地，土地上种着土豆。","sent_en":"In the countryside there was a large area of land, and potatoes were grown on the land.","ex":"土豆 tǔdòu — potato · 土地上种着土豆。 / potatoes were grown on the land. (土 is 3rd-tone tǔ; 豆 is 4th-tone dòu. 3rd + 4th. 土豆 = potato. 土地 tǔdì is land.)"},{"t":"mc","q":"兔子","o":["tùzi","túzi","tǔzi","tūzi"],"a":0,"say":"兔子","py":"tùzi","sent":"一只兔子从土豆地边跑出来，样子很调皮。","sent_en":"A rabbit ran out from the edge of the potato field, and it looked very mischievous.","ex":"兔子 tùzi — rabbit · 一只兔子从土豆地边跑出来。 / A rabbit ran out from the edge of the potato field. (兔 is 4th-tone tù; 子 is neutral-tone zi, with no tone mark. 4th + neutral. 兔子 = rabbit.)"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"周末，Alexa和她的团队坐铁路去乡下，体验乡村生活。火车通常早上出发，这条线路白天可以通行。天空很蓝，天上飘着一团白云。他们没有在小站停留。这次作文的题目，是介绍自己的体会。老师说，写作时先不要提起考试，要写真实的感受。老师也鼓励大家提问。乡下有一大片土地，土地上种着土豆。一只兔子从土豆地边跑出来，样子很调皮。Alexa同情这只兔子，担心它感到痛苦。墙上贴着一张图画，图画旁边摆着几本图书。Alexa挑选了一本图书，又挑了一本故事书。她替生病的同学填好了一张表格。下午，跳高和跳远成了新的挑战。Alexa全身投入练习，想提升自己的体力。她的表现很突出。老师统计了大家的成绩，并统一了评分规则。同学们在同一地点集合，同老师一起出发去运动场。有人把球投进了篮子。晚饭后，桌上摆着甜品。团队里有人推荐了一种甜品。老师调整了晚上的活动时间，也把收音机的声音调小了一点。这次体验体现了团队合作。老师说，这次活动推动了同学之间的互相帮助，还推广了健康的户外运动。路边有一块大石头。","items":[{"t":"mc","q":"Alexa和谁坐铁路去哪里？火车通常什么时候出发？天空和天上怎样？他们在小站停留了吗？","o":["Alexa一个人坐汽车去城里。火车通常晚上出发。天空下雨，天上没有云。他们在小站停留了很久。","周末，Alexa和她的团队坐铁路去乡下，体验乡村生活。火车通常早上出发，这条线路白天可以通行。天空很蓝，天上飘着一团白云。他们没有在小站停留。","Alexa和老师坐飞机去海边。火车不开。天空是黑的。他们没有去乡下。"],"a":1,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"周末，Alexa和她的团队坐铁路去乡下，体验乡村生活。火车通常早上出发，这条线路白天可以通行。天空很蓝，天上飘着一团白云。他们没有在小站停留。 / At the weekend, Alexa and her team took the railway to the countryside to experience rural life. The train usually left in the morning, and this line was open during the day. The sky was very blue, and a white cloud was floating in the sky. They did not stop at the small station. (团队; 铁路; 体验; 通常; 通行; 天空; 天上; 团; 停留.)"},{"t":"mc","q":"这次作文的题目是什么？老师说写作时先不要提起什么？老师鼓励大家做什么？","o":["这次作文的题目，是介绍自己的体会。老师说，写作时先不要提起考试，要写真实的感受。老师也鼓励大家提问。","这次作文的题目是考试分数。老师说一定要提起考试。老师不让大家提问。","没有作文题目。老师让她写铁路。大家不能提问。"],"a":0,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"这次作文的题目，是介绍自己的体会。老师说，写作时先不要提起考试，要写真实的感受。老师也鼓励大家提问。 / The topic of this composition was to introduce one's own understanding. The teacher said that when writing, one should not bring up the exam first, but should write about real feelings. The teacher also encouraged everyone to ask questions. (题目; 体会; 提起; 提问.)"},{"t":"mc","q":"乡下有什么土地？土地上种着什么？兔子从哪里跑出来，样子怎样？Alexa对兔子怎样？","o":["乡下没有土地。土地上种着甜品。兔子在天上飞，样子很安静。Alexa不喜欢兔子。","土地上种着图书。兔子在铁路上睡觉。Alexa把兔子带走了。","乡下有一大片土地，土地上种着土豆。一只兔子从土豆地边跑出来，样子很调皮。Alexa同情这只兔子，担心它感到痛苦。"],"a":2,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"乡下有一大片土地，土地上种着土豆。一只兔子从土豆地边跑出来，样子很调皮。Alexa同情这只兔子，担心它感到痛苦。 / In the countryside there was a large area of land, and potatoes were grown on the land. A rabbit ran out from the edge of the potato field, and it looked very mischievous. Alexa felt sorry for this rabbit and worried that it was in pain. (土地; 土豆; 兔子; 调皮; 同情; 痛苦.)"},{"t":"mc","q":"墙上贴着什么？图画旁边有什么？Alexa挑选和挑了什么？她替谁做了什么？","o":["墙上贴着一张图画，图画旁边摆着几本图书。Alexa挑选了一本图书，又挑了一本故事书。她替生病的同学填好了一张表格。","墙上没有图画。图画旁边没有图书。Alexa没有挑选书。她没有替同学填表格。","墙上贴着一张地图。Alexa只挑了土豆。她替兔子填了表格。"],"a":0,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"墙上贴着一张图画，图画旁边摆着几本图书。Alexa挑选了一本图书，又挑了一本故事书。她替生病的同学填好了一张表格。 / A picture was stuck on the wall, and several books were placed beside the picture. Alexa selected one book, and also picked a storybook. She filled in a form on behalf of a classmate who was ill. (贴; 图画; 图书; 挑选; 挑; 替; 填.)"},{"t":"mc","q":"下午什么成了挑战？Alexa怎样练习？她的表现怎样？老师统计和统一了什么？同学们和谁出发？有人把球怎样？晚饭后有什么？谁推荐了甜品？老师调整和调了什么？这次体验体现了什么？活动推动和推广了什么？路边有什么？","o":["下午没有挑战。Alexa没有练习。她的表现很差。老师没有统计成绩。没有人投球。晚饭后没有甜品。路边没有石头。","下午，跳高和跳远成了新的挑战。Alexa全身投入练习，想提升自己的体力。她的表现很突出。老师统计了大家的成绩，并统一了评分规则。同学们在同一地点集合，同老师一起出发去运动场。有人把球投进了篮子。晚饭后，桌上摆着甜品。团队里有人推荐了一种甜品。老师调整了晚上的活动时间，也把收音机的声音调小了一点。这次体验体现了团队合作。老师说，这次活动推动了同学之间的互相帮助，还推广了健康的户外运动。路边有一块大石头。","下午只有跳远。Alexa去睡觉。老师取消了规则。同学们自己回家。甜品被兔子吃了。收音机坏了。"],"a":1,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"下午，跳高和跳远成了新的挑战。Alexa全身投入练习，想提升自己的体力。她的表现很突出。老师统计了大家的成绩，并统一了评分规则。同学们在同一地点集合，同老师一起出发去运动场。有人把球投进了篮子。晚饭后，桌上摆着甜品。团队里有人推荐了一种甜品。老师调整了晚上的活动时间，也把收音机的声音调小了一点。这次体验体现了团队合作。老师说，这次活动推动了同学之间的互相帮助，还推广了健康的户外运动。路边有一块大石头。 / In the afternoon, the high jump and the long jump became a new challenge. Alexa threw herself into practice and wanted to improve her physical strength. Her performance was outstanding. The teacher tallied everyone's results and unified the marking rules. The classmates gathered at the same place and set off for the sports ground together with the teacher. Someone threw the ball into the basket. After dinner, there were desserts on the table. Someone in the team recommended a dessert. The teacher adjusted the time of the evening activity, and also turned the radio down a little. This experience reflected teamwork. The teacher said this activity promoted mutual help among the classmates, and also spread healthy outdoor exercise. There was a big stone by the roadside. (跳高; 跳远; 挑战; 投入; 提升; 体力; 突出; 统计; 统一; 同一; 同; 投; 甜品; 推荐; 调整; 调; 体现; 推动; 推广; 头.)"}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
