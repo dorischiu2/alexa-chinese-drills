@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 14 Dec 2026 (HSK 5 · Day 32 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">14 Dec 2026 · Day 32 of a new cycle · New HSK 5 chunk 32 (形状–药品) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"形状","o":["shape, form","along; to follow; edge","to shake","academics, scholarship"],"a":0,"say":"形状","py":"xíngzhuàng","sent":"这块饼干的形状像一颗星星。","sent_en":"This biscuit is shaped like a star.","ex":"形状 xíngzhuàng — shape, form · 这块饼干的形状像一颗星星。 / This biscuit is shaped like a star."},{"t":"mc","q":"行走","o":["academics, scholarship","to walk","tooth","shape, form"],"a":1,"say":"行走","py":"xíngzǒu","sent":"雪太厚了，在路上行走很困难。","sent_en":"The snow is too thick; walking on the road is hard.","ex":"行走 xíngzǒu — to walk · 雪太厚了，在路上行走很困难。 / The snow is too thick; walking on the road is hard."},{"t":"mc","q":"幸运","o":["shape, form","academic year","luck; lucky, fortunate","ah, oh"],"a":2,"say":"幸运","py":"xìngyùn","sent":"我今天很幸运，在路上捡到了一支笔。","sent_en":"I was lucky today and found a pen on the road.","ex":"幸运 xìngyùn — luck; lucky, fortunate · 我今天很幸运，在路上捡到了一支笔。 / I was lucky today and found a pen on the road."},{"t":"mc","q":"性质","o":["tooth","luck; lucky, fortunate","to give a speech","nature, characteristic"],"a":3,"say":"性质","py":"xìngzhì","sent":"这两种东西的性质不一样。","sent_en":"The nature of these two things is different.","ex":"性质 xìngzhì — nature, characteristic · 这两种东西的性质不一样。 / The nature of these two things is different."},{"t":"mc","q":"修改","o":["to modify, to correct","rapid, quick","scholar","duck"],"a":0,"say":"修改","py":"xiūgǎi","sent":"老师请我把作文再修改一遍。","sent_en":"The teacher asked me to revise my composition once more.","ex":"修改 xiūgǎi — to modify, to correct · 老师请我把作文再修改一遍。 / The teacher asked me to revise my composition once more."},{"t":"mc","q":"修建","o":["serious, stern; to be serious","to build, to construct","to research and develop","luck; lucky, fortunate"],"a":1,"say":"修建","py":"xiūjiàn","sent":"政府准备在山上修建一条新公路。","sent_en":"The government plans to build a new road on the mountain.","ex":"修建 xiūjiàn — to build, to construct · 政府准备在山上修建一条新公路。 / The government plans to build a new road on the mountain."},{"t":"mc","q":"休闲","o":["discipline, subject","waist","leisure, to relax","tears"],"a":2,"say":"休闲","py":"xiūxián","sent":"周末我喜欢做一些休闲的活动。","sent_en":"At weekends I like some leisure activities.","ex":"休闲 xiūxián — leisure, to relax · 周末我喜欢做一些休闲的活动。 / At weekends I like some leisure activities."},{"t":"mc","q":"需","o":["duck","balcony","ah, oh","to need"],"a":3,"say":"需","py":"xū","sent":"做这个实验需一杯水和一些盐。","sent_en":"This experiment needs a cup of water and some salt.","ex":"需 xū — to need · 做这个实验需一杯水和一些盐。 / This experiment needs a cup of water and some salt."},{"t":"mc","q":"需求","o":["demand, need","balcony","to modify, to correct","tooth"],"a":0,"say":"需求","py":"xūqiú","sent":"现在市场对电动车的需求越来越大。","sent_en":"The market demand for electric cars is growing.","ex":"需求 xūqiú — demand, need · 现在市场对电动车的需求越来越大。 / The market demand for electric cars is growing."},{"t":"mc","q":"虚心","o":["academic year","modest, open-minded","duck","to modify, to correct"],"a":1,"say":"虚心","py":"xūxīn","sent":"他很虚心，常常向别人请教。","sent_en":"He is very open-minded and often asks others for advice.","ex":"虚心 xūxīn — modest, open-minded · 他很虚心，常常向别人请教。 / He is very open-minded and often asks others for advice."}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"to announce, to declare","o":["宣传","询问","选手","宣布"],"a":3,"say":"宣布","py":"xuānbù","sent":"校长宣布明天放假一天。","sent_en":"The headmaster announced a day off tomorrow.","ex":"宣布 xuānbù — to announce, to declare · 校长宣布明天放假一天。 / The headmaster announced a day off tomorrow."},{"t":"mc","q":"to promote, to publicize","o":["需求","宣布","训练","宣传"],"a":3,"say":"宣传","py":"xuānchuán","sent":"学校用海报宣传这次活动。","sent_en":"The school uses posters to promote this event.","ex":"宣传 xuānchuán — to promote, to publicize · 学校用海报宣传这次活动。 / The school uses posters to promote this event."},{"t":"mc","q":"contestant, player","o":["选手","学者","学分","学历"],"a":0,"say":"选手","py":"xuǎnshǒu","sent":"这位选手跑得非常快。","sent_en":"This contestant runs very fast.","ex":"选手 xuǎnshǒu — contestant, player · 这位选手跑得非常快。 / This contestant runs very fast."},{"t":"mc","q":"academic credit","o":["学年","学科","学术","学分"],"a":3,"say":"学分","py":"xuéfēn","sent":"这门课一共有三个学分。","sent_en":"This course is worth three credits.","ex":"学分 xuéfēn — credit, academic credit · 这门课一共有三个学分。 / This course is worth three credits."},{"t":"mc","q":"discipline, subject","o":["学分","学历","学科","学者"],"a":2,"say":"学科","py":"xuékē","sent":"我最喜欢的学科是科学。","sent_en":"My favourite subject is science.","ex":"学科 xuékē — discipline, subject · 我最喜欢的学科是科学。 / My favourite subject is science."},{"t":"mc","q":"educational background","o":["学术","学历","学年","学分"],"a":1,"say":"学历","py":"xuélì","sent":"这份工作要求大学以上学历。","sent_en":"This job requires a university-level educational background.","ex":"学历 xuélì — educational background · 这份工作要求大学以上学历。 / This job requires a university-level educational background."},{"t":"mc","q":"academic year","o":["学者","学科","学历","学年"],"a":3,"say":"学年","py":"xuénián","sent":"新的学年从九月开始。","sent_en":"The new academic year begins in September.","ex":"学年 xuénián — academic year · 新的学年从九月开始。 / The new academic year begins in September."}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"他经常参加国际____会议。","o":["学术","学科","学历","学分"],"a":0,"say":"学术","py":"xuéshù","sent":"他经常参加国际学术会议。","sent_en":"He often attends international academic conferences.","ex":"学术 xuéshù — academics, scholarship · 他经常参加国际学术会议。 / He often attends international academic conferences."},{"t":"mc","q":"这位____研究中国历史。","o":["学年","选手","学者","学术"],"a":2,"say":"学者","py":"xuézhě","sent":"这位学者研究中国历史。","sent_en":"This scholar studies Chinese history.","ex":"学者 xuézhě — scholar · 这位学者研究中国历史。 / This scholar studies Chinese history."},{"t":"mc","q":"夏天我最爱吃一根冰凉的____。","o":["牙齿","鸭子","雪糕","药品"],"a":2,"say":"雪糕","py":"xuěgāo","sent":"夏天我最爱吃一根冰凉的雪糕。","sent_en":"In summer I love a cold ice cream bar best.","ex":"雪糕 xuěgāo — ice cream · 夏天我最爱吃一根冰凉的雪糕。 / In summer I love a cold ice cream bar best."},{"t":"mc","q":"她礼貌地____路人怎么去车站。","o":["询问","宣传","宣布","寻找"],"a":0,"say":"询问","py":"xúnwèn","sent":"她礼貌地询问路人怎么去车站。","sent_en":"She politely asked a passer-by how to get to the station.","ex":"询问 xúnwèn — to inquire, to ask · 她礼貌地询问路人怎么去车站。 / She politely asked a passer-by how to get to the station."},{"t":"mc","q":"小狗正在花园里____它的球。","o":["训练","行走","询问","寻找"],"a":3,"say":"寻找","py":"xúnzhǎo","sent":"小狗正在花园里寻找它的球。","sent_en":"The puppy is looking for its ball in the garden.","ex":"寻找 xúnzhǎo — to look for, to seek · 小狗正在花园里寻找它的球。 / The puppy is looking for its ball in the garden."},{"t":"mc","q":"运动员每天都要____三个小时。","o":["修建","迅速","需求","训练"],"a":3,"say":"训练","py":"xùnliàn","sent":"运动员每天都要训练三个小时。","sent_en":"Athletes must train for three hours every day.","ex":"训练 xùnliàn — to train · 运动员每天都要训练三个小时。 / Athletes must train for three hours every day."}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"政府准备在山上____一条新公路。","o":["修建","修改","休闲","形状"],"a":0,"say":"修建","py":"xiūjiàn","sent":"政府准备在山上修建一条新公路。","sent_en":"The government plans to build a new road on the mountain.","ex":"修建 xiūjiàn — to build, to construct · 政府准备在山上修建一条新公路。 / The government plans to build a new road on the mountain. (修建 = to build; 修改 = to revise)"},{"t":"mc","q":"我们____着河边慢慢地走。","o":["沿","延长","眼","严肃"],"a":0,"say":"沿","py":"yán","sent":"我们沿着河边慢慢地走。","sent_en":"We walked slowly along the river.","ex":"沿 yán — along; to follow; edge · 我们沿着河边慢慢地走。 / We walked slowly along the river. (沿 yán = along; 延长 = to extend)"},{"t":"mc","q":"科学家成功____出一种新药。","o":["演讲","研发","研制","延长"],"a":2,"say":"研制","py":"yánzhì","sent":"科学家成功研制出一种新药。","sent_en":"Scientists successfully developed a new medicine.","ex":"研制 yánzhì — to research and develop · 科学家成功研制出一种新药。 / Scientists successfully developed a new medicine. (研制 / 研发 both = to develop (research))"},{"t":"mc","q":"这件衣服的____很特别。","o":["性质","需求","样式","形状"],"a":2,"say":"样式","py":"yàngshì","sent":"这件衣服的样式很特别。","sent_en":"The style of this garment is special.","ex":"样式 yàngshì — style, pattern · 这件衣服的样式很特别。 / The style of this garment is special. (样式 = style, pattern; 形状 = shape)"},{"t":"mc","q":"____要放在小孩拿不到的地方。","o":["药品","牙齿","鸭子","雪糕"],"a":0,"say":"药品","py":"yàopǐn","sent":"药品要放在小孩拿不到的地方。","sent_en":"Medicine should be kept where children can't reach it.","ex":"药品 yàopǐn — medicine, pharmaceutical · 药品要放在小孩拿不到的地方。 / Medicine should be kept where children can't reach it. (药品 = medicine)"},{"t":"mc","q":"____你提醒我，我就忘了。","o":["要不是","需求","虚心","要不"],"a":0,"say":"要不是","py":"yàobúshì","sent":"要不是你提醒我，我就忘了。","sent_en":"If it weren't for your reminder, I would have forgotten.","ex":"要不是 yàobúshì — if it were not for · 要不是你提醒我，我就忘了。 / If it weren't for your reminder, I would have forgotten. (要不是 = if it were not for)"},{"t":"mc","q":"你先坐一会儿，____我们去喝杯茶？","o":["要不","需","要不是","沿"],"a":0,"say":"要不","py":"yàobù","sent":"你先坐一会儿，要不我们去喝杯茶？","sent_en":"Sit for a while—or else shall we go for a cup of tea?","ex":"要不 yàobù — otherwise, or else · 你先坐一会儿，要不我们去喝杯茶？ / Sit for a while—or else shall we go for a cup of tea? (要不 = otherwise / or else)"}]},{"title":"五、默写 Dictation in context","hint":"type the Chinese word · 🔊","items":[{"t":"text","q":"xùnsù — rapid, quick","a":["迅速"],"say":"迅速","py":null,"sent":"消防员迅速赶到了现场。","sent_en":"The firefighters quickly arrived at the scene.","ex":"迅速 xùnsù — rapid, quick · 消防员迅速赶到了现场。 / The firefighters quickly arrived at the scene."},{"t":"text","q":"yājīn — deposit","a":["押金"],"say":"押金","py":null,"sent":"租房子要先交一千元押金。","sent_en":"To rent a flat you must first pay a 1,000-yuan deposit.","ex":"押金 yājīn — deposit · 租房子要先交一千元押金。 / To rent a flat you must first pay a 1,000-yuan deposit."},{"t":"text","q":"yāzi — duck","a":["鸭子"],"say":"鸭子","py":null,"sent":"池塘里有几只鸭子在游泳。","sent_en":"A few ducks are swimming in the pond.","ex":"鸭子 yāzi — duck · 池塘里有几只鸭子在游泳。 / A few ducks are swimming in the pond."},{"t":"text","q":"yáchǐ — tooth","a":["牙齿"],"say":"牙齿","py":null,"sent":"吃完糖要好好刷牙，保护牙齿。","sent_en":"After eating sweets, brush well to protect your teeth.","ex":"牙齿 yáchǐ — tooth · 吃完糖要好好刷牙，保护牙齿。 / After eating sweets, brush well to protect your teeth."},{"t":"text","q":"yáncháng — to extend, to prolong","a":["延长"],"say":"延长","py":null,"sent":"学校决定延长图书馆的开放时间。","sent_en":"The school decided to extend the library's opening hours.","ex":"延长 yáncháng — to extend, to prolong · 学校决定延长图书馆的开放时间。 / The school decided to extend the library's opening hours."},{"t":"text","q":"yánsù — serious, stern; to be serious","a":["严肃"],"say":"严肃","py":null,"sent":"老师的表情很严肃。","sent_en":"The teacher's expression is very serious.","ex":"严肃 yánsù — serious, stern; to be serious · 老师的表情很严肃。 / The teacher's expression is very serious."}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"研发","o":["yǎnfā","yánfà","yánfǎ","yánfā"],"a":3,"say":"研发","py":"yánfā","sent":"这家公司正在研发一种新手机。","sent_en":"This company is developing a new phone.","ex":"研发 yánfā — to research and develop · 这家公司正在研发一种新手机。 / This company is developing a new phone."},{"t":"mc","q":"演讲","o":["yǎnjiàng","yánjiǎng","yǎnjiāng","yǎnjiǎng"],"a":3,"say":"演讲","py":"yǎnjiǎng","sent":"明天我要在全班同学面前演讲。","sent_en":"Tomorrow I will give a speech in front of the class.","ex":"演讲 yǎnjiǎng — to give a speech · 明天我要在全班同学面前演讲。 / Tomorrow I will give a speech in front of the class."},{"t":"mc","q":"眼泪","o":["yǎnlěi","yǎnlèi","yánlèi","yǎnléi"],"a":1,"say":"眼泪","py":"yǎnlèi","sent":"听到这个好消息，她高兴得流下了眼泪。","sent_en":"On hearing the good news, she was so happy that she shed tears.","ex":"眼泪 yǎnlèi — tears · 听到这个好消息，她高兴得流下了眼泪。 / On hearing the good news, she was so happy that she shed tears."},{"t":"mc","q":"阳台","o":["yǎngtái","yángtǎi","yàngtái","yángtái"],"a":3,"say":"阳台","py":"yángtái","sent":"我家的阳台上种了很多花。","sent_en":"We grow many flowers on our balcony.","ex":"阳台 yángtái — balcony · 我家的阳台上种了很多花。 / We grow many flowers on our balcony."}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"过年了，Alexa收到了一些压岁钱。她打开红包，说：“呀，真多！”她高兴得眼都笑弯了。她弯下腰，抱起小狗。小狗摇着尾巴，轻轻地咬着她的袖子。","items":[{"t":"mc","q":"Alexa收到了什么？","o":["压岁钱","一些药品","一本书","一个玩具"],"a":0,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"Alexa收到了一些压岁钱。 / Alexa received some lucky money. (压岁钱 yāsuìqián)"},{"t":"mc","q":"她打开红包后说什么？","o":["呀，真冷！","呀，真多！","呀，真大！","呀，真少！"],"a":1,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"她说：“呀，真多！” / She said, “Oh, so much!” (呀 ya = oh)"},{"t":"mc","q":"她的眼怎么了？","o":["睁大了","哭红了","笑弯了","闭上了"],"a":2,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"她高兴得眼都笑弯了。 / She was so happy her eyes crinkled with laughter. (眼 yǎn = eye)"},{"t":"mc","q":"她弯下腰做什么？","o":["抱起小狗","开门","洗手","捡起书"],"a":0,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"她弯下腰，抱起小狗。 / She bent down (腰 yāo = waist) and picked up the puppy."},{"t":"mc","q":"小狗在做什么？","o":["喝水","睡觉","跑步","摇着尾巴"],"a":3,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"小狗摇着尾巴，轻轻地咬着她的袖子。 / The puppy wagged (摇 yáo) its tail and gently bit (咬 yǎo) her sleeve."}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
