@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alexa 中文练习 – 21 Dec 2026 (HSK 5 · Day 39 · new cycle)</title>
+<!-- Daily-drill template: each target word = 字 + pinyin + 🔊 + 例句(CN) + English translation; Web Speech zh-CN. See README.md -->
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;font-size:20px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+h1{font-size:1.4em;margin:.3em 0 0}
+.sub{color:#666;font-size:.8em;margin-bottom:1em}
+#timer{position:sticky;top:0;background:#fff;border-radius:12px;padding:8px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:.85em;z-index:5;display:flex;justify-content:space-between}
+section{background:#fff;border-radius:16px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{font-size:1.1em;margin:.2em 0 .5em}
+h2 small{font-weight:normal;color:#777;font-size:.7em}
+.item{padding:10px 8px;margin:8px 0;border-radius:12px;border:2px solid transparent}
+.q{margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.q .qw{font-weight:600;font-size:1.15em}
+.q .py{color:#64748b;font-size:.85em;font-weight:normal}
+.exbox{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 12px;margin:6px 0 10px;width:100%}
+.ex-cn{font-size:1.05em;margin-bottom:4px}
+.ex-en{color:#475569;font-size:.88em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.optwrap{display:inline-flex;align-items:center;gap:4px}
+.opt{font-size:1em;padding:10px 16px;border-radius:12px;border:2px solid #c9d4e3;background:#f8fbff;cursor:pointer;min-width:64px;font-family:inherit}
+.opt.sel{background:#3b82f6;color:#fff;border-color:#3b82f6}
+input.txt{font-size:1.1em;padding:8px 12px;border:2px solid #c9d4e3;border-radius:12px;width:10em;max-width:100%;font-family:inherit}
+.passage{background:#fffbea;border-left:5px solid #f5c542;padding:10px 14px;border-radius:8px;font-size:1.05em}
+.pass-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.item.ok{border-color:#22c55e;background:#effdf3}
+.item.bad{border-color:#ef4444;background:#fef1f1}
+.fb{margin-top:6px;font-size:.85em;display:none}
+.item.ok .fb,.item.bad .fb{display:block}
+.item.ok .fb{color:#15803d}.item.bad .fb{color:#b91c1c}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.big{font-size:1.1em;padding:14px 24px;border:none;border-radius:14px;background:#16a34a;color:#fff;cursor:pointer;font-family:inherit}
+.big.sec{background:#64748b}
+#result{display:none;font-size:1.2em;text-align:center;background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.locked .opt,.locked input.txt{pointer-events:none}
+.say{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:2px solid #93c5fd;background:#eff6ff;color:#1d4ed8;font-size:1.05em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;font-family:inherit;line-height:1;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.say:disabled{opacity:.45;cursor:default}
+.say.sm{width:32px;height:32px;font-size:.9em;border-width:1.5px}
+.say:active:not(:disabled){background:#dbeafe}
+.tip{font-size:.75em;color:#64748b;margin:.4em 0 0}
+</style>
+<!-- PWA-HEAD -->
+<meta name="theme-color" content="#3b82f6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="中文练习">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<!-- /PWA-HEAD -->
+</head>
+<body>
+<!-- PWA-BAR -->
+<style>
+.pwa-bar{display:flex;align-items:center;gap:8px;background:#eef3f9;border-bottom:1px solid #dbe4ef;padding:6px 10px;padding-top:max(6px,env(safe-area-inset-top));font-family:-apple-system,"PingFang SC","Microsoft YaHei",Arial,sans-serif}
+.pwa-bar a{display:inline-flex;align-items:center;gap:6px;color:#1d4ed8;text-decoration:none;font-size:16px;font-weight:600;padding:8px 10px;border-radius:10px;min-height:44px;box-sizing:border-box}
+.pwa-bar a:active{background:#dbeafe}
+</style>
+<nav class="pwa-bar" aria-label="App navigation"><a href="../index.html">← 练习首页</a></nav>
+<!-- /PWA-BAR -->
+
+<div class="wrap">
+<h1>Alexa 中文练习 🌟 New HSK 5</h1>
+<div class="sub">21 Dec 2026 · Day 39 of the new cycle · Review pass: New HSK 5 chunk 1 (哎–本) · pinyin + 🔊 Putonghua · about 15 minutes · 45 questions<br>
+The New HSK 5 list was finished on Day 38, so today starts a review pass from the beginning of the list, with new example sentences. Each word has a short Chinese example and English translation. Tap 🔊 to hear. Answers stay hidden until Check. Light textbook review: 傍晚 包括.</div>
+<div id="timer"><span>⏱ <span id="clock">0:00</span></span><span id="prog"></span></div>
+<div id="quiz"></div>
+<div class="btns"><button class="big" id="check">✅ Check answers</button><button class="big sec" id="reset">↺ Try again</button></div>
+<div id="result"></div>
+</div>
+<script>
+var SECTIONS=[{"title":"一、看例句选意思 Meaning in context","hint":"read the sentence, tap the English meaning · 🔊","items":[{"t":"mc","q":"爱护","o":["to cherish, to take good care of","back, the back of the body; to carry on the back, to bear, to recite from memory; out-of-the-way, remote","hey, oh","evening, dusk"],"a":0,"say":"爱护","py":"àihù","sent":"我们要爱护学校的图书。","sent_en":"We should take good care of the school's books.","ex":"爱护 àihù — to cherish, to take good care of · 我们要爱护学校的图书。 / We should take good care of the school's books. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"安慰","o":["oh my, ah","to comfort, to console; comforting","seatbelt","treasure, baby"],"a":1,"say":"安慰","py":"ānwèi","sent":"小狗生病了，妹妹难过地抱着它，我安慰她说会好起来的。","sent_en":"The puppy was ill, and my little sister held it sadly; I comforted her, saying it would get better.","ex":"安慰 ānwèi — to comfort, to console; comforting · 小狗生病了，妹妹难过地抱着它，我安慰她说会好起来的。 / The puppy was ill, and my little sister held it sadly; I comforted her, saying it would get better. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"安装","o":["to wrap; parcel, package","to complain","to install, to set up","to stay up late"],"a":2,"say":"安装","py":"ānzhuāng","sent":"工人来家里安装新的电灯。","sent_en":"The workers came to the house to install new lights.","ex":"安装 ānzhuāng — to install, to set up · 工人来家里安装新的电灯。 / The workers came to the house to install new lights. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"熬夜","o":["to retain, to keep","to complain","to preserve, to save","to stay up late"],"a":3,"say":"熬夜","py":"áoyè","sent":"晚上熬夜对身体不好。","sent_en":"Staying up late at night is bad for your health.","ex":"熬夜 áoyè — to stay up late · 晚上熬夜对身体不好。 / Staying up late at night is bad for your health. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"把握","o":["to grasp, to hold; certainty","insurance; safe, secure","background","to pack, to package; packaging"],"a":0,"say":"把握","py":"bǎwò","sent":"这次考试我很有把握。","sent_en":"I am quite confident about this exam.","ex":"把握 bǎwò — to grasp, to hold; certainty · 这次考试我很有把握。 / I am quite confident about this exam. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"安全带","o":["oh my, ah","seatbelt","to pack, to package; packaging","insurance; safe, secure"],"a":1,"say":"安全带","py":"ānquándài","sent":"坐汽车时，一定要系好安全带。","sent_en":"When riding in a car, you must fasten your seatbelt.","ex":"安全带 ānquándài — seatbelt · 坐汽车时，一定要系好安全带。 / When riding in a car, you must fasten your seatbelt. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"保质期","o":["to retain, to keep","back, the back of the body; to carry on the back, to bear, to recite from memory; out-of-the-way, remote","shelf life, expiration date","thin"],"a":2,"say":"保质期","py":"bǎozhìqī","sent":"这瓶牛奶已经过了保质期。","sent_en":"This bottle of milk is already past its shelf life.","ex":"保质期 bǎozhìqī — shelf life, expiration date · 这瓶牛奶已经过了保质期。 / This bottle of milk is already past its shelf life. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"报警","o":["to include","to wrap; parcel, package","shelf life, expiration date","to report to the police"],"a":3,"say":"报警","py":"bàojǐng","sent":"看到有人偷东西，他马上报警了。","sent_en":"When he saw someone stealing, he called the police at once.","ex":"报警 bàojǐng — to report to the police · 看到有人偷东西，他马上报警了。 / When he saw someone stealing, he called the police at once. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"暴雨","o":["torrential rain, rainstorm","peaceful, calm; to pacify, to comfort","to report; report","originally; this, current"],"a":0,"say":"暴雨","py":"bàoyǔ","sent":"下暴雨的时候，最好不要出门。","sent_en":"When there is a rainstorm, it is best not to go out.","ex":"暴雨 bàoyǔ — torrential rain, rainstorm · 下暴雨的时候，最好不要出门。 / When there is a rainstorm, it is best not to go out. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"抱怨","o":["white; in vain, for nothing","to complain","torrential rain, rainstorm","to preserve, to save"],"a":1,"say":"抱怨","py":"bàoyuàn","sent":"天气这么热，可是没有人抱怨。","sent_en":"The weather was so hot, but nobody complained.","ex":"抱怨 bàoyuàn — to complain · 天气这么热，可是没有人抱怨。 / The weather was so hot, but nobody complained. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"}]},{"title":"二、根据意思选词 Choose the word","hint":"tap the Chinese word that matches · 🔊","items":[{"t":"mc","q":"background","o":["背后","被子","背","背景"],"a":3,"say":"背景","py":"bèijǐng","sent":"这张照片的背景是蓝天和大海。","sent_en":"The background of this photo is the blue sky and the sea.","ex":"背景 bèijǐng — background · 这张照片的背景是蓝天和大海。 / The background of this photo is the blue sky and the sea. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"to wrap; parcel, package","o":["包括","包装","包含","包裹"],"a":3,"say":"包裹","py":"bāoguǒ","sent":"快递员给我送来了一个包裹。","sent_en":"The courier delivered a parcel to me.","ex":"包裹 bāoguǒ — to wrap; parcel, package · 快递员给我送来了一个包裹。 / The courier delivered a parcel to me. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"to contain","o":["包含","包括","包裹","保持"],"a":0,"say":"包含","py":"bāohán","sent":"这本书包含很多有趣的故事。","sent_en":"This book contains many interesting stories.","ex":"包含 bāohán — to contain · 这本书包含很多有趣的故事。 / This book contains many interesting stories. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"security guard","o":["保存","保险","宝贵","保安"],"a":3,"say":"保安","py":"bǎo’ān","sent":"学校门口的保安认识每一个同学。","sent_en":"The security guard at the school gate knows every student.","ex":"保安 bǎo’ān — to ensure safety; security guard · 学校门口的保安认识每一个同学。 / The security guard at the school gate knows every student. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"treasure, baby","o":["宝","宝贵","宝贝","保安"],"a":2,"say":"宝贝","py":"bǎobèi","sent":"这张照片是奶奶最喜欢的宝贝。","sent_en":"This photo is Grandma's favourite treasure.","ex":"宝贝 bǎobèi — treasure, baby · 这张照片是奶奶最喜欢的宝贝。 / This photo is Grandma's favourite treasure. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"insurance; safe, secure","o":["保留","保险","保安","保存"],"a":1,"say":"保险","py":"bǎoxiǎn","sent":"出国以前，爸爸买了一份旅行保险。","sent_en":"Before going abroad, Dad bought travel insurance.","ex":"保险 bǎoxiǎn — insurance; safe, secure · 出国以前，爸爸买了一份旅行保险。 / Before going abroad, Dad bought travel insurance. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"evening, dusk","o":["背后","半夜","背景","傍晚"],"a":3,"say":"傍晚","py":"bàngwǎn","sent":"傍晚的时候，我们一起去公园散步。","sent_en":"In the evening, we went for a walk in the park together.","ex":"傍晚 bàngwǎn — evening, dusk · 傍晚的时候，我们一起去公园散步。 / In the evening, we went for a walk in the park together. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"}]},{"title":"三、填空 Fill the blank","hint":"choose the word that fits the blank · 🔊","items":[{"t":"mc","q":"过马路时，请和前面的人____距离。","o":["保持","保存","保护","保留"],"a":0,"say":"保持","py":"bǎochí","sent":"过马路时，请和前面的人____距离。","sent_en":"When crossing the road, please keep a distance from the person in front.","ex":"保持 bǎochí — to keep, to maintain · 过马路时，请和前面的人保持距离。 / When crossing the road, please keep a distance from the person in front. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"请把这些文件____在电脑里。","o":["保留","保持","保存","保险"],"a":2,"say":"保存","py":"bǎocún","sent":"请把这些文件____在电脑里。","sent_en":"Please save these files on the computer.","ex":"保存 bǎocún — to preserve, to save · 请把这些文件保存在电脑里。 / Please save these files on the computer. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"大家的意见都很____。","o":["保存","宝贝","宝贵","保留"],"a":2,"say":"宝贵","py":"bǎoguì","sent":"大家的意见都很____。","sent_en":"Everyone's opinions are very valuable.","ex":"宝贵 bǎoguì — precious, valuable · 大家的意见都很宝贵。 / Everyone's opinions are very valuable. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"这张票请____好，进门时要用。","o":["保留","宝贵","保存","保持"],"a":0,"say":"保留","py":"bǎoliú","sent":"这张票请____好，进门时要用。","sent_en":"Please keep this ticket safe; you will need it when you go in.","ex":"保留 bǎoliú — to retain, to keep · 这张票请保留好，进门时要用。 / Please keep this ticket safe; you will need it when you go in. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"新同学明天来学校____。","o":["报告","报警","报道","报到"],"a":3,"say":"报到","py":"bàodào","sent":"新同学明天来学校____。","sent_en":"The new student will come to school to register tomorrow.","ex":"报到 bàodào — to report for duty, to check in · 新同学明天来学校报到。 / The new student will come to school to register tomorrow. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"mc","q":"这盒月饼的____很漂亮。","o":["包含","包裹","包括","包装"],"a":3,"say":"包装","py":"bāozhuāng","sent":"这盒月饼的____很漂亮。","sent_en":"The packaging of this box of mooncakes is very beautiful.","ex":"包装 bāozhuāng — to pack, to package; packaging · 这盒月饼的包装很漂亮。 / The packaging of this box of mooncakes is very beautiful. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"}]},{"title":"四、易混词 Look-alikes in sentences","hint":"choose the word that fits · 🔊","items":[{"t":"mc","q":"电视里正在____这次运动会。","o":["报道","报到","报告","报警"],"a":0,"say":"报道","py":"bàodào","sent":"电视里正在____这次运动会。","sent_en":"The television is reporting on this sports meeting.","ex":"报道 bàodào — to report news; news report · 电视里正在报道这次运动会。 / The television is reporting on this sports meeting. (报道 bàodào = to report news; 报到 bàodào = to check in, to register (same sound, different meaning))"},{"t":"mc","q":"请把你的研究____交给老师。","o":["报告","报道","报警","报到"],"a":0,"say":"报告","py":"bàogào","sent":"请把你的研究____交给老师。","sent_en":"Please hand your research report to the teacher.","ex":"报告 bàogào — to report; report · 请把你的研究报告交给老师。 / Please hand your research report to the teacher. (研究报告 = research report)"},{"t":"mc","q":"房子____有一棵很高的树。","o":["背","背景","背后","被子"],"a":2,"say":"背后","py":"bèihòu","sent":"房子____有一棵很高的树。","sent_en":"Behind the house there is a very tall tree.","ex":"背后 bèihòu — behind, at the back · 房子背后有一棵很高的树。 / Behind the house there is a very tall tree. (房子背后 = behind the house; 背景 = background)"},{"t":"mc","q":"我们要带的东西____水、面包和水果。","o":["包装","包裹","包括","包含"],"a":2,"say":"包括","py":"bāokuò","sent":"我们要带的东西____水、面包和水果。","sent_en":"The things we need to bring include water, bread and fruit.","ex":"包括 bāokuò — to include · 我们要带的东西包括水、面包和水果。 / The things we need to bring include water, bread and fruit. (包括 = to include (lists things); 包含 = to contain)"},{"t":"mc","q":"____，外面突然刮起了大风。","o":["半夜","傍晚","白天","背后"],"a":0,"say":"半夜","py":"bànyè","sent":"____，外面突然刮起了大风。","sent_en":"At midnight, a strong wind suddenly started blowing outside.","ex":"半夜 bànyè — midnight; the middle of the night · 半夜，外面突然刮起了大风。 / At midnight, a strong wind suddenly started blowing outside. (半夜 bànyè = midnight)"},{"t":"mc","q":"他不在家，我们____跑了一趟。","o":["白","宝","保","薄"],"a":0,"say":"白","py":"bái","sent":"他不在家，我们____跑了一趟。","sent_en":"He was not at home, so we made the trip for nothing.","ex":"白 bái — white; in vain, for nothing · 他不在家，我们白跑了一趟。 / He was not at home, so we made the trip for nothing. (白跑一趟 = to make a trip for nothing (白 = in vain))"},{"t":"mc","q":"天____了，请把灯打开。","o":["暗","唉","安","熬"],"a":0,"say":"暗","py":"àn","sent":"天____了，请把灯打开。","sent_en":"It has got dark; please turn on the light.","ex":"暗 àn — dark · 天暗了，请把灯打开。 / It has got dark; please turn on the light. (天暗了 = it has got dark)"}]},{"title":"五、默写 Dictation in context","hint":"listen 🔊 and type the Chinese word · 🔊","items":[{"t":"text","q":"āi — hey, oh","a":["哎"],"say":"哎","py":null,"sent":"____，你怎么现在才来？","sent_en":"Hey, why are you only coming now?","ex":"哎 āi — hey, oh · 哎，你怎么现在才来？ / Hey, why are you only coming now? (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"text","q":"āiyā — oh my, ah","a":["哎呀"],"say":"哎呀","py":null,"sent":"____，我忘了带作业本！","sent_en":"Oh my, I forgot to bring my exercise book!","ex":"哎呀 āiyā — oh my, ah · 哎呀，我忘了带作业本！ / Oh my, I forgot to bring my exercise book! (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"text","q":"ài — alas, oh","a":["唉"],"say":"唉","py":null,"sent":"____，今天的比赛我们输了。","sent_en":"Alas, we lost today's match.","ex":"唉 ài — alas, oh · 唉，今天的比赛我们输了。 / Alas, we lost today's match. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"text","q":"báo — thin","a":["薄"],"say":"薄","py":null,"sent":"这件衣服太____了，冬天穿会冷。","sent_en":"This piece of clothing is too thin; it would be cold to wear in winter.","ex":"薄 báo — thin · 这件衣服太薄了，冬天穿会冷。 / This piece of clothing is too thin; it would be cold to wear in winter. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"text","q":"bǎo — treasure, precious","a":["宝"],"say":"宝","py":null,"sent":"这块绿色的石头是一件____。","sent_en":"This green stone is a treasure.","ex":"宝 bǎo — treasure, precious · 这块绿色的石头是一件宝。 / This green stone is a treasure. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"},{"t":"text","q":"bèizi — blanket, quilt","a":["被子"],"say":"被子","py":null,"sent":"天气冷了，晚上要盖厚一点儿的____。","sent_en":"The weather has turned cold; at night you should cover yourself with a thicker quilt.","ex":"被子 bèizi — blanket, quilt · 天气冷了，晚上要盖厚一点儿的被子。 / The weather has turned cold; at night you should cover yourself with a thicker quilt. (review pass 2 · first seen in new-cycle Day 1 (11 Nov))"}]},{"title":"六、声调 Tones","hint":"tap the correct pinyin · 🔊","items":[{"t":"mc","q":"安","o":["ǎn","ān","àn","án"],"a":1,"say":"安","py":null,"sent":"听到这个好消息，她的心终于安了下来。","sent_en":"When she heard the good news, her heart finally calmed down.","ex":"安 ān — peaceful, calm; to pacify, to comfort · 听到这个好消息，她的心终于安了下来。 / When she heard the good news, her heart finally calmed down. (安 ān = peaceful, calm (first tone); 暗 àn = dark (fourth tone))"},{"t":"mc","q":"保","o":["bào","báo","bǎo","bāo"],"a":2,"say":"保","py":null,"sent":"下大雨的时候，这把伞能保我们不被淋湿。","sent_en":"When it rains heavily, this umbrella can keep us from getting wet.","ex":"保 bǎo — to protect, to safeguard; guardian · 下大雨的时候，这把伞能保我们不被淋湿。 / When it rains heavily, this umbrella can keep us from getting wet. (保 bǎo = to protect (third tone); 薄 báo = thin (second tone))"},{"t":"mc","q":"背","o":["bēi","béi","bèi","běi"],"a":2,"say":"背","py":null,"sent":"走了一天山路，爷爷的背有点儿疼。","sent_en":"After walking on mountain paths all day, Grandpa's back hurt a little.","ex":"背 bèi — back, the back of the body; to carry on the back, to bear, to recite from memory; out-of-the-way, remote · 走了一天山路，爷爷的背有点儿疼。 / After walking on mountain paths all day, Grandpa's back hurt a little. (背 bèi = the back (fourth tone); 背 bēi = to carry on the back)"},{"t":"mc","q":"本","o":["bēn","bèn","běn","bén"],"a":2,"say":"本","py":null,"sent":"他本想去游泳，可是下雨了。","sent_en":"He originally wanted to go swimming, but it rained.","ex":"本 běn — originally; this, current · 他本想去游泳，可是下雨了。 / He originally wanted to go swimming, but it rained. (本 běn = originally (third tone))"}]},{"title":"七、阅读 Reading","hint":"🔊 listen to the passage, then tap","passage":"星期六傍晚，Alexa和妈妈坐汽车去奶奶家，上车后她们系好安全带。哎呀，车刚开，天就暗了，外面下起了暴雨。唉，今天的天气真不好！妈妈安慰Alexa：“别怕，我们很快就到了。”妈妈握着她的手，Alexa心里慢慢安了下来。到了奶奶家，保安帮她们开门。哎，奶奶已经在门口等她们了！奶奶说：“我本想去接你们，可是雨太大了。”奶奶身后的桌子上放着一个包裹，包装很漂亮，桌子背后是一面墙。包裹里包含一本书，里面有许多小故事。Alexa打开书，第一页的背景是蓝天和大海。书里说，一块绿色的石头是一件宝，小朋友要爱护它。奶奶又拿出一个宝贝：一张她小时候的照片。奶奶说：“这张照片我保存了很多年，它对我很宝贵。”晚饭后，电视里正在报道新闻，说明天上午新同学会来学校报到。Alexa说：“我要把研究报告保存好，星期一交给老师。”半夜，雨停了。奶奶给Alexa拿来一床厚被子，因为Alexa的衣服太薄了。Alexa说：“谢谢奶奶，我明天一定不熬夜。”星期日早上，奶奶发现一瓶牛奶过了保质期，只好白跑一趟去商店再买。回来时，爷爷说他的背有点儿疼。大家的意见都很宝贵，最后决定在家休息。Alexa把车票保留好，还买了旅行保险。爸爸在客厅安装新灯。出门前，Alexa检查要带的东西，包括水和面包。她对这次考试很有把握，也没有抱怨。如果遇到危险，要马上报警。大家保持安静，开开心心地回家了。","items":[{"t":"mc","q":"Alexa和妈妈是什么时候出发的？","o":["傍晚","中午","半夜","早上"],"a":0,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"星期六傍晚，Alexa和妈妈坐汽车去奶奶家。 / They set off on Saturday evening. (傍晚 bàngwǎn = evening, dusk)"},{"t":"mc","q":"奶奶为什么没有去接她们？","o":["她忘了","雨太大了","她在商店","她生病了"],"a":1,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"我本想去接你们，可是雨太大了。 / I originally wanted to pick you up, but the rain was too heavy. (本 běn = originally)"},{"t":"mc","q":"电视里正在报道什么？","o":["下星期要考试","今天晚上有音乐会","明天上午新同学会来学校报到","商店要关门了"],"a":2,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"电视里正在报道新闻，说明天上午新同学会来学校报到。 / The TV news said the new students would come to school to register tomorrow morning. (报道 = to report news; 报到 = to register)"},{"t":"mc","q":"奶奶为什么给Alexa拿来一床厚被子？","o":["Alexa的衣服太薄了","被子是新买的","Alexa要去游泳","被子很漂亮"],"a":0,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"奶奶给Alexa拿来一床厚被子，因为Alexa的衣服太薄了。 / Grandma brought Alexa a thick quilt because Alexa's clothes were too thin. (薄 báo = thin; 被子 bèizi = quilt)"},{"t":"mc","q":"奶奶为什么白跑一趟去商店？","o":["她忘了带钱","商店关门了","她想买被子","一瓶牛奶过了保质期"],"a":3,"say":null,"py":null,"sent":null,"sent_en":null,"ex":"奶奶发现一瓶牛奶过了保质期，只好白跑一趟去商店再买。 / Grandma found a bottle of milk past its shelf life, so she had to go to the shop again. (白 = in vain; 保质期 = shelf life)"}]}];
+
+/* TEMPLATE: every target word needs 字+拼音+🔊 + 例句 CN + EN translation. See README.md */
+var L="ABCDEFG",ALL=[],start=Date.now(),done=false,timerId,zhVoice=null;
+function pickZhVoice(){
+  if(!window.speechSynthesis)return null;
+  var vs=speechSynthesis.getVoices()||[];
+  var pref=vs.filter(function(v){return /^zh(-|_|$)/i.test(v.lang)||/Chinese|中文|普通话|国语/i.test(v.name);});
+  var cn=pref.filter(function(v){return /CN|China|普通话|Chinese\s*\(China\)/i.test(v.lang+" "+v.name);});
+  return cn[0]||pref[0]||null;
+}
+function refreshVoice(){zhVoice=pickZhVoice();}
+if(window.speechSynthesis){refreshVoice();speechSynthesis.onvoiceschanged=refreshVoice;}
+function hasHan(s){return /[\u4e00-\u9fff]/.test(s||"");}
+function speakZh(text,btn){
+  if(!text||!window.speechSynthesis)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  var u=new SpeechSynthesisUtterance(String(text));
+  u.lang="zh-CN";u.rate=0.9;u.pitch=1;
+  if(!zhVoice)refreshVoice();
+  if(zhVoice)u.voice=zhVoice;
+  if(btn)btn.disabled=true;
+  var unlock=function(){if(btn)btn.disabled=false;};
+  u.onend=unlock;u.onerror=unlock;
+  setTimeout(unlock, Math.max(1800, String(text).length*420));
+  speechSynthesis.speak(u);
+}
+function speakBtn(text, small){
+  var b=el("button", small?"say sm":"say");
+  b.type="button";b.setAttribute("aria-label","Pronounce");b.textContent="🔊";
+  b.onclick=function(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();if(ev&&ev.preventDefault)ev.preventDefault();speakZh(text,b);return false;};
+  return b;
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function addExample(box, it){
+  if(!it.sent && !it.sent_en) return;
+  var ex=el("div","exbox");
+  if(it.sent){
+    var row=el("div","ex-cn");
+    row.appendChild(document.createTextNode("例句："+it.sent+" "));
+    if(hasHan(it.sent)) row.appendChild(speakBtn(it.sent.replace(/____/g, it.say||it.q||""), true));
+    ex.appendChild(row);
+  }
+  if(it.sent_en) ex.appendChild(el("div","ex-en","EN: "+it.sent_en));
+  box.appendChild(ex);
+}
+function build(){
+ var quiz=document.getElementById("quiz");quiz.innerHTML="";ALL=[];
+ SECTIONS.forEach(function(s){
+  var sec=el("section");var h=el("h2",null,s.title+" ");h.appendChild(el("small",null,"("+s.hint+")"));sec.appendChild(h);
+  if(s.passage){
+    var ph=el("div","pass-head");ph.appendChild(el("strong",null,"短文"));ph.appendChild(speakBtn(s.passage,false));
+    ph.appendChild(el("span","tip","tap 🔊 to hear the whole passage"));
+    sec.appendChild(ph);
+    sec.appendChild(el("div","passage",s.passage));
+  }
+  s.items.forEach(function(it,i){
+   var box=el("div","item");
+   var qrow=el("div","q");
+   qrow.appendChild(el("span",null,(i+1)+". "));
+   var qw=el("span","qw",it.q);qrow.appendChild(qw);
+   if(it.py) qrow.appendChild(el("span","py","("+it.py+")"));
+   if(it.py_hint) qrow.appendChild(el("span","py","拼音提示: "+it.py_hint));
+   var sayText=it.say||(hasHan(it.q)&&!/____/.test(it.q)?it.q:null);
+   if(sayText && !/____/.test(String(it.q))) qrow.appendChild(speakBtn(sayText,false));
+   box.appendChild(qrow);
+   addExample(box, it);
+   var rec={it:it,box:box,sel:null,input:null};
+   if(it.t==="mc"){
+     var o=el("div","opts");
+     it.o.forEach(function(txt,j){
+       var wrap=el("span","optwrap");
+       var b=el("button","opt",L[j]+". "+txt);b.type="button";
+       b.onclick=function(){if(done)return;rec.sel=j;[].forEach.call(o.querySelectorAll(".opt"),function(c){c.classList.remove("sel")});b.classList.add("sel");prog()};
+       wrap.appendChild(b);
+       if(hasHan(txt) && String(txt).length<=8) wrap.appendChild(speakBtn(txt,true));
+       o.appendChild(wrap);
+     });
+     box.appendChild(o);
+   } else {
+     var row=el("div","optwrap");
+     var inp=el("input","txt");inp.type="text";inp.setAttribute("autocomplete","off");inp.setAttribute("autocapitalize","off");inp.setAttribute("spellcheck","false");inp.placeholder="写汉字…";inp.oninput=prog;rec.input=inp;
+     row.appendChild(inp);
+     if(it.say){var lb=speakBtn(it.say,false);lb.title="Listen (does not show the answer)";row.appendChild(lb);row.appendChild(el("span","tip","听发音"));}
+     box.appendChild(row);
+   }
+   var fb=el("div","fb");box.appendChild(fb);rec.fb=fb;sec.appendChild(box);ALL.push(rec);
+  });
+  quiz.appendChild(sec);
+ });
+ prog();
+}
+function norm(s){return String(s||"").replace(/[\s\u3000]+/g,"")}
+function isCorrect(rec){var it=rec.it;if(it.t==="mc")return rec.sel===it.a;var v=norm(rec.input.value);return it.a.some(function(a){return norm(a)===v})}
+function answered(rec){return rec.it.t==="mc"?rec.sel!==null:norm(rec.input.value)!==""}
+function prog(){var a=ALL.filter(answered).length;document.getElementById("prog").textContent="已答 "+a+" / "+ALL.length}
+function fmt(ms){var s=Math.round(ms/1000);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){document.getElementById("clock").textContent=fmt(Date.now()-start)}
+function check(){
+ if(done)return;done=true;clearInterval(timerId);var score=0;
+ ALL.forEach(function(rec){var ok=isCorrect(rec),it=rec.it;rec.box.classList.add(ok?"ok":"bad");
+  var ans=it.t==="mc"?L[it.a]+". "+it.o[it.a]:it.a[0];
+  rec.fb.textContent=ok?"✔ 对了！":"✘ Correct answer: "+ans+" — "+it.ex;if(ok)score++});
+ document.getElementById("quiz").classList.add("locked");
+ var t=fmt(Date.now()-start),pct=Math.round(score/ALL.length*100);
+ var msg=pct===100?"太棒了！🎉":pct>=80?"很好！👍":pct>=60?"不错，继续加油！💪":"加油！Let's review the red ones. 📚";
+ var r=document.getElementById("result");r.style.display="block";r.innerHTML="";
+ r.appendChild(el("div",null,"得分 Score: "+score+" / "+ALL.length+" ("+pct+"%)"));
+ r.appendChild(el("div",null,"用时 Time: "+t));r.appendChild(el("div",null,msg));
+ try{r.scrollIntoView({behavior:"smooth"});}catch(e){}
+ return {score:score,total:ALL.length,time:t};
+}
+function reset(){done=false;try{speechSynthesis&&speechSynthesis.cancel();}catch(e){}
+ document.getElementById("quiz").classList.remove("locked");document.getElementById("result").style.display="none";start=Date.now();clearInterval(timerId);timerId=setInterval(tick,1000);tick();build();try{window.scrollTo(0,0);}catch(e){}}
+document.getElementById("check").onclick=check;
+document.getElementById("reset").onclick=reset;
+build();timerId=setInterval(tick,1000);tick();
+
+</script>
+<!-- PWA-SCRIPT -->
+<script>
+(function(){
+  var KEY="alexa-chinese-scores";
+  function drillId(){
+    var m=(location.pathname||"").match(/([^/]+)\.html$/i);
+    return m?decodeURIComponent(m[1]):null;
+  }
+  function save(){
+    var r=document.getElementById("result");
+    if(!r)return;
+    var text=r.textContent||"";
+    var m=text.match(/Score:\s*(\d+)\s*\/\s*(\d+)/i)||text.match(/得分[^0-9]*(\d+)\s*\/\s*(\d+)/);
+    if(!m)return;
+    var id=drillId();
+    if(!id)return;
+    var score=+m[1], total=+m[2];
+    if(!(total>0) || !(score>=0) || score>total)return;
+    try{
+      var all={};
+      try{all=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){all={};}
+      if(typeof all!=="object"||Array.isArray(all)) all={};
+      all[id]={score:score,total:total,at:new Date().toISOString()};
+      localStorage.setItem(KEY,JSON.stringify(all));
+    }catch(e){}
+  }
+  var btn=document.getElementById("check");
+  if(btn) btn.addEventListener("click", function(){ try{save();}catch(e){} });
+  if("serviceWorker" in navigator){
+    var sw=new URL("../sw.js", location.href);
+    var scope=new URL("../", location.href);
+    navigator.serviceWorker.register(sw.href, {scope: scope.href}).catch(function(){});
+  }
+})();
+</script>
+<!-- /PWA-SCRIPT -->
+</body>
+</html>
